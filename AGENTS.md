@@ -11,7 +11,8 @@ Khi bắt đầu làm việc trong workspace `android-blooket` ở bất kỳ se
      * **Frontend:** Mọi thay đổi code frontend từ các nhánh feature (`feat/*`, `fix/*`) **phải merge vào `uat` trước**. Trước khi merge vào `uat`, phải tăng version (`version: X.Y.Z+build` trong `frontend/pubspec.yaml`, cập nhật `release_notes_data.dart` và `RELEASE_NOTES.md`). Khi push/merge vào `uat`, GitHub Actions (`android_deploy.yml`) sẽ tự động build **file APK** và đẩy lên **Firebase App Distribution** cho nhóm testers (`blooket-app-tester`).
      * **Backend:** Mọi thay đổi code/dữ liệu backend từ feature branch **merge vào `uat` để tự động kích hoạt CI/CD deploy lên máy chủ Armbian**.
    * **Nhánh `main` (Production Release):**
-     * **Frontend:** Chỉ merge code từ `uat` sang `main` khi phiên bản test trên Firebase đã được xác nhận sẵn sàng phát hành. Khi merge vào `main`, GitHub Actions sẽ tự động build **file AAB** đẩy lên **Google Play Console** và build **Web Release** deploy lên server Armbian.
+     * **Frontend:** Chỉ merge code từ `uat` sang `main` khi phiên bản test trên Firebase đã được xác nhận sẵn sàng phát hành. Khi merge vào `main`, GitHub Actions sẽ tự động build **file AAB** đẩy lên **Google Play Console**.
+     * **Web:** deploy **từ `uat`** (không phải `main`) — push `uat` là Web Production cập nhật ngay. `main` chỉ dùng cho Google Play AAB. Hotfix push thẳng `main` thì chạy workflow tay (`workflow_dispatch`).
      * **Backend:** Merge từ `uat` sang `main` để đồng bộ và lưu trữ mốc release ổn định.
 4. **Tính tương thích ngược giữa Backend và App cũ:**
    * Backend Server-Driven UI hoàn toàn tương thích ngược 100% với app version cũ trên `main`.

@@ -2,7 +2,7 @@ name: Build & Deploy Flutter Web
 
 on:
   push:
-    branches: [ main ]
+    branches: [ uat ]
   workflow_dispatch:
 
 jobs:

@@ -11,28 +11,34 @@ Dự án áp dụng quy trình kiểm thử trước phát hành nghiêm ngặt 
 ```
 [feature/fix branches]
          │
-         ▼ (PR / Merge sau khi tăng version trong pubspec.yaml)
-       [uat] ───► GitHub Actions: Build APK Release ───► Firebase App Distribution (Group: blooket-app-tester)
-         │                                               (Kiểm thử trước khi phát hành)
+         ▼ (Merge sau khi tăng version trong pubspec.yaml)
+       [uat] ─┬─► android_deploy.yml : Build APK Release ─► Firebase App Distribution (blooket-app-tester)
+         │    └─► deploy.yml         : Build Web Release ─► Armbian Server (blooket.huypham.io.vn)
+         │        (Web Production cập nhật NGAY từ uat — test được trên iPad/PC/Chrome)
+         │
          ▼ (Sau khi testers xác nhận đạt chuẩn)
-      [main] ───► GitHub Actions: Build AAB Release ───► Google Play Console (Closed Testing / Production)
-                + GitHub Actions: Build Web Release ────► Armbian Server (blooket.huypham.io.vn)
+      [main] ───► android_deploy.yml : Build AAB Release ─► Google Play Console (Closed Testing / Production)
 ```
 
-### 1. Nhánh `uat` (Pre-release / Testing):
+> **Web deploy CHỈ chạy trên `uat`** (chốt 06/12/2026) để tránh deploy lặp vô ích khi merge `main`
+> — `rsync` dùng size+mtime nên build mới sẽ upload lại toàn bộ `dist/` (tốn ghi thẻ nhớ microSD của Armbian).
+> Vì quy trình chỉ đi `uat → main`, `main` luôn chứa đúng code mà `uat` đã deploy ⇒ không cần deploy lại.
+> Hotfix push thẳng `main`: vào Actions → **Build & Deploy Flutter Web** → **Run workflow**.
+
+### 1. Nhánh `uat` (Pre-release + Web Production):
 * Mọi tính năng mới, sửa lỗi UI hoặc cập nhật từ các nhánh tính năng (`feat/*`, `fix/*`) **bắt buộc phải merge vào `uat` trước**.
 * **Quy tắc bắt buộc:** Trước khi merge vào `uat`, phải tăng phiên bản ứng dụng (`version: X.Y.Z+build`) trong `pubspec.yaml`, cập nhật `lib/services/release_notes_data.dart` và `RELEASE_NOTES.md`.
-* Khi code được push/merge vào `uat`:
-  * GitHub Actions workflow (`android_deploy.yml`) sẽ tự động kích hoạt.
-  * Chỉ biên dịch file **APK Release** và tự động tải lên **Firebase App Distribution** cho nhóm kiểm thử `blooket-app-tester`.
-  * **Không ảnh hưởng** đến Google Play Store hay bản Web Production.
+* Khi code được push/merge vào `uat`, **2 workflow chạy song song**:
+  * `android_deploy.yml`: biên dịch **APK Release** → **Firebase App Distribution** cho nhóm `blooket-app-tester`.
+  * `deploy.yml`: biên dịch **Web Release** → rsync lên Armbian → restart `blooket-web` ⇒ **Web Production cập nhật ngay**.
+  * **Không ảnh hưởng** đến Google Play Store (chỉ `main` mới đẩy AAB lên Play).
 
 ### 2. Nhánh `main` (Production Release):
 * Chỉ nhận code merge từ nhánh `uat` khi phiên bản thử nghiệm trên Firebase đã đạt độ ổn định và sẵn sàng phát hành.
 * Khi merge từ `uat` vào `main`:
   * **Android:** Biên dịch file **AAB (Android App Bundle)** đã ký số bằng Keystore và tự động tải lên **Google Play Console** (track Closed Testing/Production).
-  * **Web:** Biên dịch `flutter build web --release` và đồng bộ qua Cloudflare SSH tới máy chủ Armbian.
-  * Phiên bản trên Firebase và Google Play sẽ luôn đồng nhất hoàn toàn.
+  * **Web:** *không* deploy lại (đã deploy từ `uat` với đúng code đó).
+  * Phiên bản trên Firebase, Web và Google Play sẽ luôn đồng nhất hoàn toàn.
 
 ---
 
