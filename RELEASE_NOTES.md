@@ -4,6 +4,18 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🚀 [v1.0.11] - 2026-12-06 (Build 11)
+### ✨ Tính năng mới & Cải tiến:
+* **Tự nhận diện ngôn ngữ khi đọc (TTS đa ngôn ngữ):**
+  * Chữ Hàn (Hangul) → giọng `ko-KR`; tiếng Việt có dấu → giọng `vi-VN`; còn lại → `en-US`.
+  * Tự tìm và chọn đúng voice đã cài trên thiết bị cho từng ngôn ngữ, kể cả khi trình duyệt nạp danh sách voice chậm (Safari/Web).
+  * Với thẻ tiếng Hàn, phần phiên âm trong ngoặc được lược bỏ khi đọc để giọng tự nhiên hơn.
+
+### 🐛 Sửa lỗi (Bug Fixes):
+* Khắc phục tình trạng đọc sai/không tự nhiên do toàn bộ nội dung bị ép đọc bằng giọng `en-US` (ảnh hưởng nặng nhất ở chủ đề Tiếng Hàn và các môn tiếng Việt).
+
+---
+
 ## 🚀 [v1.0.10] - 2026-11-27 (Build 10)
 ### ✨ Tính năng mới & Cải tiến:
 * **Môn học mới: Tiếng Hàn (Korea - Kanata Basic):**

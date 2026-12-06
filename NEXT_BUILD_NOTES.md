@@ -35,7 +35,56 @@ Tài liệu này lưu các dự định, quy trình phân nhánh và lưu ý k�
 ---
 
 ## 3. Backlog dự định cho các đợt cập nhật tiếp theo
-1. **TTS tiếng Việt (`vi-VN`)** trong `frontend/lib/services/tts_service.dart`: nhận diện các môn tiếng Việt (`geography`, `science_vn`) để phát âm tự nhiên bằng giọng `vi-VN`.
+1. ~~**TTS tiếng Việt (`vi-VN`)**~~ → **ĐÃ LÀM ở `v1.0.11` (uat)**: `tts_service.dart` tự nhận diện ngôn ngữ theo nội dung (`ko-KR` cho Hangul, `vi-VN` cho chữ Việt có dấu, còn lại `en-US`), tự chọn voice khớp locale và lược bỏ phiên âm trong ngoặc khi đọc tiếng Hàn. **Web (iPad/PC/Chrome) chưa có fix này** — chỉ có sau khi merge `uat` → `main`.
 2. **Sửa điều hướng Next (`->`) & text cứng `Tuần 9`** trong `frontend/lib/ui/screens/weeks_screen.dart`: tự động lấy tuần nổi bật hoặc tuần cuối trong `widget.subject.weeks`.
 3. **Mở rộng icon môn học** trong `frontend/lib/ui/screens/subjects_screen.dart`: bổ sung icon `public`, `headphones`, `menu_book`.
 4. **Đồng bộ `frontend/assets/data/`** từ `backend/data/` để phục vụ chế độ offline fallback hoàn chỉnh.
+
+---
+
+## 6. Hạ tầng Armbian — Các điểm PHẢI biết (sự cố 06/12/2026)
+
+### 6.1 File `.env` chứa `TUNNEL_TOKEN` là huyết mạch
+* Đường dẫn: `/sd/stacks/blooket/backend/.env` (quyền `600`), nội dung: `TUNNEL_TOKEN=eyJhIjoi...`
+* Tunnel này (`9cfa63e9-bde9-4c5f-9e81-98c16f6ca958`) phục vụ **3 hostname**:
+  * `blooket.huypham.io.vn`      → `blooket-web:80`
+  * `blooket-api.huypham.io.vn`  → `blooket-api:3000`
+  * `ssh.huypham.io.vn`          → **đường SSH mà GitHub Actions dùng để deploy** (qua `cloudflared access ssh`)
+* **Mất `.env` = sập cả Web + API + pipeline CI/CD** (Cloudflare trả `530`).
+* Portainer stack `blooket-backend-stack` (Id 40) có `"Env": null` → **Portainer KHÔNG lưu token này**, chỉ có trong `.env`. Đừng trông vào Portainer DB để khôi phục.
+
+### 6.2 Nguyên nhân sự cố 06/12/2026 (đã khắc phục)
+`rsync --delete` trong workflow deploy đã xoá `.env` → tunnel crash-loop → Web + API 530 trong ~1 giờ.
+
+**Đã sửa trong `.github/workflows/deploy.yml`:**
+* `rsync` loại trừ `--exclude '.env' --exclude '.env.*' --exclude '*.log'`
+* `docker-compose up` **chỉ scope đúng service `blooket-api`** → không bao giờ recreate `blooket-tunnel`
+* Không dùng `git pull/reset` trên Armbian nữa (đã gây lỗi `dubious ownership` + exit 128)
+* Toàn bộ lệnh remote gộp vào **1 phiên SSH duy nhất** — mở nhiều phiên liên tiếp làm Cloudflare Tunnel trả `websocket: bad handshake`
+
+### 6.3 Port host: **3015**, không phải 3005
+`3005` đã bị container `adguardhome` chiếm. `docker-compose.yaml` phải là `"3015:3000"` (khớp health check `http://127.0.0.1:3015/api/v1/health`).
+
+### 6.4 `docker compose` (plugin) KHÔNG có trên Armbian
+Chỉ có **`docker-compose`** (v2.36.2 legacy binary). Workflow phải thử `command -v docker-compose` **trước** `docker compose`.
+
+### 6.5 Chẩn đoán nhanh khi site 502/530
+```bash
+ssh ha-armbian                      # có sẵn trong ~/.ssh/config
+docker ps -a --format '{{.Names}} | {{.Status}}' | grep blooket
+docker inspect blooket-api --format '{{.State.Error}}'   # vd: port already allocated
+curl -s http://127.0.0.1:3015/api/v1/health              # nội bộ
+curl -s http://127.0.0.1:3016/ -o /dev/null -w '%{http_code}\n'
+docker logs --tail 20 blooket-tunnel | grep -iE 'Registered tunnel|Unauthorized'
+```
+* `502` = tunnel OK, origin (container) chết.
+* `530` = tunnel chết/thiếu token.
+
+### 6.6 Cách khôi phục tunnel nếu mất `.env` lần nữa
+```bash
+cd /sd/stacks/blooket/backend
+sudo sh -c 'printf "TUNNEL_TOKEN=<token>\n" > .env'
+sudo chmod 600 .env
+sudo docker-compose up -d cloudflared
+```
+Token lấy tại: Cloudflare Zero Trust → Networks → Tunnels → tunnel `9cfa63e9-...` → Configure → Token.
