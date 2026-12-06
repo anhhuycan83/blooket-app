@@ -8,6 +8,11 @@ on:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    env:
+      # Exposed at job level so it can be referenced safely inside step `if:` conditions
+      MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
+      MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
     steps:
       # 1. Checkout Flutter Source Code
       - name: Checkout Code
@@ -61,17 +66,17 @@ jobs:
 
       # 6. Notify by email if workflow fails (requires MAIL_USERNAME & MAIL_PASSWORD secrets)
       - name: Send Email Notification on Failure
-        if: failure() && secrets.MAIL_USERNAME != '' && secrets.MAIL_PASSWORD != ''
+        if: failure() && env.MAIL_USERNAME != ''
         uses: dawidd6/action-send-mail@v3
         with:
           server_address: smtp.gmail.com
           server_port: 465
           secure: true
-          username: ${{ secrets.MAIL_USERNAME }}
-          password: ${{ secrets.MAIL_PASSWORD }}
+          username: ${{ env.MAIL_USERNAME }}
+          password: ${{ env.MAIL_PASSWORD }}
           subject: "[FAILED] ${{ github.repository }} - ${{ github.workflow }} (${{ github.ref_name }})"
-          to: ${{ secrets.MAIL_TO || secrets.MAIL_USERNAME }}
-          from: "GitHub Actions <${{ secrets.MAIL_USERNAME }}>"
+          to: ${{ env.MAIL_TO || env.MAIL_USERNAME }}
+          from: "GitHub Actions <${{ env.MAIL_USERNAME }}>"
           body: |
             Workflow: ${{ github.workflow }}
             Repository: ${{ github.repository }}
