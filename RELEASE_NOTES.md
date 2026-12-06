@@ -4,6 +4,33 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🚀 [v1.0.10] - 2026-11-27 (Build 10)
+### ✨ Tính năng mới & Cải tiến:
+* **Môn học mới: Tiếng Hàn (Korea - Kanata Basic):**
+  * Tích hợp toàn diện tài liệu tiếng Hàn Kanata thành môn học hoàn chỉnh với **5 tuần học**, **34 thẻ Flashcard** và **60 câu hỏi Blooket trắc nghiệm**.
+  * Bổ sung **thẻ môn học Tiếng Hàn (Korea)** vào Khối Lớp 5 và đồng thời mở thêm **Tab Tiếng Hàn 🇰🇷** trên thanh chuyển khối đầu trang.
+  * 5 tuần học bao gồm:
+    1. **W1 - Chào Hỏi & Lễ Nghi:** 안녕하세요, 안녕히 가세요, 안녕히 계세요, 감사합니다, 죄송합니다, 저기요, 안녕히 주무세요.
+    2. **W2 - Bản Thân & Quốc Gia:** 이름이 뭐예요?, 저는 ...입니다, 베트남 사람, 한국, 미국, 중국, 몇 살이에요?, 잘 지냈어요?, 만나서 반갑습니다.
+    3. **W3 - Số Đếm & Mua Sắm:** Bảng số đếm Hán Hàn từ 1 đến 10.000, 얼마예요? (Hỏi giá tiền), quy tắc ghép số hàng chục/trăm/nghìn.
+    4. **W4 - Khen Ngợi & Cảm Xúc:** 맛있어요!, 예뻐요!, 귀여워요!, 좋아해요, 사랑해요, 잠깐만요, 여보세요, 당신은요?.
+    5. **W5 - Đấu Trường Blooket Tiếng Hàn 👑:** Đấu trường tổng hợp 10 thẻ trọng tâm và 20 câu hỏi trắc nghiệm phản xạ nhanh.
+* **Cập nhật Backend Version v1.2.0:**
+  * Đồng bộ toàn bộ 5 bài học và cây học liệu mới vào Backend API và gói Offline assets cục bộ.
+
+---
+
+## 🚀 [v1.0.9] - 2026-11-27 (Build 9)
+### ✨ Tính năng mới & Cải tiến:
+* **Cải thiện giao diện câu hỏi Blooket:**
+  * Chuyển 4 đáp án từ lưới 2×2 cố định sang danh sách dọc 1 cột, hỗ trợ tự động xuống dòng khi nội dung dài.
+  * Tối ưu chiều cao động cho từng thẻ đáp án, đảm bảo hiển thị đầy đủ nội dung trên mọi kích thước màn hình thiết bị di động.
+
+### 🐛 Sửa lỗi (Bug Fixes):
+* Khắc phục tình trạng 4 đáp án bị cắt chữ, tràn viền hoặc không đủ chỗ hiển thị trên màn hình nhỏ.
+
+---
+
 ## 🚀 [v1.0.8] - 2026-11-27 (Build 8)
 ### ✨ Tính năng mới & Cải tiến:
 * **Chuẩn hóa thông tin Version Backend:**

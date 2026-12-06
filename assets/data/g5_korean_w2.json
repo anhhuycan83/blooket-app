@@ -1,0 +1,226 @@
+{
+  "id": "g5_korean_w2",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 2,
+  "title": "Bài 2: Giới Thiệu Bản Thân & Quốc Gia",
+  "subTitle": "Tên, tuổi, quốc tịch, hỏi thăm sức khỏe & danh xưng",
+  "theory": {
+    "totalCards": 6,
+    "cards": [
+      {
+        "id": "th_kr_w2_1",
+        "term": "이름이 뭐예요? (I-reum-i mwo-ye-yo?)",
+        "phonetic": "[i-rư-mi muô-yê-yô?]",
+        "vietnamese": "Tên bạn là gì? (Câu hỏi tên thông dụng)",
+        "definition": "Câu hỏi họ tên lịch sự trong giao tiếp tiếng Hàn.",
+        "example": "Trả lời: 저는 체리입니다 (Chờ nưn Cherry im-ni-da - Tôi là Cherry).",
+        "category": "2. Giới thiệu",
+        "imageHint": "📛"
+      },
+      {
+        "id": "th_kr_w2_2",
+        "term": "저는 베트남 사람입니다 (Jeo-neun Be-teu-nam sa-ram im-ni-da)",
+        "phonetic": "[chờ-nưn bệt-thư-nam sa-ram im-nì-tà]",
+        "vietnamese": "Tôi là người Việt Nam",
+        "definition": "Cấu trúc: 저는 [Tên nước] 사람입니다 (Tôi là người nước...).",
+        "example": "Tôi đến từ Việt Nam: 베트남에서 왔어요 (Be-teu-nam-e-seo wat-sseo-yo).",
+        "category": "2. Giới thiệu",
+        "imageHint": "🇻🇳"
+      },
+      {
+        "id": "th_kr_w2_3",
+        "term": "Các quốc gia: 한국, 베트남, 미국, 중국",
+        "phonetic": "[Han-guk, Be-teu-nam, Mi-guk, Jung-guk]",
+        "vietnamese": "한국 (Hàn Quốc), 베트남 (Việt Nam), 미국 (Nước Mỹ), 중국 (Trung Quốc)",
+        "definition": "Tên các quốc gia phổ biến trong bài học tiếng Hàn cơ bản.",
+        "example": "한국 사람 (Han-guk sa-ram): Người Hàn Quốc.",
+        "category": "2. Giới thiệu",
+        "imageHint": "🌍"
+      },
+      {
+        "id": "th_kr_w2_4",
+        "term": "몇 살이에요? (Myeot sal-i-e-yo?)",
+        "phonetic": "[m-nhọt sal-i-ê-yô?]",
+        "vietnamese": "Bạn bao nhiêu tuổi? (Hỏi tuổi)",
+        "definition": "Dùng để hỏi tuổi tác trong giao tiếp.",
+        "example": "Trả lời: 저는 10살이에요 (Chờ nưn sip-sal-ieyo - Em 10 tuổi).",
+        "category": "2. Giới thiệu",
+        "imageHint": "🎂"
+      },
+      {
+        "id": "th_kr_w2_5",
+        "term": "잘 지냈어요? (Jal ji-nae-sseo-yo?)",
+        "phonetic": "[chal chi-nét-sò-yô?]",
+        "vietnamese": "Bạn có khỏe không? / Dạo này thế nào?",
+        "definition": "Câu chào hỏi thăm tình hình sức khỏe và cuộc sống quen thuộc.",
+        "example": "Trả lời: 네, 저는 잘 지내요 (Vâng, tôi vẫn khỏe).",
+        "category": "2. Giới thiệu",
+        "imageHint": "😊"
+      },
+      {
+        "id": "th_kr_w2_6",
+        "term": "만나서 반갑습니다 (Man-na-seo ban-gap-seum-ni-da)",
+        "phonetic": "[man-na-sơ pan-káp-sưm-nì-tà]",
+        "vietnamese": "Rất vui được gặp bạn! (Khi mới làm quen)",
+        "definition": "Lời chào mừng lịch sự, trang trọng khi lần đầu gặp gỡ ai đó.",
+        "example": "Thân mật giữa bạn bè: 반가워요 (Ban-ga-wo-yo).",
+        "category": "2. Giới thiệu",
+        "imageHint": "🤝"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w2_1",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Để hỏi Tên bạn là gì? trong tiếng Hàn, ta dùng câu nào?",
+      "options": [
+        "이름이 뭐예요? (I-reum-i mwo-ye-yo?)",
+        "어디서 오셨어요? (Eo-di-seo o-syeo-sseo-yo?)",
+        "몇 살이에요? (Myeot sal-i-e-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "이름이 뭐예요? (I-reum-i mwo-ye-yo?) nghĩa là Tên bạn là gì?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_2",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Câu Tôi là người Việt Nam trong tiếng Hàn được nói là:",
+      "options": [
+        "저는 베트남 사람입니다 (Jeo-neun Be-teu-nam sa-ram im-ni-da)",
+        "저는 한국 사람입니다 (Jeo-neun Han-guk sa-ram im-ni-da)",
+        "저는 미국 사람입니다 (Jeo-neun Mi-guk sa-ram im-ni-da)",
+        "저는 중국 사람입니다 (Jeo-neun Jung-guk sa-ram im-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "베트남 (Be-teu-nam) = Việt Nam, 사람 (sa-ram) = người.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_3",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Từ 한국 (Han-guk) trong tiếng Hàn có nghĩa là quốc gia nào?",
+      "options": [
+        "Hàn Quốc",
+        "Việt Nam",
+        "Nước Mỹ",
+        "Trung Quốc"
+      ],
+      "correctIndex": 0,
+      "explanation": "한국 (Han-guk) nghĩa là Hàn Quốc.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_4",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Khi bạn hỏi Bạn bao nhiêu tuổi? trong tiếng Hàn, bạn sẽ hỏi câu nào?",
+      "options": [
+        "몇 살이에요? (Myeot sal-i-e-yo?)",
+        "누구예요? (Nu-gu-ye-yo?)",
+        "어디 가요? (Eo-di ga-yo?)",
+        "맛있어요? (Ma-si-sseo-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "몇 살이에요? (Myeot sal-i-e-yo?) nghĩa là Bạn bao nhiêu tuổi?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_5",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Cherry 10 tuổi, câu Em 10 tuổi nói bằng tiếng Hàn là:",
+      "options": [
+        "저는 10살이에요 (Jeo-neun sip-sal-i-e-yo)",
+        "저는 1살이에요 (Jeo-neun il-sal-i-e-yo)",
+        "저는 5살이에요 (Jeo-neun o-sal-i-e-yo)",
+        "저는 20살이에요 (Jeo-neun i-sip-sal-i-e-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Số 10 trong tiếng Hàn là 십 (sip), 10 tuổi là 10살 (sip-sal).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_6",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Câu hỏi Bạn có khỏe không? trong tiếng Hàn là:",
+      "options": [
+        "잘 지냈어요? (Jal ji-nae-sseo-yo?)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "이거 뭐예요? (I-geo mwo-ye-yo?)",
+        "감사합니다 (Gam-sa-ham-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "잘 지냈어요? (Jal ji-nae-sseo-yo?) dùng để hỏi thăm sức khỏe/dạo này có khỏe không.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_7",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Khi lần đầu gặp một người bạn mới và muốn nói Rất vui được gặp bạn, ta nói:",
+      "options": [
+        "만나서 반갑습니다 (Man-na-seo ban-gap-seum-ni-da)",
+        "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "또 만나요 (Tto man-na-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "만나서 반갑습니다 (Man-na-seo ban-gap-seum-ni-da) nghĩa là Rất vui được gặp bạn.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_8",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Để hỏi Bạn từ đâu đến? (Where are you from?), câu tiếng Hàn chuẩn là:",
+      "options": [
+        "어디서 오셨어요? (Eo-di-seo o-syeo-sseo-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)",
+        "누구세요? (Nu-gu-se-yo?)",
+        "이름이 뭐예요? (I-reum-i mwo-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "어디서 오셨어요? (Eo-di-seo o-syeo-sseo-yo?) nghĩa là Bạn từ đâu đến?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_9",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Trong lớp học, từ Thầy giáo / Cô giáo được gọi tôn kính là:",
+      "options": [
+        "선생님 (Seon-saeng-nim)",
+        "친구 (Chin-gu)",
+        "학생 (Hak-saeng)",
+        "사람 (Sa-ram)"
+      ],
+      "correctIndex": 0,
+      "explanation": "선생님 (Seon-saeng-nim / Sơn-seng-nim) nghĩa là Thầy/Cô giáo.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w2_10",
+      "lesson": "Giới thiệu bản thân",
+      "type": "multiple_choice",
+      "question": "Hẹn gặp lại lần sau bằng tiếng Hàn nói như thế nào?",
+      "options": [
+        "또 만나요 (Tto man-na-yo)",
+        "잘 자요 (Jal ja-yo)",
+        "몰라요 (Mol-la-yo)",
+        "알겠어요 (Al-ge-sseo-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "또 만나요 (Tto man-na-yo / tố mạn-nà-yô) nghĩa là Hẹn gặp lại nhé.",
+      "points": 100
+    }
+  ]
+}

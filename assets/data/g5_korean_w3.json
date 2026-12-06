@@ -1,0 +1,216 @@
+{
+  "id": "g5_korean_w3",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 3,
+  "title": "Bài 3: Bảng Số Đếm & Mua Sắm",
+  "subTitle": "Số đếm Hán Hàn từ 1 đến 10.000 & Mẫu câu hỏi giá tiền",
+  "theory": {
+    "totalCards": 5,
+    "cards": [
+      {
+        "id": "th_kr_w3_1",
+        "term": "Số 1 đến 5: 일, 이, 삼, 사, 오",
+        "phonetic": "[il, i, sam, sa, o]",
+        "vietnamese": "1 (il), 2 (i), 3 (sam), 4 (sa), 5 (ô)",
+        "definition": "Các số đếm Hán Hàn cơ bản đầu tiên.",
+        "example": "Đếm từ 1 đến 5: 일, 이, 삼, 사, 오.",
+        "category": "3. Số đếm",
+        "imageHint": "🔢"
+      },
+      {
+        "id": "th_kr_w3_2",
+        "term": "Số 6 đến 10: 육, 칠, 팔, 구, 십",
+        "phonetic": "[yuk, chil, pal, gu, sip]",
+        "vietnamese": "6 (yuk), 7 (chil), 8 (pal), 9 (gu), 10 (sip)",
+        "definition": "Các số đếm Hán Hàn từ 6 đến 10.",
+        "example": "Số 10 là 십 (sip), số 7 là 칠 (chil).",
+        "category": "3. Số đếm",
+        "imageHint": "🔟"
+      },
+      {
+        "id": "th_kr_w3_3",
+        "term": "Hàng chục, trăm, nghìn, vạn: 십, 백, 천, 만",
+        "phonetic": "[sip, baek, cheon, man]",
+        "vietnamese": "10 (십), 100 (백 - baek), 1.000 (천 - cheon), 10.000 (만 - man)",
+        "definition": "Các đơn vị hàng lớn dùng để nói số tiền, số lượng lớn.",
+        "example": "100.000 đồng = 십만 동 (sip-man dong); 1.500 = 천오백 (cheon-o-baek).",
+        "category": "3. Số đếm",
+        "imageHint": "💵"
+      },
+      {
+        "id": "th_kr_w3_4",
+        "term": "얼마예요? (Eol-ma-ye-yo?)",
+        "phonetic": "[eol-ma-yê-yô?]",
+        "vietnamese": "Cái này bao nhiêu tiền? (Hỏi giá cả)",
+        "definition": "Câu hỏi giá cả thông dụng khi đi chợ, cửa hàng hay siêu thị.",
+        "example": "이거 얼마예요? (I-geo eol-ma-ye-yo? - Cái này giá bao nhiêu tiền vậy ạ?).",
+        "category": "3. Mua sắm",
+        "imageHint": "🏷️"
+      },
+      {
+        "id": "th_kr_w3_5",
+        "term": "Cách ghép số: 이십 (20), 삼십 (30), 오십 (50)",
+        "phonetic": "[i-sip, sam-sip, o-sip]",
+        "vietnamese": "20 = 이 (2) + 십 (10); 35 = 삼십 (30) + 오 (5) = 삼십오",
+        "definition": "Quy tắc ghép số hàng chục và hàng đơn vị trong hệ số Hán Hàn.",
+        "example": "Số 42 = 사십이 (sa-sip-i); Số 68 = 육십팔 (yuk-sip-pal).",
+        "category": "3. Số đếm",
+        "imageHint": "🧮"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w3_1",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 3 trong hệ số đếm Hán Hàn là từ nào?",
+      "options": [
+        "삼 (sam)",
+        "일 (il)",
+        "이 (i)",
+        "사 (sa)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1 là 일 (il), 2 là 이 (i), 3 là 삼 (sam), 4 là 사 (sa).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_2",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 7 và số 8 trong tiếng Hàn lần lượt là:",
+      "options": [
+        "칠 (chil) và 팔 (pal)",
+        "오 (o) và 육 (yuk)",
+        "구 (gu) và 십 (sip)",
+        "일 (il) và 이 (i)"
+      ],
+      "correctIndex": 0,
+      "explanation": "7 là 칠 (chil) và 8 là 팔 (pal).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_3",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 10 trong tiếng Hàn đọc là gì?",
+      "options": [
+        "십 (sip)",
+        "백 (baek)",
+        "천 (cheon)",
+        "만 (man)"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 là 십 (sip).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_4",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 100 trong tiếng Hàn đọc là:",
+      "options": [
+        "백 (baek)",
+        "십 (sip)",
+        "천 (cheon)",
+        "만 (man)"
+      ],
+      "correctIndex": 0,
+      "explanation": "100 là 백 (baek / pek).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_5",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 1.000 trong tiếng Hàn là:",
+      "options": [
+        "천 (cheon)",
+        "백 (baek)",
+        "십 (sip)",
+        "만 (man)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1.000 là 천 (cheon).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_6",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 10.000 (một vạn) trong tiếng Hàn là:",
+      "options": [
+        "만 (man)",
+        "천 (cheon)",
+        "백 (baek)",
+        "구 (gu)"
+      ],
+      "correctIndex": 0,
+      "explanation": "10.000 là 만 (man).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_7",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 35 trong tiếng Hàn ghép từ 30 (삼십) và 5 (오) sẽ đọc là:",
+      "options": [
+        "삼십오 (sam-sip-o)",
+        "이십오 (i-sip-o)",
+        "사십오 (sa-sip-o)",
+        "오십삼 (o-sip-sam)"
+      ],
+      "correctIndex": 0,
+      "explanation": "35 = 삼십 (30) + 오 (5) = 삼십오 (sam-sip-o).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_8",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Để hỏi Cái này bao nhiêu tiền? khi đi mua sắm, ta dùng câu nào?",
+      "options": [
+        "얼마예요? (Eol-ma-ye-yo?)",
+        "누구예요? (Nu-gu-ye-yo?)",
+        "어디예요? (Eo-di-ye-yo?)",
+        "뭐예요? (Mwo-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "얼마예요? (Eol-ma-ye-yo? / ọn-ma-ề-yô?) nghĩa là Bao nhiêu tiền?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_9",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 1.500 ghép từ 1.000 (천) và 500 (오백) sẽ đọc là:",
+      "options": [
+        "천오백 (cheon-o-baek)",
+        "오백천 (o-baek-cheon)",
+        "이천 (i-cheon)",
+        "백오십 (baek-o-sip)"
+      ],
+      "correctIndex": 0,
+      "explanation": "1.500 = 천 (1000) + 오백 (500) = 천오백 (cheon-o-baek).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w3_10",
+      "lesson": "Số đếm & Mua sắm",
+      "type": "multiple_choice",
+      "question": "Số 50 trong tiếng Hàn đọc là:",
+      "options": [
+        "오십 (o-sip)",
+        "삼십 (sam-sip)",
+        "사십 (sa-sip)",
+        "육십 (yuk-sip)"
+      ],
+      "correctIndex": 0,
+      "explanation": "50 = 오 (5) + 십 (10) = 오십 (o-sip).",
+      "points": 100
+    }
+  ]
+}

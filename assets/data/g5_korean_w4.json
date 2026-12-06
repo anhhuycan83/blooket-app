@@ -1,0 +1,226 @@
+{
+  "id": "g5_korean_w4",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 4,
+  "title": "Bài 4: Khen Ngợi, Ăn Uống & Cảm Xúc",
+  "subTitle": "Ngon quá, đẹp quá, dễ thương, thích, yêu & giao tiếp hàng ngày",
+  "theory": {
+    "totalCards": 6,
+    "cards": [
+      {
+        "id": "th_kr_w4_1",
+        "term": "맛있어요! (Ma-si-sseo-yo!)",
+        "phonetic": "[ma-sit-sò-yô!]",
+        "vietnamese": "Ngon quá! (Khi ăn món ăn ngon)",
+        "definition": "Câu khen ngợi món ăn rất phổ biến trong ẩm thực Hàn Quốc.",
+        "example": "Rất ngon: 아주 맛있어요! (A-ju ma-si-sseo-yo!).",
+        "category": "4. Cảm xúc & Khen ngợi",
+        "imageHint": "🍲"
+      },
+      {
+        "id": "th_kr_w4_2",
+        "term": "예뻐요! (Yep-peo-yo!)",
+        "phonetic": "[yê-pờ-yô / dẹp-bồ-yô]",
+        "vietnamese": "Đẹp quá! / Xinh đẹp quá!",
+        "definition": "Dùng để khen đồ vật đẹp hoặc người xinh đẹp.",
+        "example": "이거 예뻐요? (Cái này có đẹp không?) -> 네, 예뻐요! (Đẹp lắm!).",
+        "category": "4. Cảm xúc & Khen ngợi",
+        "imageHint": "✨"
+      },
+      {
+        "id": "th_kr_w4_3",
+        "term": "귀여워요! (Gwi-yeo-wo-yo!)",
+        "phonetic": "[kuy-yơ-uô-yô / khuy-dô-wò-dô]",
+        "vietnamese": "Dễ thương quá! / Cute!",
+        "definition": "Dùng để khen em bé, thú cưng hoặc đồ vật đáng yêu.",
+        "example": "이거는 귀여워요! (Cái này dễ thương quá chừng!).",
+        "category": "4. Cảm xúc & Khen ngợi",
+        "imageHint": "🐱"
+      },
+      {
+        "id": "th_kr_w4_4",
+        "term": "좋아해요 & 사랑해요 (Jo-a-hae-yo & Sa-rang-hae-yo)",
+        "phonetic": "[chô-a-hê-yô & sa-rang-hê-yô]",
+        "vietnamese": "좋아해요 (Thích) & 사랑해요 (Yêu)",
+        "definition": "Bày tỏ tình cảm yêu mến trong tiếng Hàn.",
+        "example": "한국 음식 좋아해요 (Tôi thích món ăn Hàn Quốc); 사랑해요 (Tôi yêu bạn).",
+        "category": "4. Cảm xúc & Khen ngợi",
+        "imageHint": "💖"
+      },
+      {
+        "id": "th_kr_w4_5",
+        "term": "잠깐만요 (Jam-kkan-man-yo)",
+        "phonetic": "[cham-kkan-man-yô / chặn-câm-màn-dố]",
+        "vietnamese": "Xin đợi một chút! / Chờ tôi một lát!",
+        "definition": "Dùng khi muốn người khác chờ mình một lát.",
+        "example": "Điện thoại reo hoặc đang bận tay: 잠깐만요! (Chờ em một xíu!).",
+        "category": "4. Giao tiếp",
+        "imageHint": "⏳"
+      },
+      {
+        "id": "th_kr_w4_6",
+        "term": "여보세요 & 당신은요? (Yeo-bo-se-yo & Dang-sin-eun-yo?)",
+        "phonetic": "[yơ-bô-sê-yô & thang-sin-ưn-yô?]",
+        "vietnamese": "여보세요 (Alo - nghe điện thoại) & 당신은요? (Còn bạn thì sao?)",
+        "definition": "Các mẫu câu giao tiếp phản xạ tự nhiên thường gặp.",
+        "example": "Bắt máy: 여보세요! Hỏi lại đối phương: 당신은요? (Còn bạn thì sao?).",
+        "category": "4. Giao tiếp",
+        "imageHint": "📞"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w4_1",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi ăn món kim chi hay tokbokki thấy rất ngon, em thốt lên câu gì?",
+      "options": [
+        "맛있어요! (Ma-si-sseo-yo!)",
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "몰라요 (Mol-la-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "맛있어요! (Ma-si-sseo-yo!) nghĩa là Ngon quá / Yummy!",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_2",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Để khen một chiếc váy hoặc một bức tranh Đẹp quá!, ta nói:",
+      "options": [
+        "예뻐요! (Yep-peo-yo!)",
+        "얼마예요? (Eol-ma-ye-yo?)",
+        "어디예요? (Eo-di-ye-yo?)",
+        "잠깐만요 (Jam-kkan-man-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "예뻐요! (Yep-peo-yo!) nghĩa là Đẹp quá / Xinh đẹp.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_3",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Thấy chú mèo con hoặc chú gấu bông Dễ thương quá!, câu tiếng Hàn là:",
+      "options": [
+        "귀여워요! (Gwi-yeo-wo-yo!)",
+        "맛있어요! (Ma-si-sseo-yo!)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "괜찮아요 (Gwaen-chan-a-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "귀여워요! (Gwi-yeo-wo-yo! / khuy-dô-wò-dô) nghĩa là Dễ thương / Cute.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_4",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Từ Tôi thích trong tiếng Hàn là:",
+      "options": [
+        "좋아해요 (Jo-a-hae-yo)",
+        "싫어해요 (Sil-eo-hae-yo)",
+        "알겠어요 (Al-ge-sseo-yo)",
+        "가세요 (Ga-se-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "좋아해요 (Jo-a-hae-yo / chộ-a-hề-yô) nghĩa là Thích (I like).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_5",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Câu nói nổi tiếng Tôi yêu bạn / Con yêu mẹ trong tiếng Hàn là:",
+      "options": [
+        "사랑해요 (Sa-rang-hae-yo)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "안녕하세요 (An-nyeong-ha-se-yo)",
+        "잘 지내요 (Jal ji-nae-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "사랑해요 (Sa-rang-hae-yo) nghĩa là Yêu / I love you.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_6",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi đang bận và muốn bạn mình Chờ một chút nhé!, em nói câu nào?",
+      "options": [
+        "잠깐만요 (Jam-kkan-man-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "누구세요? (Nu-gu-se-yo?)",
+        "이름이 뭐예요? (I-reum-i mwo-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "잠깐만요 (Jam-kkan-man-yo / chặn-câm-màn-dố) nghĩa là Xin đợi một chút (Wait please).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_7",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi nhấc máy điện thoại để nói Alo trong tiếng Hàn, từ chuẩn là:",
+      "options": [
+        "여보세요 (Yeo-bo-se-yo)",
+        "저기요 (Jeo-gi-yo)",
+        "안녕하세요 (An-nyeong-ha-se-yo)",
+        "알겠어요 (Al-ge-sseo-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "여보세요 (Yeo-bo-se-yo / dòn-bu-sê-dô) là từ dùng để nói Alo khi nghe điện thoại.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_8",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Sau khi trả lời xong câu hỏi và muốn hỏi lại đối phương Còn bạn thì sao?, ta nói:",
+      "options": [
+        "당신은요? (Dang-sin-eun-yo?)",
+        "누구예요? (Nu-gu-ye-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)",
+        "진짜요? (Jin-jja-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "당신은요? (Dang-sin-eun-yo? / Thặng-sin-nừn-dố?) nghĩa là Còn bạn thì sao? (And you?).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_9",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Từ Thật á? / Thật không? (Really?) trong tiếng Hàn là:",
+      "options": [
+        "진짜요? (Jin-jja-yo?)",
+        "아니요 (A-ni-yo)",
+        "네 (Ne)",
+        "고마워요 (Go-ma-wo-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "진짜요? (Jin-jja-yo? / chìn-chá?) nghĩa là Thật sao? / Really?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w4_10",
+      "lesson": "Khen ngợi & Cảm xúc",
+      "type": "multiple_choice",
+      "question": "Rất trong tiếng Hàn (ví dụ: Rất ngon, Rất thích) là phó từ nào?",
+      "options": [
+        "아주 (A-ju)",
+        "안녕 (An-nyeong)",
+        "사람 (Sa-ram)",
+        "이거 (I-geo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "아주 (A-ju / ạ-chu) nghĩa là Rất (아주 맛있어요 = Rất ngon; 아주 좋아요 = Rất thích).",
+      "points": 100
+    }
+  ]
+}

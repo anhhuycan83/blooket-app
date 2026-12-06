@@ -4,16 +4,19 @@ Tài liệu này lưu các dự định, quy trình phân nhánh và lưu ý k�
 
 ---
 
-## 1. Trạng thái hiện tại (Cập nhật: 2026-11-26)
-* **Frontend Production (`main`):** `v1.0.6+6` (Web live & Android Closed Testing 14 ngày).
-* **Frontend Pre-release (`uat`):** **`v1.0.7+7`**
+## 1. Trạng thái hiện tại (Cập nhật: 2026-11-27)
+* **Frontend Production (`main`):** `v1.0.8+8` (Web live & Android Closed Testing 14 ngày).
+* **Frontend Pre-release (`uat`):** **`v1.0.10+10`**
   * Đã sửa lỗi AppBar mobile đè chữ và icon badge.
   * Đã hiển thị độc lập `BE v...` ở chân trang và Settings (About), đã bỏ hẳn text `(Live via Cloudflare)`.
   * Đã thêm `RefreshIndicator` kéo xuống làm mới bài học từ Backend.
+  * Đã sửa layout 4 đáp án Blooket: chuyển từ grid 2×2 sang danh sách dọc, hỗ trợ wrap text và chiều cao động.
+  * **Mới:** Thêm môn học mới **Tiếng Hàn (Korea - Kanata Basic)** gồm 5 tuần học, 34 thẻ Flashcard và 60 câu hỏi Blooket trắc nghiệm.
+  * Tích hợp linh hoạt: vừa có thẻ môn học trong Lớp 5, vừa có Tab Tiếng Hàn 🇰🇷 trên thanh chuyển khối.
   * Khi push vào `uat`: GitHub Actions tự động build **APK** đẩy lên **Firebase App Distribution** cho nhóm testers `blooket-app-tester`.
-* **Backend Live (`blooket-backend/main`):** **`v1.1.0`**
-  * Đã cập nhật 2 môn học mới: Địa Lý (`geography`) và Khoa Học 5 HK1 (`science_vn`).
-  * API trả về trường `backendVersion: "1.1.0"`.
+* **Backend Live (`blooket-backend/main`):** **`v1.2.0`**
+  * Cập nhật 3 môn học mới: Địa Lý (`geography`), Khoa Học 5 HK1 (`science_vn`) và Tiếng Hàn (`korean`).
+  * API trả về trường `backendVersion: "1.2.0"`.
 * **iOS / TestFlight:** **TẠM HOÃN / CHƯA TRIỂN KHAI.**
 
 ---

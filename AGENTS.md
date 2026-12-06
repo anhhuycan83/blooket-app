@@ -19,7 +19,8 @@ Khi bắt đầu làm việc trong workspace `android-blooket` ở bất kỳ se
    * **Backend:** Mỗi lần sửa dữ liệu (`data/`) hoặc code (`src/`) ở `backend/`, phải tăng `"backendVersion"` trong `backend/data/curriculum_tree.json` (và `"version"` trong `backend/package.json` khi sửa code API).
    * **Frontend:** Quản lý qua `frontend/pubspec.yaml` và `frontend/lib/services/release_notes_data.dart`.
 5. **Quy ước Subject ID hiện hành (không đặt trùng):**
-   * Lớp 5 (`grade: 5`): `english`, `math`, `science` (Cambridge EN), `geography` (Địa Lý), `science_vn` (Khoa Học 5 Tiếng Việt HK1).
+   * Lớp 5 (`grade: 5`): `english`, `math`, `science` (Cambridge EN), `geography` (Địa Lý), `science_vn` (Khoa Học 5 Tiếng Việt HK1), `korean` (Tiếng Hàn Korea).
+   * Khối Lớp / Tab (`grades`): `g5` (Lớp 5), `g6` (Lớp 6), `g7` (Lớp 7), `toeic` (TOEIC), `korea` (Tiếng Hàn).
    * TOEIC (`grade: 0`): `ets_2026_lc`, `ets_2026_rc`, `ets_2026_all` (placeholder: `ets_2024`, `ets_2023`).
    * Icon Flutter hiện có sẵn trên bản live: `"school"`, `"calculate"`, `"science"`.
 6. **Trạng thái nền tảng:**

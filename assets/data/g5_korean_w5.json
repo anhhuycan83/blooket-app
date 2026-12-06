@@ -1,0 +1,416 @@
+{
+  "id": "g5_korean_w5",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 5,
+  "title": "ĐẤU TRƯỜNG BLOOKET TIẾNG HÀN TỔNG HỢP 👑",
+  "subTitle": "Ôn tập toàn diện Chào hỏi, Bản thân, Số đếm, Khen ngợi & Giao tiếp Kanata",
+  "theory": {
+    "totalCards": 10,
+    "cards": [
+      {
+        "id": "th_kr_w5_1",
+        "term": "Tổng hợp: Chào hỏi",
+        "phonetic": "[인사]",
+        "vietnamese": "안녕하세요 (Xin chào), 안녕히 가세요 (Tạm biệt người đi), 안녕히 계세요 (Tạm biệt người ở lại)",
+        "definition": "Bộ 3 lời chào cơ bản và quan trọng nhất cần nhớ.",
+        "example": "안녕히 주무세요: Chúc ngủ ngon.",
+        "category": "Tổng ôn",
+        "imageHint": "👋"
+      },
+      {
+        "id": "th_kr_w5_2",
+        "term": "Tổng hợp: Cảm ơn & Xin lỗi",
+        "phonetic": "[감사와 사과]",
+        "vietnamese": "감사합니다 (Cảm ơn), 죄송합니다 / 미안합니다 (Xin lỗi), 괜찮아요 (Không sao)",
+        "definition": "Phép lịch sự tối thiểu trong giao tiếp tiếng Hàn.",
+        "example": "Đáp lại lời xin lỗi bằng 괜찮아요.",
+        "category": "Tổng ôn",
+        "imageHint": "🙏"
+      },
+      {
+        "id": "th_kr_w5_3",
+        "term": "Tổng hợp: Hỏi & Trả lời tên",
+        "phonetic": "[이름]",
+        "vietnamese": "이름이 뭐예요? -> 저는 체리입니다 / 제 이름은 체리입니다",
+        "definition": "Hỏi tên và giới thiệu tên của mình.",
+        "example": "Cherry: 저는 체리입니다.",
+        "category": "Tổng ôn",
+        "imageHint": "📛"
+      },
+      {
+        "id": "th_kr_w5_4",
+        "term": "Tổng hợp: Quốc tịch",
+        "phonetic": "[국적]",
+        "vietnamese": "어디서 오셨어요? -> 저는 베트남 사람입니다 / 베트남에서 왔어요",
+        "definition": "Hỏi xuất xứ và trả lời quốc tịch Việt Nam.",
+        "example": "한국 (Hàn Quốc), 미국 (Mỹ), 중국 (Trung Quốc).",
+        "category": "Tổng ôn",
+        "imageHint": "🇻🇳"
+      },
+      {
+        "id": "th_kr_w5_5",
+        "term": "Tổng hợp: Hỏi & Nói tuổi",
+        "phonetic": "[나이]",
+        "vietnamese": "몇 살이에요? -> 저는 10살이에요 (sip-sal-i-e-yo)",
+        "definition": "Hỏi tuổi tác và cấu trúc trả lời tuổi.",
+        "example": "10 tuổi: 십살 (sip-sal).",
+        "category": "Tổng ôn",
+        "imageHint": "🎂"
+      },
+      {
+        "id": "th_kr_w5_6",
+        "term": "Tổng hợp: Số đếm 1 đến 10",
+        "phonetic": "[숫자 1-10]",
+        "vietnamese": "일(1), 이(2), 삼(3), 사(4), 오(5), 육(6), 칠(7), 팔(8), 구(9), 십(10)",
+        "definition": "10 chữ số Hán Hàn cơ bản bắt buộc thuộc lòng.",
+        "example": "Ghép số: 20 là 이십, 30 là 삼십, 50 là 오십.",
+        "category": "Tổng ôn",
+        "imageHint": "🔢"
+      },
+      {
+        "id": "th_kr_w5_7",
+        "term": "Tổng hợp: Hàng lớn & Hỏi giá",
+        "phonetic": "[가격]",
+        "vietnamese": "백(100), 천(1.000), 만(10.000) & 얼마예요? (Bao nhiêu tiền?)",
+        "definition": "Hỏi giá tiền và đếm số tiền trong mua sắm.",
+        "example": "이거 얼마예요? (Cái này bao nhiêu tiền?).",
+        "category": "Tổng ôn",
+        "imageHint": "🏷️"
+      },
+      {
+        "id": "th_kr_w5_8",
+        "term": "Tổng hợp: Khen ngợi",
+        "phonetic": "[칭찬]",
+        "vietnamese": "맛있어요! (Ngon), 예뻐요! (Đẹp), 귀여워요! (Dễ thương), 아주 (Rất)",
+        "definition": "Các từ cảm thán khen ngợi trong cuộc sống hàng ngày.",
+        "example": "아주 맛있어요 (Rất ngon), 아주 귀여워요 (Rất dễ thương).",
+        "category": "Tổng ôn",
+        "imageHint": "🌟"
+      },
+      {
+        "id": "th_kr_w5_9",
+        "term": "Tổng hợp: Cảm xúc yêu thích",
+        "phonetic": "[감정]",
+        "vietnamese": "좋아해요 (Thích) & 사랑해요 (Yêu)",
+        "definition": "Bày tỏ cảm xúc yêu thương và sở thích.",
+        "example": "한국어 좋아해요 (Em thích tiếng Hàn).",
+        "category": "Tổng ôn",
+        "imageHint": "💖"
+      },
+      {
+        "id": "th_kr_w5_10",
+        "term": "Tổng hợp: Phản xạ giao tiếp",
+        "phonetic": "[대화]",
+        "vietnamese": "저기요 (Gọi người/phục vụ), 잠깐만요 (Đợi một chút), 여보세요 (Alo điện thoại), 또 만나요 (Hẹn gặp lại)",
+        "definition": "Các câu phản xạ thường ngày khi giao tiếp với người Hàn Quốc.",
+        "example": "여보세요! 잠깐만요! 또 만나요!",
+        "category": "Tổng ôn",
+        "imageHint": "🗣️"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w5_1",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi gặp cô giáo vào buổi sáng, câu chào lễ phép chuẩn mực là:",
+      "options": [
+        "안녕하세요, 선생님! (An-nyeong-ha-se-yo, seon-saeng-nim!)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "잘 자요 (Jal ja-yo)",
+        "몰라요 (Mol-la-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕하세요, 선생님! là lời chào lịch sự chuẩn mực gửi đến thầy cô giáo.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_2",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi tan học ra về, Cherry chào cô giáo đang ở lại lớp học bằng câu:",
+      "options": [
+        "안녕히 계세요, 선생님! (An-nyeong-hi gye-se-yo, seon-saeng-nim!)",
+        "안녕히 가세요, 선생님! (An-nyeong-hi ga-se-yo, seon-saeng-nim!)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "저기요 (Jeo-gi-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Người đi chào người ở lại là 안녕히 계세요 (kê-sê-yô: ở lại bình an).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_3",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu trả lời đầy đủ cho câu hỏi Bạn là người nước nào? (Tôi là người Việt Nam) là:",
+      "options": [
+        "저는 베트남 사람입니다 (Jeo-neun Be-teu-nam sa-ram im-ni-da)",
+        "저는 한국 사람입니다 (Jeo-neun Han-guk sa-ram im-ni-da)",
+        "저는 미국 사람입니다 (Jeo-neun Mi-guk sa-ram im-ni-da)",
+        "저는 중국 사람입니다 (Jeo-neun Jung-guk sa-ram im-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "베트남 사람 = người Việt Nam.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_4",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu Tên em là Cherry nói bằng tiếng Hàn là:",
+      "options": [
+        "저는 체리입니다 (Jeo-neun Che-ri im-ni-da)",
+        "저는 10살입니다 (Jeo-neun sip-sal im-ni-da)",
+        "저는 학생입니다 (Jeo-neun hak-saeng im-ni-da)",
+        "저는 선생님입니다 (Jeo-neun seon-saeng-nim im-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "저는 체리입니다 (Chờ nưn Cherry im-ni-da) = Tôi/Em là Cherry.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_5",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Số 10 trong tiếng Hàn đọc là:",
+      "options": [
+        "십 (sip)",
+        "일 (il)",
+        "오 (o)",
+        "백 (baek)"
+      ],
+      "correctIndex": 0,
+      "explanation": "10 là 십 (sip).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_6",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi đi cửa hàng ở Seoul, để hỏi Cái này giá bao nhiêu tiền?, em hỏi:",
+      "options": [
+        "이거 얼마예요? (I-geo eol-ma-ye-yo?)",
+        "이거 뭐예요? (I-geo mwo-ye-yo?)",
+        "누구예요? (Nu-gu-ye-yo?)",
+        "어디 가요? (Eo-di ga-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "이거 얼마예요? nghĩa là Cái này bao nhiêu tiền?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_7",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Món ăn này ngon quá! trong tiếng Hàn nói thế nào?",
+      "options": [
+        "맛있어요! (Ma-si-sseo-yo!)",
+        "예뻐요! (Yep-peo-yo!)",
+        "귀여워요! (Gwi-yeo-wo-yo!)",
+        "괜찮아요 (Gwaen-chan-a-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "맛있어요! (Ma-si-sseo-yo!) nghĩa là Ngon quá!",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_8",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Cái áo này đẹp quá! trong tiếng Hàn nói thế nào?",
+      "options": [
+        "예뻐요! (Yep-peo-yo!)",
+        "맛있어요! (Ma-si-sseo-yo!)",
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "몰라요 (Mol-la-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "예뻐요! (Yep-peo-yo! / dẹp-bồ-yô) nghĩa là Đẹp quá!",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_9",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Em bé hoặc chú cún con Dễ thương quá! nói là:",
+      "options": [
+        "귀여워요! (Gwi-yeo-wo-yo!)",
+        "맛있어요! (Ma-si-sseo-yo!)",
+        "실례합니다 (Sil-le-ham-ni-da)",
+        "감사합니다 (Gam-sa-ham-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "귀여워요! (Gwi-yeo-wo-yo! / khuy-dô-wò-dô) nghĩa là Dễ thương / Đáng yêu.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_10",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi nghe điện thoại, câu Alo chuẩn tiếng Hàn là:",
+      "options": [
+        "여보세요 (Yeo-bo-se-yo)",
+        "저기요 (Jeo-gi-yo)",
+        "잠깐만요 (Jam-kkan-man-yo)",
+        "또 만나요 (Tto man-na-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "여보세요 (Yeo-bo-se-yo / dòn-bu-sê-dô) là từ dùng để nói Alo khi nghe điện thoại.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_11",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Để gọi người phục vụ bàn trong quán ăn, ta nói từ gì?",
+      "options": [
+        "저기요 (Jeo-gi-yo)",
+        "여보세요 (Yeo-bo-se-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "잘 자요 (Jal ja-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "저기요 (Jeo-gi-yo) dùng để gọi ai đó / gọi phục vụ.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_12",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Xin đợi em một lát! trong tiếng Hàn nói là:",
+      "options": [
+        "잠깐만요 (Jam-kkan-man-yo)",
+        "괜찮아요 (Gwaen-chan-a-yo)",
+        "알겠어요 (Al-ge-sseo-yo)",
+        "사랑해요 (Sa-rang-hae-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "잠깐만요 (Jam-kkan-man-yo) nghĩa là Xin đợi một lát.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_13",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Số 100 và số 1.000 trong tiếng Hàn lần lượt là:",
+      "options": [
+        "백 (baek) và 천 (cheon)",
+        "천 (cheon) và 만 (man)",
+        "십 (sip) và 백 (baek)",
+        "일 (il) và 이 (i)"
+      ],
+      "correctIndex": 0,
+      "explanation": "100 là 백 (baek) và 1.000 là 천 (cheon).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_14",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Số 42 trong tiếng Hàn ghép từ 40 (사십) và 2 (이) sẽ đọc là:",
+      "options": [
+        "사십이 (sa-sip-i)",
+        "이십사 (i-sip-sa)",
+        "삼십이 (sam-sip-i)",
+        "오십사 (o-sip-sa)"
+      ],
+      "correctIndex": 0,
+      "explanation": "42 = 사십 (40) + 이 (2) = 사십이 (sa-sip-i).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_15",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu nói Con yêu bố mẹ! trong tiếng Hàn dùng từ nào?",
+      "options": [
+        "사랑해요 (Sa-rang-hae-yo)",
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "고마워요 (Go-ma-wo-yo)",
+        "안녕하세요 (An-nyeong-ha-se-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "사랑해요 (Sa-rang-hae-yo) nghĩa là Yêu / I love you.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_16",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi bạn hỏi Bạn có khỏe không?, em trả lời Vâng, tôi khỏe là:",
+      "options": [
+        "네, 잘 지내요 (Ne, jal ji-nae-yo)",
+        "아니요, 몰라요 (A-ni-yo, mol-la-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "감사합니다 (Gam-sa-ham-ni-da)"
+      ],
+      "correctIndex": 0,
+      "explanation": "네, 잘 지내요 (Nê, jal ji-nê-dô) = Vâng, tôi vẫn khỏe.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_17",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Từ Thích trong tiếng Hàn là:",
+      "options": [
+        "좋아해요 (Jo-a-hae-yo)",
+        "예뻐요 (Yep-peo-yo)",
+        "맛있어요 (Ma-si-sseo-yo)",
+        "귀여워요 (Gwi-yeo-wo-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "좋아해요 (Jo-a-hae-yo) nghĩa là Thích (like).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_18",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu Hẹn gặp lại nhé trong tiếng Hàn là:",
+      "options": [
+        "또 만나요 (Tto man-na-yo)",
+        "잘 자요 (Jal ja-yo)",
+        "누구세요? (Nu-gu-se-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "또 만나요 (Tto man-na-yo / tố mạn-nà-yô) nghĩa là Hẹn gặp lại nhé.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_19",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu hỏi Ai vậy? (Who is that?) trong tiếng Hàn là:",
+      "options": [
+        "누구예요? / 누구세요? (Nu-gu-ye-yo? / Nu-gu-se-yo?)",
+        "이름이 뭐예요? (I-reum-i mwo-ye-yo?)",
+        "어디예요? (Eo-di-ye-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "누구예요? hoặc 누구세요? nghĩa là Ai vậy? (Who is it?).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w5_20",
+      "lesson": "Đấu trường Tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Chúc ngủ ngon với người lớn trong gia đình bằng câu kính cẩn là:",
+      "options": [
+        "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "안녕하세요 (An-nyeong-ha-se-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo) là câu chúc ngủ ngon lễ phép nhất.",
+      "points": 100
+    }
+  ]
+}

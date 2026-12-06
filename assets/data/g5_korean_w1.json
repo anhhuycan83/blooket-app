@@ -1,0 +1,236 @@
+{
+  "id": "g5_korean_w1",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 1,
+  "title": "Bài 1: Chào Hỏi & Lễ Nghi Giao Tiếp",
+  "subTitle": "Xin chào, Tạm biệt, Cảm ơn, Xin lỗi & Chúc ngủ ngon",
+  "theory": {
+    "totalCards": 7,
+    "cards": [
+      {
+        "id": "th_kr_w1_1",
+        "term": "안녕하세요 (An-nyeong-ha-se-yo)",
+        "phonetic": "[an-nhon-ha-sê-yô]",
+        "vietnamese": "Xin chào (lịch sự, thông dụng nhất)",
+        "definition": "Lời chào lịch sự chuẩn mực trong tiếng Hàn dùng cho mọi tình huống hàng ngày.",
+        "example": "안녕하세요, 선생님! (Xin chào thầy/cô giáo!)",
+        "category": "1. Chào hỏi",
+        "imageHint": "👋"
+      },
+      {
+        "id": "th_kr_w1_2",
+        "term": "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "phonetic": "[an-nhon-hi ka-sê-yô]",
+        "vietnamese": "Chào tạm biệt (người ở lại chào người ĐI về: Đi bình an)",
+        "definition": "Dùng khi bạn ở lại và chào người khác đang chuẩn bị ra về (ga-se-yo: hãy đi).",
+        "example": "Cô giáo chào học sinh ra về: 안녕히 가세요!",
+        "category": "1. Chào hỏi",
+        "imageHint": "🚶"
+      },
+      {
+        "id": "th_kr_w1_3",
+        "term": "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "phonetic": "[an-nhon-hi kê-sê-yô]",
+        "vietnamese": "Chào tạm biệt (người đi chào người Ở LẠI: Ở lại bình an)",
+        "definition": "Dùng khi bạn ra về và chào người đang ở lại nơi đó (gye-se-yo: hãy ở lại).",
+        "example": "Học sinh chào cô giáo khi ra về: 안녕히 계세요, 선생님!",
+        "category": "1. Chào hỏi",
+        "imageHint": "🏫"
+      },
+      {
+        "id": "th_kr_w1_4",
+        "term": "감사합니다 (Gam-sa-ham-ni-da)",
+        "phonetic": "[kham-sa-ham-nì-tà]",
+        "vietnamese": "Xin cảm ơn (trang trọng, phổ biến)",
+        "definition": "Lời cảm ơn trang trọng và lịch sự nhất trong tiếng Hàn.",
+        "example": "선생님, 감사합니다! (Em cảm ơn cô giáo!)",
+        "category": "1. Chào hỏi",
+        "imageHint": "🙏"
+      },
+      {
+        "id": "th_kr_w1_5",
+        "term": "죄송합니다 (Jwe-song-ham-ni-da)",
+        "phonetic": "[chuê-soong-ham-nì-tà]",
+        "vietnamese": "Xin lỗi (lịch sự, kính cẩn)",
+        "definition": "Lời xin lỗi chân thành khi làm phiền hoặc làm sai điều gì đó.",
+        "example": "Đáp lại lời xin lỗi: 괜찮아요 (Khuyện-chan-nà-dô: Không sao đâu).",
+        "category": "1. Chào hỏi",
+        "imageHint": "🙇"
+      },
+      {
+        "id": "th_kr_w1_6",
+        "term": "저기요 (Jeo-gi-yo)",
+        "phonetic": "[chơ-ki-yô / chơ-ghi-yô]",
+        "vietnamese": "Xin lỗi cho tôi hỏi / Em ơi! (dùng gọi ai đó hoặc gọi phục vụ)",
+        "definition": "Từ thông dụng nhất khi muốn thu hút sự chú ý của ai đó hoặc gọi nhân viên quán.",
+        "example": "저기요! 물 좀 주세요. (Cho tôi hỏi/Em ơi! Cho tôi xin nước với).",
+        "category": "1. Chào hỏi",
+        "imageHint": "🙋"
+      },
+      {
+        "id": "th_kr_w1_7",
+        "term": "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo)",
+        "phonetic": "[an-nhon-hi chu-mu-sê-yô]",
+        "vietnamese": "Chúc ngủ ngon (kính ngữ dành cho người lớn/bố mẹ)",
+        "definition": "Câu chúc ngủ ngon trang trọng, lễ phép trước khi đi ngủ.",
+        "example": "Chúc bố mẹ ngủ ngon: 아빠, 엄마, 안녕히 주무세요!",
+        "category": "1. Chào hỏi",
+        "imageHint": "🌙"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w1_1",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Câu nào sau đây là lời chào lịch sự và phổ biến nhất trong tiếng Hàn?",
+      "options": [
+        "안녕하세요 (An-nyeong-ha-se-yo)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕하세요 (An-nyeong-ha-se-yo) là câu chào xin chào lịch sự, dùng cho mọi người.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_2",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi bạn là người RA VỀ, bạn chào người Ở LẠI như thế nào?",
+      "options": [
+        "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "저기요 (Jeo-gi-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕히 계세요 (kê-sê-yô) có gốc từ 계시다 (ở lại), nghĩa là Chúc bạn ở lại bình an.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_3",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi bạn Ở LẠI và chào một người bạn RA VỀ, bạn nói câu gì?",
+      "options": [
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "미안합니다 (Mi-an-ham-ni-da)",
+        "몰라요 (Mol-la-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕히 가세요 (ka-sê-yô) có gốc từ 가다 (đi), nghĩa là Chúc bạn đi bình an / Đi về cẩn thận nhé.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_4",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Từ nào mang nghĩa là Xin cảm ơn trong tiếng Hàn?",
+      "options": [
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "실례합니다 (Sil-le-ham-ni-da)",
+        "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo)",
+        "아니요 (A-ni-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "감사합니다 (Gam-sa-ham-ni-da) hoặc 고맙습니다 là lời cảm ơn lịch sự.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_5",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi lỡ làm rơi đồ của bạn hoặc muốn xin lỗi chân thành, em nói câu gì?",
+      "options": [
+        "죄송합니다 (Jwe-song-ham-ni-da)",
+        "맛있어요 (Ma-si-sseo-yo)",
+        "안녕하세요 (An-nyeong-ha-se-yo)",
+        "네, 알겠어요 (Ne, al-ge-sseo-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "죄송합니다 (chuê-soong-ham-nì-tà) hoặc 미안합니다 mang nghĩa Xin lỗi.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_6",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi vào quán ăn muốn gọi người phục vụ hoặc xin phép hỏi đường, em dùng từ gì?",
+      "options": [
+        "저기요 (Jeo-gi-yo)",
+        "잘 자요 (Jal ja-yo)",
+        "아니요 (A-ni-yo)",
+        "몰라요 (Mol-la-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "저기요 (Jeo-gi-yo / chơ-ki-yô) nghĩa là Xin lỗi cho tôi hỏi / Bạn ơi / Em ơi.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_7",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Trước khi đi ngủ, Cherry muốn chúc bố mẹ ngủ ngon thì nói câu nào?",
+      "options": [
+        "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo)",
+        "안녕히 가세요 (An-nyeong-hi ga-se-yo)",
+        "어디서 오셨어요? (Eo-di-seo o-syeo-sseo-yo?)",
+        "얼마예요? (Eol-ma-ye-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "안녕히 주무세요 (An-nyeong-hi ju-mu-se-yo) là câu chúc ngủ ngon lễ phép với người lớn.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_8",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Cặp từ Vâng / Không trong tiếng Hàn lần lượt là:",
+      "options": [
+        "네 (Ne) / 아니요 (A-ni-yo)",
+        "감사 (Gam-sa) / 죄송 (Jwe-song)",
+        "안녕 (An-nyeong) / 잘자 (Jal-ja)",
+        "이거 (I-geo) / 저거 (Jeo-geo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "네 (Ne / Đê) = Vâng, dạ; 아니요 (A-ni-yo) = Không.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_9",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi cô giáo dặn dò và em muốn nói Tôi hiểu rồi, em dùng câu nào?",
+      "options": [
+        "네, 알겠어요 (Ne, al-ge-sseo-yo)",
+        "몰라요 (Mol-la-yo)",
+        "실례합니다 (Sil-le-ham-ni-da)",
+        "어떻게 지내요? (Eo-tteoh-ge ji-nae-yo?)"
+      ],
+      "correctIndex": 0,
+      "explanation": "네, 알겠어요 (Nê, al-ge-sseo-yo) nghĩa là Vâng, em/tôi đã hiểu rồi.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w1_10",
+      "lesson": "Chào hỏi tiếng Hàn",
+      "type": "multiple_choice",
+      "question": "Khi ai đó nói 죄송합니다 (Xin lỗi), em đáp lại lịch sự Không sao đâu bằng câu gì?",
+      "options": [
+        "괜찮아요 (Gwaen-chan-a-yo)",
+        "감사합니다 (Gam-sa-ham-ni-da)",
+        "안녕히 계세요 (An-nyeong-hi gye-se-yo)",
+        "잠깐만요 (Jam-kkan-man-yo)"
+      ],
+      "correctIndex": 0,
+      "explanation": "괜찮아요 (Khuyện-chan-nà-dô) nghĩa là Không sao đâu / Không có vấn đề gì.",
+      "points": 100
+    }
+  ]
+}

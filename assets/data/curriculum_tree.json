@@ -1,5 +1,5 @@
 {
-  "backendVersion": "1.1.0",
+  "backendVersion": "1.2.0",
   "grades": [
     {
       "id": "g5",
@@ -408,6 +408,73 @@
               "isHighlighted": true
             }
           ]
+        },
+        {
+          "id": "korean",
+          "name": "Tiếng Hàn (Korea)",
+          "englishName": "Korean Basic (Kanata)",
+          "icon": "school",
+          "color": "#DB2777",
+          "accentColor": "#FDF2F8",
+          "description": "Tiếng Hàn Kanata: Chào hỏi, Giới thiệu, Số đếm, Khen ngợi & Đấu trường Blooket",
+          "totalWeeks": 5,
+          "weeks": [
+            {
+              "weekNumber": 1,
+              "title": "W1",
+              "subTitle": "Chào Hỏi & Lễ Nghi",
+              "badge": "7 Thẻ • 10 Câu",
+              "emoji": "👋",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 2,
+              "title": "W2",
+              "subTitle": "Bản Thân & Quốc Gia",
+              "badge": "6 Thẻ • 10 Câu",
+              "emoji": "🇰🇷",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 3,
+              "title": "W3",
+              "subTitle": "Số Đếm & Mua Sắm",
+              "badge": "5 Thẻ • 10 Câu",
+              "emoji": "🔢",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 4,
+              "title": "W4",
+              "subTitle": "Khen Ngợi & Cảm Xúc",
+              "badge": "6 Thẻ • 10 Câu",
+              "emoji": "💖",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 5,
+              "title": "W5",
+              "subTitle": "Đấu Trường Tiếng Hàn 👑",
+              "badge": "👑 Đấu Trường",
+              "emoji": "👑",
+              "color": "#B45309",
+              "bgColor": "#FFFBEB",
+              "borderColor": "#D97706",
+              "isHighlighted": true
+            }
+          ]
         }
       ]
     },
@@ -594,7 +661,83 @@
           "weeks": []
         }
       ]
+    },
+    {
+      "id": "korea",
+      "name": "Tiếng Hàn",
+      "gradeNumber": 5,
+      "enabled": true,
+      "badge": "Mới 🇰🇷",
+      "subjects": [
+        {
+          "id": "korean",
+          "name": "Tiếng Hàn (Korea)",
+          "englishName": "Korean Basic (Kanata)",
+          "icon": "school",
+          "color": "#DB2777",
+          "accentColor": "#FDF2F8",
+          "description": "Tiếng Hàn Kanata: Chào hỏi, Giới thiệu, Số đếm, Khen ngợi & Đấu trường Blooket",
+          "totalWeeks": 5,
+          "weeks": [
+            {
+              "weekNumber": 1,
+              "title": "W1",
+              "subTitle": "Chào Hỏi & Lễ Nghi",
+              "badge": "7 Thẻ • 10 Câu",
+              "emoji": "👋",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 2,
+              "title": "W2",
+              "subTitle": "Bản Thân & Quốc Gia",
+              "badge": "6 Thẻ • 10 Câu",
+              "emoji": "🇰🇷",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 3,
+              "title": "W3",
+              "subTitle": "Số Đếm & Mua Sắm",
+              "badge": "5 Thẻ • 10 Câu",
+              "emoji": "🔢",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 4,
+              "title": "W4",
+              "subTitle": "Khen Ngợi & Cảm Xúc",
+              "badge": "6 Thẻ • 10 Câu",
+              "emoji": "💖",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 5,
+              "title": "W5",
+              "subTitle": "Đấu Trường Tiếng Hàn 👑",
+              "badge": "👑 Đấu Trường",
+              "emoji": "👑",
+              "color": "#B45309",
+              "bgColor": "#FFFBEB",
+              "borderColor": "#D97706",
+              "isHighlighted": true
+            }
+          ]
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-11-26T21:00:00Z"
+  "lastUpdated": "2026-11-27T08:00:00Z"
 }

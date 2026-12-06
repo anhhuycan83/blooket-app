@@ -20,10 +20,23 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.9';
-  static const int currentBuild = 9;
+  static const String currentVersion = '1.0.10';
+  static const int currentBuild = 10;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.10',
+      date: '27/11/2026',
+      build: 'Build 10',
+      summary: 'Mở rộng môn học mới: Tiếng Hàn (Korea - Kanata Basic)',
+      features: [
+        'Tích hợp môn học mới Tiếng Hàn (Korea) với 5 tuần học đầy đủ, 34 thẻ Flashcard và 60 câu hỏi Blooket trắc nghiệm.',
+        'Hỗ trợ truy cập linh hoạt: vừa có thẻ môn học trong Lớp 5, vừa có Tab Tiếng Hàn riêng trên thanh điều hướng đầu trang.',
+        'Lộ trình bài học chuẩn Kanata: Chào hỏi & Lễ nghi, Giới thiệu bản thân, Số đếm & Mua sắm, Khen ngợi & Cảm xúc, và Đấu trường Blooket Tiếng Hàn 👑.',
+        'Đồng bộ toàn bộ ngân hàng câu hỏi Tiếng Hàn vào gói dữ liệu offline và Backend API v1.2.0.',
+      ],
+      fixes: [],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.9',
       date: '27/11/2026',
