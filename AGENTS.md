@@ -1,18 +1,42 @@
-# AGENTS.md — Hướng Dẫn Frontend (Blooket App)
+# AGENTS.md — Hướng Dẫn Ngữ Cảnh Dự Án Blooket Ôn Luyện
 
-1. **Chiến thuật Git Branching chuẩn hóa (BẮT BUỘC TUÂN THỦ):**
+Khi bắt đầu làm việc trong workspace `android-blooket` ở bất kỳ session nào, hãy tuân thủ các nguyên tắc sau:
+
+1. **Đọc `NEXT_BUILD_NOTES.md` trước tiên** để nắm backlog, chiến thuật phân nhánh và quy trình release.
+2. **Kiến trúc 2 repo tách biệt:**
+   * `backend/` -> `https://github.com/anhhuycan83/blooket-backend.git` (API Node.js + dữ liệu Server-Driven UI tại `backend/data/`).
+   * `frontend/` -> `https://github.com/anhhuycan83/blooket-app.git` (Flutter Web & Android).
+3. **Chiến thuật Git Branching & CI/CD Frontend (BẮT BUỘC TUÂN THỦ):**
    * **Nhánh `uat` (Pre-release):**
-     * Mọi code thay đổi, sửa lỗi, tính năng mới từ các nhánh feature (`feat/*`, `fix/*`) **bắt buộc phải merge vào `uat` trước**.
-     * **Quy tắc:** Mỗi lần merge vào `uat`, phải tăng phiên bản ứng dụng (`version: X.Y.Z+build` trong `pubspec.yaml`, cập nhật `release_notes_data.dart` và `RELEASE_NOTES.md`).
-     * Khi push vào `uat`: GitHub Actions (`android_deploy.yml`) sẽ tự động build **file APK** và tải lên **Firebase App Distribution** cho nhóm testers (`blooket-app-tester`).
+     * Mọi thay đổi code frontend từ các nhánh feature (`feat/*`, `fix/*`) **phải merge vào `uat` trước**.
+     * **Bắt buộc:** Trước khi merge vào `uat`, phải tăng version (`version: X.Y.Z+build` trong `frontend/pubspec.yaml`, cập nhật `release_notes_data.dart` và `RELEASE_NOTES.md`).
+     * Khi push/merge vào `uat`: GitHub Actions (`android_deploy.yml`) sẽ tự động build **file APK** và đẩy lên **Firebase App Distribution** cho nhóm testers (`blooket-app-tester`).
    * **Nhánh `main` (Production Release):**
-     * **Tuyệt đối KHÔNG push hoặc merge code trực tiếp từ nhánh feature vào `main`**.
-     * `main` chỉ nhận code merge từ `uat` khi người dùng yêu cầu phát hành chính thức phiên bản đó lên Google Play.
-     * Khi merge `uat` vào `main`: GitHub Actions sẽ tự động build **file AAB** đẩy lên **Google Play Console** (track Closed Testing/Production) và build **Web Release** deploy lên server Armbian.
+     * **Tuyệt đối KHÔNG merge thẳng feature branch vào `main`**.
+     * Chỉ merge code từ `uat` sang `main` khi phiên bản test trên Firebase đã được xác nhận sẵn sàng phát hành.
+     * Khi merge vào `main`: GitHub Actions sẽ tự động build **file AAB** đẩy lên **Google Play Console** (track Closed Testing/Production) và build **Web Release** deploy lên server Armbian.
+4. **Version độc lập giữa Backend & Frontend:**
+   * **Backend:** Mỗi lần sửa dữ liệu (`data/`) hoặc code (`src/`) ở `backend/`, phải tăng `"backendVersion"` trong `backend/data/curriculum_tree.json` (và `"version"` trong `backend/package.json` khi sửa code API).
+   * **Frontend:** Quản lý qua `frontend/pubspec.yaml` và `frontend/lib/services/release_notes_data.dart`.
+5. **Quy ước Subject ID hiện hành (không đặt trùng):**
+   * Lớp 5 (`grade: 5`): `english`, `math`, `science` (Cambridge EN), `geography` (Địa Lý), `science_vn` (Khoa Học 5 Tiếng Việt HK1).
+   * TOEIC (`grade: 0`): `ets_2026_lc`, `ets_2026_rc`, `ets_2026_all` (placeholder: `ets_2024`, `ets_2023`).
+   * Icon Flutter hiện có sẵn trên bản live: `"school"`, `"calculate"`, `"science"`.
+6. **Trạng thái nền tảng:**
+   * Đang chạy **Web** & **Android** (Google Play Closed Testing 14 ngày & Firebase Tester).
+   * **iOS / TestFlight chưa triển khai** vào thời điểm này — không tự động thêm file/workflow iOS khi chưa có yêu cầu.
 
-2. **Trạng thái hiện tại trên `uat` (v1.0.7 - Build 7):**
-   * Đã sửa lỗi tiêu đề AppBar mobile bị 2 badge cờ và streak đè lên chữ.
-   * Đã tách biệt và hiển thị thông tin phiên bản Backend (`BE v...`) độc lập ở Footer và màn hình Cài đặt (`About`), không còn hiển thị text `(Live via Cloudflare)`.
-   * Đã bổ sung `RefreshIndicator` kéo xuống làm mới bài học từ Backend.
+---
 
-3. **Phạm vi nền tảng:** Chỉ tập trung Web & Android. **Chưa triển khai iOS / TestFlight** vào thời điểm này.
+## Ghi chú xác thực Git Bitbucket (Tài khoản công ty Hudson)
+* Link tập trung duy nhất để tạo Token cho Git commands trên Bitbucket:
+  👉 **https://id.atlassian.com/manage-profile/security/api-tokens**
+* **Bắt buộc phải cấp đầy đủ 6 quyền (permissions/scopes):**
+  1. `read:user:bitbucket`
+  2. `read:workspace:bitbucket`
+  3. `read:repository:bitbucket`
+  4. `write:repository:bitbucket`
+  5. `read:pullrequest:bitbucket`
+  6. `write:pullrequest:bitbucket`
+* Profile git tương ứng lưu tại: `C:\Users\huy\.gitconfig-hudson` (tự động nạp khi làm việc với repo Bitbucket).
+

@@ -20,10 +20,23 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.8';
-  static const int currentBuild = 8;
+  static const String currentVersion = '1.0.9';
+  static const int currentBuild = 9;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.9',
+      date: '27/11/2026',
+      build: 'Build 9',
+      summary: 'Cải thiện giao diện câu hỏi Blooket & Tối ưu hiển thị đáp án dài',
+      features: [
+        'Chuyển 4 đáp án Blooket từ lưới 2×2 cố định sang danh sách dọc 1 cột, hỗ trợ tự động xuống dòng khi nội dung dài.',
+        'Tối ưu chiều cao động cho từng thẻ đáp án, đảm bảo hiển thị đầy đủ nội dung trên mọi kích thước màn hình thiết bị di động.',
+      ],
+      fixes: [
+        'Khắc phục tình trạng 4 đáp án bị cắt chữ, tràn viền hoặc không đủ chỗ hiển thị trên màn hình nhỏ.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.8',
       date: '27/11/2026',

@@ -336,19 +336,14 @@ class _FlagCardsGameScreenState extends State<FlagCardsGameScreen> {
                   ),
                 ),
 
-              // 4 Blooket Answer Choices (2x2 Grid)
+              // 4 Blooket Answer Choices (vertical list with wrap text)
               Expanded(
                 flex: 4,
                 child: Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
-                  child: GridView.builder(
+                  child: ListView.builder(
                     physics: const NeverScrollableScrollPhysics(),
-                    gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: 2,
-                      crossAxisSpacing: 14,
-                      mainAxisSpacing: 14,
-                      childAspectRatio: 2.3,
-                    ),
+                    shrinkWrap: true,
                     itemCount: _currentOptions.length,
                     itemBuilder: (context, index) {
                       final optionText = _currentOptions[index];
@@ -369,56 +364,62 @@ class _FlagCardsGameScreenState extends State<FlagCardsGameScreen> {
                         }
                       }
 
-                      return InkWell(
-                        borderRadius: BorderRadius.circular(18),
-                        onTap: () => _handleOptionSelect(index),
-                        child: AnimatedContainer(
-                          duration: const Duration(milliseconds: 200),
-                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-                          decoration: BoxDecoration(
-                            color: cardColor,
-                            borderRadius: BorderRadius.circular(18),
-                            border: Border.all(color: borderColor, width: 2),
-                            boxShadow: [
-                              BoxShadow(
-                                color: cardColor.withOpacity(0.3),
-                                offset: const Offset(0, 6),
-                                blurRadius: 10,
-                              ),
-                            ],
-                          ),
-                          child: Row(
-                            children: [
-                              Container(
-                                width: 34,
-                                height: 34,
-                                decoration: BoxDecoration(
-                                  color: Colors.white.withOpacity(0.25),
-                                  borderRadius: BorderRadius.circular(10),
+                      return Padding(
+                        padding: EdgeInsets.only(
+                          bottom: index < _currentOptions.length - 1 ? 14 : 0,
+                        ),
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(18),
+                          onTap: () => _handleOptionSelect(index),
+                          child: AnimatedContainer(
+                            duration: const Duration(milliseconds: 200),
+                            padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 16),
+                            decoration: BoxDecoration(
+                              color: cardColor,
+                              borderRadius: BorderRadius.circular(18),
+                              border: Border.all(color: borderColor, width: 2),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: cardColor.withOpacity(0.3),
+                                  offset: const Offset(0, 6),
+                                  blurRadius: 10,
                                 ),
-                                child: Center(
-                                  child: Text(
-                                    _optionPrefixes[index % 4],
-                                    style: const TextStyle(
-                                      color: Colors.white,
-                                      fontWeight: FontWeight.w900,
-                                      fontSize: 16,
+                              ],
+                            ),
+                            child: Row(
+                              children: [
+                                Container(
+                                  width: 34,
+                                  height: 34,
+                                  decoration: BoxDecoration(
+                                    color: Colors.white.withOpacity(0.25),
+                                    borderRadius: BorderRadius.circular(10),
+                                  ),
+                                  child: Center(
+                                    child: Text(
+                                      _optionPrefixes[index % 4],
+                                      style: const TextStyle(
+                                        color: Colors.white,
+                                        fontWeight: FontWeight.w900,
+                                        fontSize: 16,
+                                      ),
                                     ),
                                   ),
                                 ),
-                              ),
-                              const SizedBox(width: 12),
-                              Expanded(
-                                child: Text(
-                                  optionText,
-                                  style: const TextStyle(
-                                    color: Colors.white,
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.bold,
+                                const SizedBox(width: 14),
+                                Expanded(
+                                  child: Text(
+                                    optionText,
+                                    softWrap: true,
+                                    style: const TextStyle(
+                                      color: Colors.white,
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.bold,
+                                    ),
                                   ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ),
                       );
