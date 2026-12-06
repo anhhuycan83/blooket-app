@@ -7,6 +7,17 @@ on:
       - main
     tags:
       - 'v*'
+    # Only rebuild the APK/AAB when app sources actually change.
+    # Docs (README, AGENTS.md, NEXT_BUILD_NOTES.md, RELEASE_NOTES.md) no longer
+    # trigger a 3-minute Android build. NOTE: GitHub does not evaluate `paths`
+    # for tag pushes, so `git push --tags v*` still produces a Play release.
+    paths:
+      - 'lib/**'
+      - 'assets/**'
+      - 'pubspec.yaml'
+      - 'pubspec.lock'
+      - 'android/**'
+      - '.github/workflows/android_deploy.yml'
   workflow_dispatch:
     inputs:
       target:
