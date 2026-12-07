@@ -76,6 +76,7 @@ jobs:
         run: |
           if [ -z "$CF_API_TOKEN" ]; then
             echo "CLOUDFLARE_API_TOKEN not configured -> skipping cache purge"
+            echo "::notice title=Cloudflare::Skipped - secret CLOUDFLARE_API_TOKEN is not set"
             exit 0
           fi
           ZONE_ID=$(curl -s -H "Authorization: Bearer $CF_API_TOKEN"             "https://api.cloudflare.com/client/v4/zones?name=huypham.io.vn"             | jq -r '.result[0].id // empty')
@@ -88,6 +89,7 @@ jobs:
           echo "$RESP"
           if echo "$RESP" | jq -e '.success == true' > /dev/null 2>&1; then
             echo "Cloudflare cache purged successfully"
+            echo "::notice title=Cloudflare::Purged zone $ZONE_ID (purge_everything)"
           else
             echo "::warning title=Cloudflare::Cache purge returned an error (non-fatal)"
           fi
