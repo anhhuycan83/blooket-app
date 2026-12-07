@@ -20,10 +20,24 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.11';
-  static const int currentBuild = 11;
+  static const String currentVersion = '1.0.12';
+  static const int currentBuild = 12;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.12',
+      date: '07/12/2026',
+      build: 'Build 12',
+      summary: 'Tiếng Trung tự nhận diện & Tuỳ chỉnh tốc độ giọng đọc',
+      features: [
+        'Hỗ trợ thêm tiếng Trung (zh-CN): tự nhận diện chữ Hán và chọn giọng Trung, nâng tổng số ngôn ngữ đọc tự động lên 4 (Việt / Anh / Hàn / Trung).',
+        'Thêm mục Cài đặt → Giọng đọc & Tốc độ: thanh trượt 0.50x–2.00x, 4 mức nhanh chọn, nút nghe thử từng ngôn ngữ.',
+        'Tốc độ đọc được lưu lại trên thiết bị, áp dụng ngay cho mọi bài học.',
+      ],
+      fixes: [
+        'Đổi tốc độ đọc mặc định từ 0.45x lên 1.00x (tốc độ bình thường) — trước đây đọc quá chậm và thiếu tự nhiên.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.11',
       date: '06/12/2026',

@@ -61,12 +61,28 @@ Dự án áp dụng quy trình kiểm thử trước phát hành nghiêm ngặt 
 | Nội dung trên màn hình | Giọng app yêu cầu | Locale |
 |---|---|---|
 | Chữ Hàn (Hangul): `안녕하세요` | Korean | `ko-KR` |
+| Chữ Hán (Trung): `你好` | Chinese | `zh-CN` |
 | Tiếng Việt có dấu: `Địa Lý`, `Tên bạn là gì?` | Vietnamese | `vi-VN` |
 | Còn lại (Anh Văn, Toán, TOEIC, Cambridge) | English | `en-US` |
-| ⚠️ Chữ Hán (Trung): `中国` | **chưa tự nhận diện** → tạm đọc `en-US` | `zh-CN` *(chưa bật)* |
+
+**Thứ tự nhận diện:** Hangul → Hán → Việt (có dấu) → Anh.
 
 > ⚠️ **Quan trọng:** nếu máy chưa cài voice của ngôn ngữ đó, trình duyệt sẽ **tự fallback** sang giọng khác → nghe ngọng/sai dù app đã yêu cầu đúng locale.
 > ⇒ Cài voice **trước**, rồi mới đánh giá chất lượng đọc.
+
+### 0️⃣ Tuỳ chỉnh tốc độ đọc trong app
+
+`Cài đặt ⚙️` → **Giọng đọc & Tốc độ**:
+
+| Mục | Giá trị |
+|---|---|
+| Mặc định | **1.00x** (tốc độ bình thường) |
+| Phạm vi | `0.50x` – `2.00x` (bước `0.05`) |
+| Mức nhanh chọn | `0.75x` · `1.00x` · `1.25x` · `1.50x` |
+| Nghe thử | 4 nút: 🇻🇳 Việt · 🇬🇧 Anh · 🇰🇷 Hàn · 🇨🇳 Trung |
+| Lưu trữ | `shared_preferences` key `blooket_speech_rate` |
+
+> Kỹ thuật: Android `TextToSpeech.setSpeechRate()` và Web `SpeechSynthesisUtterance.rate` đều dùng thang **1.0 = bình thường**, nên giá trị trong app là trực tiếp.
 
 ---
 

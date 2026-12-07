@@ -1,10 +1,31 @@
 import 'package:flutter/material.dart';
 import '../../services/data_service.dart';
 import '../../services/release_notes_data.dart';
+import '../../services/storage_service.dart';
+import '../../services/tts_service.dart';
 import '../theme/app_theme.dart';
 
-class SettingsScreen extends StatelessWidget {
+class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
+
+  @override
+  State<SettingsScreen> createState() => _SettingsScreenState();
+}
+
+class _SettingsScreenState extends State<SettingsScreen> {
+  double _speechRate = TtsService.defaultRate;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadSpeechRate();
+  }
+
+  Future<void> _loadSpeechRate() async {
+    final rate = await StorageService().getSpeechRate();
+    if (!mounted) return;
+    setState(() => _speechRate = rate);
+  }
 
   void _showAboutDialog(BuildContext context) {
     showDialog(
@@ -113,6 +134,126 @@ class SettingsScreen extends StatelessWidget {
         ),
       ],
     );
+  }
+
+  Future<void> _showVoiceSpeedDialog() async {
+    double temp = _speechRate;
+
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => StatefulBuilder(
+        builder: (dialogContext, setDialogState) {
+          Future<void> apply(double value) async {
+            setDialogState(() => temp = value);
+            await TtsService().setSpeechRate(value);
+          }
+
+          return AlertDialog(
+            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+            title: const Row(
+              children: [
+                Icon(Icons.speed_rounded, color: AppColors.primary),
+                SizedBox(width: 8),
+                Text('Tốc độ giọng đọc', style: TextStyle(fontWeight: FontWeight.bold)),
+              ],
+            ),
+            content: SizedBox(
+              width: 400,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${TtsService.describeRate(temp)} — ${temp.toStringAsFixed(2)}x',
+                    style: const TextStyle(
+                      fontWeight: FontWeight.bold,
+                      color: AppColors.primary,
+                      fontSize: 15,
+                    ),
+                  ),
+                  Slider(
+                    value: temp,
+                    min: TtsService.minRate,
+                    max: TtsService.maxRate,
+                    divisions: 30,
+                    label: '${temp.toStringAsFixed(2)}x',
+                    activeColor: AppColors.primary,
+                    onChanged: (v) => apply(v),
+                  ),
+                  const Text(
+                    '1.00x = tốc độ bình thường',
+                    style: TextStyle(fontSize: 11, color: AppColors.textMuted),
+                  ),
+                  const SizedBox(height: 10),
+                  Wrap(
+                    spacing: 8,
+                    children: [0.75, 1.0, 1.25, 1.5].map((r) {
+                      final selected = (temp - r).abs() < 0.01;
+                      return ChoiceChip(
+                        label: Text('${r.toStringAsFixed(2)}x'),
+                        selected: selected,
+                        onSelected: (_) => apply(r),
+                      );
+                    }).toList(),
+                  ),
+                  const Divider(height: 24),
+                  const Text(
+                    'NGHE THỬ',
+                    style: TextStyle(
+                      fontSize: 11,
+                      fontWeight: FontWeight.bold,
+                      letterSpacing: 0.8,
+                      color: AppColors.textMuted,
+                    ),
+                  ),
+                  const SizedBox(height: 8),
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      OutlinedButton(
+                        onPressed: () => TtsService().speakSample('vi-VN'),
+                        child: const Text('🇻🇳 Việt'),
+                      ),
+                      OutlinedButton(
+                        onPressed: () => TtsService().speakSample('en-US'),
+                        child: const Text('🇬🇧 Anh'),
+                      ),
+                      OutlinedButton(
+                        onPressed: () => TtsService().speakSample('ko-KR'),
+                        child: const Text('🇰🇷 Hàn'),
+                      ),
+                      OutlinedButton(
+                        onPressed: () => TtsService().speakSample('zh-CN'),
+                        child: const Text('🇨🇳 Trung'),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+            actions: [
+              TextButton(
+                onPressed: () => apply(TtsService.defaultRate),
+                child: const Text('Mặc định (1.00x)'),
+              ),
+              ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.primary,
+                  foregroundColor: Colors.white,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                ),
+                onPressed: () => Navigator.pop(dialogContext),
+                child: const Text('Xong', style: TextStyle(fontWeight: FontWeight.bold)),
+              ),
+            ],
+          );
+        },
+      ),
+    );
+
+    if (!mounted) return;
+    setState(() => _speechRate = TtsService().speechRate);
   }
 
   @override
@@ -248,6 +389,7 @@ class SettingsScreen extends StatelessWidget {
                 child: Column(
                   children: [
                     ListTile(
+                      key: const ValueKey('tts_speed_tile'),
                       leading: Container(
                         padding: const EdgeInsets.all(8),
                         decoration: BoxDecoration(
@@ -257,11 +399,17 @@ class SettingsScreen extends StatelessWidget {
                         child: const Icon(Icons.record_voice_over_rounded, color: AppColors.accentDark),
                       ),
                       title: const Text(
-                        'Text-To-Speech (Phát âm)',
+                        'Giọng đọc & Tốc độ',
                         style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                       ),
-                      subtitle: const Text('Giọng đọc chuẩn bản xứ tiếng Anh (en-US)'),
-                      trailing: const Icon(Icons.check_circle_rounded, color: AppColors.success, size: 20),
+                      subtitle: Text(
+                        '${TtsService.describeRate(_speechRate)} • ${_speechRate.toStringAsFixed(2)}x\n'
+                        'Việt / Anh / Hàn / Trung — tự nhận diện theo nội dung',
+                        style: const TextStyle(fontSize: 12, height: 1.35),
+                      ),
+                      isThreeLine: true,
+                      trailing: const Icon(Icons.tune_rounded, color: AppColors.primary),
+                      onTap: _showVoiceSpeedDialog,
                     ),
                     const Divider(height: 1, indent: 56),
                     ListTile(

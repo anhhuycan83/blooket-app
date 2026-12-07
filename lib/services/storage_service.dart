@@ -10,6 +10,18 @@ class StorageService {
   static const String _progressKeyPrefix = 'blooket_progress_';
   static const String _totalFlagsKey = 'blooket_total_flags';
   static const String _streakKey = 'blooket_daily_streak';
+  static const String _speechRateKey = 'blooket_speech_rate';
+
+  /// Speaking rate for TTS. 1.0 = normal speed.
+  Future<double> getSpeechRate() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getDouble(_speechRateKey) ?? 1.0;
+  }
+
+  Future<void> setSpeechRate(double rate) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setDouble(_speechRateKey, rate);
+  }
 
   Future<WeekProgress> getProgress(String lessonId) async {
     final prefs = await SharedPreferences.getInstance();

@@ -4,6 +4,21 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🚀 [v1.0.12] - 2026-12-07 (Build 12)
+### ✨ Tính năng mới & Cải tiến:
+* **Hỗ trợ tiếng Trung (zh-CN):**
+  * Tự nhận diện chữ Hán (CJK: `U+4E00–U+9FFF`, `U+3400–U+4DBF`) → chọn giọng `zh-CN`.
+  * Nâng tổng số ngôn ngữ đọc tự động lên **4**: Việt (`vi-VN`), Anh (`en-US`), Hàn (`ko-KR`), Trung (`zh-CN`).
+* **Tuỳ chỉnh tốc độ giọng đọc (Cài đặt → Giọng đọc & Tốc độ):**
+  * Thanh trượt **0.50x – 2.00x**, 4 mức nhanh chọn: 0.75x / 1.00x / 1.25x / 1.50x.
+  * Nút **Nghe thử** riêng cho từng ngôn ngữ (🇻🇳 Việt · 🇬🇧 Anh · 🇰🇷 Hàn · 🇨🇳 Trung).
+  * Tốc độ được lưu trên thiết bị (`shared_preferences`) và áp dụng ngay.
+
+### 🐛 Sửa lỗi (Bug Fixes):
+* **Tốc độ đọc mặc định: `0.45` → `1.00`** (tốc độ bình thường). Trước đây app ép đọc rất chậm nên nghe thiếu tự nhiên, đặc biệt với tiếng Hàn.
+
+---
+
 ## 🚀 [v1.0.11] - 2026-12-06 (Build 11)
 ### ✨ Tính năng mới & Cải tiến:
 * **Tự nhận diện ngôn ngữ khi đọc (TTS đa ngôn ngữ):**
