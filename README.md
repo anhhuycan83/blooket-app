@@ -54,6 +54,114 @@ Dự án áp dụng quy trình kiểm thử trước phát hành nghiêm ngặt 
 
 ---
 
+## 🔊 Cài Đặt Giọng Đọc (TTS Voices) — Việt / Anh / Hàn / Trung
+
+Ứng dụng **tự chọn giọng theo nội dung** (`lib/services/tts_service.dart` → `TtsService.detectLanguage`):
+
+| Nội dung trên màn hình | Giọng app yêu cầu | Locale |
+|---|---|---|
+| Chữ Hàn (Hangul): `안녕하세요` | Korean | `ko-KR` |
+| Tiếng Việt có dấu: `Địa Lý`, `Tên bạn là gì?` | Vietnamese | `vi-VN` |
+| Còn lại (Anh Văn, Toán, TOEIC, Cambridge) | English | `en-US` |
+| ⚠️ Chữ Hán (Trung): `中国` | **chưa tự nhận diện** → tạm đọc `en-US` | `zh-CN` *(chưa bật)* |
+
+> ⚠️ **Quan trọng:** nếu máy chưa cài voice của ngôn ngữ đó, trình duyệt sẽ **tự fallback** sang giọng khác → nghe ngọng/sai dù app đã yêu cầu đúng locale.
+> ⇒ Cài voice **trước**, rồi mới đánh giá chất lượng đọc.
+
+---
+
+### 1️⃣ Laptop — Chrome / Edge (Windows)
+
+Chrome và Edge trên Windows dùng chung engine **SAPI voices** của hệ điều hành (không tự tải voice riêng).
+
+**Windows 11:** `Settings` → `Time & Language` → `Speech` → mục **Voices** → **Add voices** → chọn:
+* `Vietnamese` (Tiếng Việt)
+* `Korean` (한국어)
+* `Chinese (Simplified)` (中文)
+→ **Add** → chờ tải xong → **khởi động lại Chrome**.
+
+**Windows 10:** `Settings` → `Time & Language` → **Speech** → **Add voices** → chọn tương tự.
+
+💡 **Mẹo chất lượng:** Microsoft **Edge** có bộ giọng *Natural* (Azure neural) tự nhiên hơn hẳn giọng SAPI mặc định của Chrome. Nếu ưu tiên giọng hay trên PC → dùng Edge mở `https://blooket.huypham.io.vn`.
+
+---
+
+### 2️⃣ iPad — Chrome / Safari (iOS)
+
+iOS **không** cho trình duyệt tự cài voice; Chrome iOS dùng `WKWebView` nên **dùng chung bộ voice hệ thống với Safari**.
+
+`Settings` → **Accessibility** → **Spoken Content** → **Voices** → chọn ngôn ngữ:
+
+| Ngôn ngữ | Voice gợi ý |
+|---|---|
+| Vietnamese | **Linh** |
+| Korean | **Yuna** / Sora |
+| Chinese (Mandarin) | **Tingting** / Meijia |
+
+→ Bấm biểu tượng ☁️ để **tải** → chờ đến khi hết icon tải.
+
+* Nếu không thấy mục **Voices**: bật trước **Speech Selection** hoặc **Speak Screen**.
+* iOS **bắt buộc chạm (tap)** vào nút loa mới phát âm — chính sách autoplay của Safari/WKWebView. Không thể tự động đọc khi mở trang.
+
+---
+
+### 3️⃣ Android — Chrome (và app APK)
+
+Android dùng engine TTS của hệ thống (**Google TTS**). **Chrome Android và app APK dùng chung engine** ⇒ cài 1 lần, cả hai đều có voice.
+
+`Cài đặt` → `Hệ thống` → `Ngôn ngữ và nhập liệu` → **Chuyển văn bản thành giọng nói** (Text-to-speech output) → **Google TTS** → ⚙️ **Cài đặt dữ liệu giọng nói** → tải:
+* `Tiếng Việt`
+* `한국어 (Korean)`
+* `中文 (Chinese)`
+
+*(Máy Samsung: `Cài đặt` → `Quản lý chung` → `Ngôn ngữ và nhập liệu` → `Chuyển văn bản thành giọng nói` → chọn `Google TTS` / `Samsung TTS` → cài giọng.)*
+
+* Chưa có Google TTS → cài **Google Text-to-Speech** trên Play Store.
+* Ngôn ngữ ưu tiên trong Google TTS **không ảnh hưởng** — app luôn gọi `setLanguage()` theo nội dung từng thẻ.
+
+---
+
+### 4️⃣ Bảng tổng hợp nhanh
+
+| Thiết bị | Engine TTS | Đường dẫn cài voice | Voice gợi ý |
+|---|---|---|---|
+| **Laptop** (Chrome/Edge) | Windows SAPI | Settings → Time & Language → Speech → Add voices | Vietnamese, Korean, Chinese (Simplified) |
+| **Laptop** (Edge) | Azure Neural *(tốt nhất)* | Tự có sẵn | — |
+| **iPad** (Chrome/Safari) | iOS SpeechSynthesis | Settings → Accessibility → Spoken Content → Voices | Linh / Yuna / Tingting |
+| **Android** (Chrome + APK) | Google TTS | Settings → System → Languages & input → Text-to-speech → Google TTS → Install voice data | vi, ko, zh-CN |
+
+---
+
+### 5️⃣ Kiểm tra máy đã có voice chưa
+
+**Trên Chrome (Laptop/Android, bật Remote Debugging):** mở DevTools → tab **Console**, dán:
+
+```js
+speechSynthesis.getVoices()
+  .filter(v => /^(vi|ko|zh)/i.test(v.lang))
+  .map(v => `${v.lang} — ${v.name}`)
+```
+
+* Ra danh sách ⇒ đã có voice tương ứng.
+* Ra `[]` ⇒ **chưa cài** → làm theo mục 1–3.
+
+**Trên iPad:** kiểm tra trực tiếp trong `Settings → Accessibility → Spoken Content → Voices` (voice chưa tải sẽ có icon ☁️).
+
+---
+
+### 6️⃣ Xử lý sự cố
+
+| Triệu chứng | Nguyên nhân | Cách xử lý |
+|---|---|---|
+| Bấm loa mà **không có tiếng** | Autoplay policy (Safari/Chrome) | Phải bấm trực tiếp vào nút loa (user gesture) |
+| Tiếng Hàn đọc **giọng Anh** | Chưa cài voice Korean | Cài voice theo mục 1–3 |
+| Tiếng Việt **mất dấu** | Voice không phải `vi-VN` | Chọn đúng voice Vietnamese |
+| Vừa cài voice nhưng **vẫn giọng cũ** | Danh sách voice cache trong tab | Tải lại trang (F5) hoặc mở tab mới |
+| Đọc **quá nhanh / quá chậm** | Tốc độ `0.45` trong `TtsService` | Chỉnh `setSpeechRate()` trong `tts_service.dart` |
+| Giọng Hàn đọc **lẫn phiên âm Latin** | Đã xử lý ở `v1.0.11` | Cập nhật app/web lên `v1.0.11+` |
+
+---
+
 ## 📱 Hướng Dẫn Dành Cho AI Agents
 
 * Đọc kỹ file `AGENTS.md` và `NEXT_BUILD_NOTES.md` trước khi thực hiện bất kỳ thay đổi nào.
