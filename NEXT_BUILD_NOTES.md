@@ -107,3 +107,37 @@ sudo chmod 600 .env
 sudo docker-compose up -d cloudflared
 ```
 Token lấy tại: Cloudflare Zero Trust → Networks → Tunnels → tunnel `9cfa63e9-...` → Configure → Token.
+
+---
+
+## 7. Runbook Web / CDN (chốt 06/12/2026)
+
+### 7.1 Trigger
+* `frontend/.github/workflows/deploy.yml` → `on: push: branches: [uat]`
+* Push `uat` = Web Production cập nhật **ngay**. `main` **không** deploy Web (tránh rsync lặp → mòn thẻ nhớ microSD).
+* Hotfix push thẳng `main`: Actions → **Build & Deploy Flutter Web** → **Run workflow**.
+
+### 7.2 `paths:` filter của Android
+`android_deploy.yml` chỉ chạy khi đổi `lib/**`, `assets/**`, `pubspec.yaml`, `pubspec.lock`, `android/**`, hoặc chính file workflow đó.
+→ Push chỉ sửa `.md` **không** build APK (tiết kiệm ~3 phút/lần). Tag `v*` **không** bị lọc paths (vẫn release Play bình thường).
+
+### 7.3 Chống cache CDN (3 lớp)
+1. **nginx** (`frontend/nginx.conf`) trả `Cache-Control: no-cache, must-revalidate` cho các entry point không có content-hash:
+   `index.html`, `flutter_bootstrap.js`, `flutter.js`, `main.dart.js`, `manifest.json`, `service_worker.js`, `version.json`.
+2. **Cloudflare zone setting** → Caching → Configuration → **Browser Cache TTL = `Respect Existing Headers`**
+   (nếu để mặc định 4h, Cloudflare sẽ ghi đè `no-cache` thành `max-age=14400` → browser giữ JS cũ 4h).
+3. **Purge tự động sau deploy** — bước `Purge Cloudflare cache` trong `deploy.yml`, cần secret **`CLOUDFLARE_API_TOKEN`**:
+   * Tạo tại https://dash.cloudflare.com/profile/api-tokens → Create Custom Token
+   * Permissions: `Zone | Zone | Read` + `Zone | Cache Purge | Purge`
+   * Zone Resources: Include → Specific zone → `huypham.io.vn`
+   * GitHub: repo `blooket-app` → Settings → Secrets → Actions → `CLOUDFLARE_API_TOKEN`
+   * Không có secret ⇒ bước tự skip (không làm fail deploy).
+
+### 7.4 Verify sau deploy
+```bash
+curl -sI https://blooket.huypham.io.vn/main.dart.js | grep -iE 'cache-control|cf-cache-status'
+# mong đợi: cache-control: no-cache, must-revalidate  |  cf-cache-status: REVALIDATED
+curl -s -o /dev/null -w '%{size_download}\n' https://blooket.huypham.io.vn/main.dart.js
+# v1.0.11 = 2064345 bytes  (v1.0.10 cũ = 2060024)
+```
+Trong app: footer hiển thị `App v1.0.11 (11) • BE v1.2.0`.
