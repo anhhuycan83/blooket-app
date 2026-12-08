@@ -20,10 +20,20 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.14';
-  static const int currentBuild = 14;
+  static const String currentVersion = '1.0.15';
+  static const int currentBuild = 15;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.15',
+      date: '09/12/2026',
+      build: 'Build 15',
+      summary: 'Gỡ trang CV công khai',
+      features: [],
+      fixes: [
+        'Gỡ trang /cv khỏi website công khai.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.14',
       date: '09/12/2026',
