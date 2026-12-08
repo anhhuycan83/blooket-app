@@ -4,6 +4,12 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## ✨ [v1.0.14] - 2026-12-09 (Build 14)
+### Tính năng mới:
+* Thêm CV dạng HTML/CSS responsive tại `/cv`, không công khai thông tin liên hệ riêng tư và yêu cầu công cụ tìm kiếm không lập chỉ mục.
+
+---
+
 ## 🛠️ [v1.0.13] - 2026-12-08 (Build 13)
 ### 🐛 Sửa lỗi & bảo trì:
 * Cập nhật AndroidX Fragment để khắc phục cảnh báo thư viện phiên bản cũ trên Google Play.

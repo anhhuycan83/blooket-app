@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="Professional profile and experience of Pham Quoc Huy, Senior Software Engineer.">
+  <meta name="theme-color" content="#101a2e">
+  <title>Pham Quoc Huy — Senior Software Engineer</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #e5eaf2;
+      --paper: #ffffff;
+      --canvas: #f3f6fb;
+      --accent: #315de8;
+      --accent-soft: #edf2ff;
+      --navy: #101a2e;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--canvas); line-height: 1.65; }
+    a { color: inherit; }
+    .skip-link { position: absolute; left: -9999px; top: 0; z-index: 5; padding: .75rem 1rem; background: white; }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+    .hero { background: var(--navy); color: white; padding: 4.5rem 1.5rem 5.25rem; }
+    .hero-inner, main, footer { width: min(100% - 2rem, 1040px); margin-inline: auto; }
+    .eyebrow { margin: 0 0 .8rem; color: #a9bcff; font-size: .78rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 780px; margin: 0; font-size: clamp(2.4rem, 7vw, 4.7rem); letter-spacing: -.055em; line-height: 1.05; }
+    .role { margin: 1rem 0 0; color: #d0d9ed; font-size: clamp(1.15rem, 3vw, 1.5rem); font-weight: 550; }
+    .hero-summary { max-width: 740px; margin: 1.5rem 0 0; color: #c0cbe0; font-size: 1.05rem; }
+    .hero-tags { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.65rem; }
+    .hero-tags span { border: 1px solid #34425d; border-radius: 999px; padding: .3rem .75rem; color: #e1e8f5; font-size: .82rem; }
+    main { position: relative; margin-top: -2rem; padding-bottom: 3rem; }
+    .section { margin: 0 0 1.25rem; padding: clamp(1.3rem, 4vw, 2.1rem); border: 1px solid var(--line); border-radius: 1rem; background: var(--paper); box-shadow: 0 12px 32px rgb(16 26 46 / 5%); }
+    .section-heading { display: flex; align-items: baseline; gap: .8rem; margin: 0 0 1.25rem; font-size: 1.35rem; letter-spacing: -.02em; }
+    .section-heading::before { width: .45rem; height: 1.15rem; border-radius: 9px; background: var(--accent); content: ""; }
+    .section p { margin: 0; color: #475467; }
+    .experience-list { display: grid; gap: 1rem; }
+    .job { padding: 1.1rem 1.15rem; border: 1px solid var(--line); border-radius: .8rem; }
+    .job-header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; }
+    .job h3 { margin: 0; font-size: 1.04rem; }
+    .job .organization { margin: .12rem 0 .65rem; color: var(--accent); font-weight: 650; }
+    .job p, .job li { color: #475467; font-size: .94rem; }
+    .job p { margin: .4rem 0; }
+    .job ul { margin: .55rem 0 0; padding-left: 1.15rem; }
+    .job li + li { margin-top: .32rem; }
+    .tech-line { margin-top: .65rem !important; color: var(--muted) !important; font-size: .85rem !important; }
+    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+    .skill { padding: .95rem 1rem; border-radius: .75rem; background: #f7f9fc; }
+    .skill h3 { margin: 0 0 .25rem; color: #24334f; font-size: .92rem; }
+    .skill p { color: var(--muted); font-size: .9rem; }
+    .education-list { display: grid; gap: .8rem; }
+    .education { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; padding-bottom: .8rem; border-bottom: 1px solid var(--line); }
+    .education:last-child { padding-bottom: 0; border: 0; }
+    .education strong { display: block; }
+    .education span { color: var(--muted); }
+    footer { padding: 0 0 2rem; color: var(--muted); font-size: .82rem; text-align: center; }
+    @media (max-width: 640px) {
+      .hero { padding: 3rem 1rem 4.25rem; }
+      .hero-inner, main, footer { width: min(100% - 1rem, 1040px); }
+      main { margin-top: -1.4rem; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .job { padding: .95rem; }
+    }
+    @media print {
+      body { background: white; }
+      .hero { padding: 2rem 0; background: white; color: var(--ink); }
+      .hero-summary, .role, .hero-tags span { color: #475467; }
+      .hero-tags span { border-color: var(--line); }
+      main { width: 100%; margin-top: 0; }
+      .section { break-inside: avoid; box-shadow: none; }
+      footer { padding-bottom: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">Professional profile</p>
+      <h1>Pham Quoc Huy</h1>
+      <p class="role">Senior Software Engineer</p>
+      <p class="hero-summary">Software engineering and DevOps/SRE professional with 16+ years of experience, including 6 years in software development and 10+ years in DevOps/SRE. Experienced in cloud infrastructure, automation, software delivery, and customer-facing technical support.</p>
+      <div class="hero-tags" aria-label="Areas of expertise">
+        <span>Cloud &amp; DevOps</span><span>AWS</span><span>CI/CD</span><span>Web &amp; Mobile</span><span>Infrastructure as Code</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" aria-labelledby="experience-heading">
+      <h2 class="section-heading" id="experience-heading">Professional Experience</h2>
+      <div class="experience-list">
+        <article class="job">
+          <div class="job-header"><h3>DevOps Engineer</h3></div>
+          <p class="organization">Talent Management Solutions — Hudson (Australia) · TMA Solutions</p>
+          <p>Supported cloud infrastructure and release pipelines for talent-management services and products.</p>
+          <ul>
+            <li>Managed AWS development environments and modernized reusable infrastructure from CloudFormation to AWS CDK.</li>
+            <li>Configured Bitbucket Pipelines for AWS Lambda and Step Functions deployments; designed data-platform infrastructure using ECS, Kinesis, S3, Glue, and Redshift.</li>
+            <li>Migrated an on-premises web-service API to AWS and supported multi-container back-office environments.</li>
+            <li>Supported Flutter build and release workflows, including Fastlane distribution to Firebase and Google Play.</li>
+            <li>Maintained automated S3 file scanning with ClamAV and notifications to the application.</li>
+          </ul>
+          <p class="tech-line"><strong>Technologies:</strong> AWS, Terraform, Docker, TypeScript, Bitbucket Pipelines, Flutter, Fastlane, Firebase, Google Play, ClamAV.</p>
+        </article>
+
+        <article class="job">
+          <div class="job-header"><h3>DevOps Engineer — Jenkins Pipeline Support</h3></div>
+          <p class="organization">Nokia</p>
+          <p>Investigated user-reported Jenkins pipeline failures, identified missing execution conditions, resolved straightforward issues, verified reruns, and escalated complex cases to the team lead.</p>
+          <p class="tech-line"><strong>Technologies:</strong> Jenkins, CI/CD.</p>
+        </article>
+
+        <article class="job">
+          <div class="job-header"><h3>DevOps Engineer</h3></div>
+          <p class="organization">A Drug Costs Solution — RazorMetrics (United States)</p>
+          <p>Supported AWS environments and deployment operations for a prescription drug cost-management solution, applied Nginx security-header policies, and worked with the team on infrastructure and release requirements.</p>
+          <p class="tech-line"><strong>Technologies:</strong> Nginx, AWS, Bitbucket Pipelines.</p>
+        </article>
+
+        <article class="job">
+          <div class="job-header"><h3>DevOps Engineer</h3></div>
+          <p class="organization">Telecom Management Suite</p>
+          <p>Built AWS infrastructure and migrated on-premises network environments to the cloud; configured Docker-based delivery workflows, Jenkins pipelines, and automated provisioning with Chef and Ansible. Also trained team members and supported security audits and troubleshooting.</p>
+          <p class="tech-line"><strong>Technologies:</strong> Docker, Kubernetes, AWS, CloudFormation, VPC, PrivateLink, VPN, Chef, Ansible, Jenkins, Terraform.</p>
+        </article>
+
+        <article class="job">
+          <div class="job-header"><h3>Java Application Developer</h3></div>
+          <p class="organization">Transportation Software Company</p>
+          <p>Developed and tested internal transportation applications, including tools for comparing planned routes with live bus data, verifying custom-format addresses, tracking reminders, and simulating daily routes and real-time vehicle locations.</p>
+          <p class="tech-line"><strong>Technologies:</strong> Java, JPA, Hibernate, Spring, C#, .NET Framework, C++, MFC, Windows API, multithreading.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-heading">
+      <h2 class="section-heading" id="skills-heading">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill"><h3>Cloud &amp; Infrastructure</h3><p>AWS, Terraform, CloudFormation, AWS CDK, Vagrant, Packer, VMware.</p></div>
+        <div class="skill"><h3>DevOps &amp; Delivery</h3><p>Chef, Ansible, Jenkins, Bitbucket Pipelines, Bamboo, AWS CodePipeline, CodeBuild, CodeDeploy, Fastlane.</p></div>
+        <div class="skill"><h3>Containers &amp; Platforms</h3><p>Docker, Kubernetes, ECS; Ubuntu, CentOS, Red Hat, Solaris, BSD, Windows.</p></div>
+        <div class="skill"><h3>Web &amp; Programming</h3><p>React, React Native, TypeScript, JavaScript, Java, C, C++, .NET, Spring Boot, Hibernate, Bash.</p></div>
+        <div class="skill"><h3>Monitoring &amp; Data</h3><p>New Relic, Nagios, Zabbix, ELK, CloudWatch, CloudTrail; MySQL, PostgreSQL, Microsoft SQL Server.</p></div>
+        <div class="skill"><h3>Networking &amp; Web Servers</h3><p>Apache, Nginx, HAProxy, Varnish, TCP/IP, IPv4/IPv6, HTTP/HTTPS, SSL/TLS, IPSec, VPN, RIP, OSPF, BGP, MPLS.</p></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="education-heading">
+      <h2 class="section-heading" id="education-heading">Education</h2>
+      <div class="education-list">
+        <div class="education"><div><strong>Hung Vuong University</strong><span>Bachelor of Information System Engineering</span></div><span>2001–2007</span></div>
+        <div class="education"><div><strong>Information Technology University</strong><span>Master of Information System Engineering</span></div><span>2015–2017</span></div>
+      </div>
+    </section>
+  </main>
+  <footer>Professional profile · PHAM QUOC HUY</footer>
+</body>
+</html>
