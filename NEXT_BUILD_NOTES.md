@@ -5,8 +5,8 @@ Tài liệu này lưu các dự định, quy trình phân nhánh và lưu ý k�
 ---
 
 ## 1. Trạng thái hiện tại (Cập nhật: 2026-11-27)
-* **Frontend Production (`main`):** `v1.0.10+10` (Web live & Android Closed Testing 14 ngày).
-* **Frontend Pre-release (`uat`):** **`v1.0.11+11`**
+* **Frontend Production (`main`):** `v1.0.10+10` (Google Play); Web Production đang chạy bản **`uat` = v1.0.12+12**.
+* **Frontend Pre-release (`uat`):** **`v1.0.12+12`**
   * Đã sửa lỗi AppBar mobile đè chữ và icon badge.
   * Đã hiển thị độc lập `BE v...` ở chân trang và Settings (About), đã bỏ hẳn text `(Live via Cloudflare)`.
   * Đã thêm `RefreshIndicator` kéo xuống làm mới bài học từ Backend.

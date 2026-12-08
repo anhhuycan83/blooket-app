@@ -2,7 +2,7 @@
 
 Khi bắt đầu làm việc trong workspace `android-blooket` ở bất kỳ session nào, hãy tuân thủ các nguyên tắc sau:
 
-1. **Đọc `NEXT_BUILD_NOTES.md` trước tiên** để nắm backlog, chiến thuật phân nhánh và quy trình release.
+1. **Đọc `HANDOFF.md` trước tiên** (trạng thái hiện tại, việc tiếp theo, secrets ở đâu), sau đó `NEXT_BUILD_NOTES.md` (backlog + runbook Armbian §6 + Web/CDN §7).
 2. **Kiến trúc 2 repo tách biệt:**
    * `backend/` -> `https://github.com/anhhuycan83/blooket-backend.git` (API Node.js + dữ liệu Server-Driven UI tại `backend/data/`).
    * `frontend/` -> `https://github.com/anhhuycan83/blooket-app.git` (Flutter Web & Android).
