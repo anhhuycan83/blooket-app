@@ -75,6 +75,15 @@ android {
     }
 }
 
+dependencies {
+    constraints {
+        // Flutter 3.22 embeds Fragment 1.1.0, which Play flags as outdated.
+        implementation("androidx.fragment:fragment:1.8.9") {
+            because "Google Play recommends Fragment 1.2.1 or newer"
+        }
+    }
+}
+
 flutter {
     source = "../.."
 }

@@ -20,10 +20,20 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.12';
-  static const int currentBuild = 12;
+  static const String currentVersion = '1.0.13';
+  static const int currentBuild = 13;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.13',
+      date: '08/12/2026',
+      build: 'Build 13',
+      summary: 'Cập nhật thư viện Android',
+      features: [],
+      fixes: [
+        'Cập nhật thư viện AndroidX Fragment để xử lý cảnh báo phiên bản cũ trên Google Play.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.12',
       date: '07/12/2026',
