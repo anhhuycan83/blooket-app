@@ -2,7 +2,7 @@ name: Build & Deploy Flutter Web
 
 on:
   push:
-    branches: [ main ]
+    branches: [ uat ]
   workflow_dispatch:
 
 jobs:
@@ -57,14 +57,44 @@ jobs:
       # 5. Sync dist files directly to Armbian web storage
       - name: Deploy Web to Armbian Server
         run: |
-          echo "=== [1/2] Syncing build files to /sd/stacks/blooket/web/dist ==="
+          echo "=== [1/3] Syncing build files to /sd/stacks/blooket/web/dist ==="
           rsync -avz --delete -e ssh build/web/ sa@${{ secrets.SSH_HOST }}:/sd/stacks/blooket/web/dist/
 
-          echo "=== [2/2] Ensuring correct permissions (755) ==="
-          ssh sa@${{ secrets.SSH_HOST }} "chmod -R 755 /sd/stacks/blooket/web/dist && docker restart blooket-web"
+          echo "=== [2/3] Syncing nginx.conf (no-cache policy for Flutter entry points) ==="
+          rsync -avz -e ssh nginx.conf sa@${{ secrets.SSH_HOST }}:/sd/stacks/blooket/web/nginx.conf
+
+          echo "=== [3/3] Permissions + graceful nginx reload ==="
+          ssh sa@${{ secrets.SSH_HOST }} "chmod -R 755 /sd/stacks/blooket/web/dist && docker exec blooket-web nginx -t && docker exec blooket-web nginx -s reload"
           echo "Frontend Web Deployment Successful!"
 
-      # 6. Notify by email if workflow fails (requires MAIL_USERNAME & MAIL_PASSWORD secrets)
+      # 6. Purge Cloudflare edge cache so the fresh bundle is served immediately.
+      #    Requires repo secret CLOUDFLARE_API_TOKEN (Zone -> Cache Purge -> Purge).
+      #    Skipped silently when the secret is absent, so the deploy never breaks.
+      - name: Purge Cloudflare cache
+        env:
+          CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ]; then
+            echo "CLOUDFLARE_API_TOKEN not configured -> skipping cache purge"
+            echo "::notice title=Cloudflare::Skipped - secret CLOUDFLARE_API_TOKEN is not set"
+            exit 0
+          fi
+          ZONE_ID=$(curl -s -H "Authorization: Bearer $CF_API_TOKEN"             "https://api.cloudflare.com/client/v4/zones?name=huypham.io.vn"             | jq -r '.result[0].id // empty')
+          if [ -z "$ZONE_ID" ]; then
+            echo "::warning title=Cloudflare::Cannot resolve zone id for huypham.io.vn"
+            exit 0
+          fi
+          echo "Purging zone: $ZONE_ID"
+          RESP=$(curl -s -X POST             -H "Authorization: Bearer $CF_API_TOKEN"             -H "Content-Type: application/json"             --data '{"purge_everything":true}'             "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/purge_cache")
+          echo "$RESP"
+          if echo "$RESP" | jq -e '.success == true' > /dev/null 2>&1; then
+            echo "Cloudflare cache purged successfully"
+            echo "::notice title=Cloudflare::Purged zone $ZONE_ID (purge_everything)"
+          else
+            echo "::warning title=Cloudflare::Cache purge returned an error (non-fatal)"
+          fi
+
+      # 7. Notify by email if workflow fails (requires MAIL_USERNAME & MAIL_PASSWORD secrets)
       - name: Send Email Notification on Failure
         if: failure() && env.MAIL_USERNAME != ''
         uses: dawidd6/action-send-mail@v3
