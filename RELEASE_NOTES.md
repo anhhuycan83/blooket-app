@@ -4,6 +4,12 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🛠️ [v1.0.13] - 2026-12-08 (Build 13)
+### 🐛 Sửa lỗi & bảo trì:
+* Cập nhật AndroidX Fragment để khắc phục cảnh báo thư viện phiên bản cũ trên Google Play.
+
+---
+
 ## 🚀 [v1.0.12] - 2026-12-07 (Build 12)
 ### ✨ Tính năng mới & Cải tiến:
 * **Hỗ trợ tiếng Trung (zh-CN):**
