@@ -110,9 +110,9 @@ jobs:
             echo "WARNING: PLAYSTORE_SA_JSON secret is empty or not set!"
           fi
 
-      # 6. Run Fastlane Lane: Firebase App Distribution (On uat push or manual 'firebase')
+      # 6. Distribute APK on UAT pushes or an explicit Firebase dispatch.
       - name: Distribute APK to Firebase Testers (UAT Pre-release)
-        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'firebase'
+        if: (github.ref == 'refs/heads/uat' && github.event_name == 'push') || github.event.inputs.target == 'firebase'
         env:
           FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID || '1:173374365762:android:4273948b03430aabec0ddb' }}
           FIREBASE_TESTER_GROUP: ${{ secrets.FIREBASE_TESTER_GROUP || 'blooket-app-tester' }}
@@ -122,15 +122,15 @@ jobs:
           cd android
           bundle exec fastlane distribute_firebase
 
-      # 7. Build an AAB artifact for validation without uploading to Google Play.
+      # Build an AAB on UAT for 16 KB validation, without uploading to Play.
       - name: Build AAB for compatibility validation (no Play upload)
-        if: github.event.inputs.target == 'verify-appbundle'
+        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'verify-appbundle'
         run: |
           flutter pub get
           flutter build appbundle --release
 
       - name: Verify 16 KB native-library alignment metadata
-        if: github.event.inputs.target == 'verify-appbundle'
+        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'verify-appbundle'
         run: |
           curl --fail --location --silent --show-error \
             https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar \
@@ -176,7 +176,7 @@ jobs:
 
       - name: Upload AAB Artifact
         uses: actions/upload-artifact@v4
-        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event.inputs.target == 'playstore' || github.event.inputs.target == 'verify-appbundle'
+        if: always() && (github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event.inputs.target == 'playstore' || github.event.inputs.target == 'verify-appbundle')
         with:
           name: app-release-aab
           path: build/app/outputs/bundle/release/app-release.aab
