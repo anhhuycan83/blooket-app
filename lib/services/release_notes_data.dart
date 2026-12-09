@@ -20,10 +20,55 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.13';
-  static const int currentBuild = 13;
+  static const String currentVersion = '1.0.17';
+  static const int currentBuild = 17;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.17',
+      date: '09/12/2026',
+      build: 'Build 17',
+      summary: 'Tối ưu edge-to-edge và thanh hệ thống Android',
+      features: [
+        'Áp dụng edge-to-edge sau khi Flutter Activity khởi tạo để giữ cấu hình thanh hệ thống.',
+      ],
+      fixes: [
+        'Cấu hình AppBar chỉ đặt độ sáng biểu tượng, không gửi màu status/navigation bar qua API Window đã deprecated.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.16',
+      date: '09/12/2026',
+      build: 'Build 16',
+      summary: 'Tương thích Android mới và hỗ trợ edge-to-edge',
+      features: [
+        'Cập nhật Flutter/Android build tools và bật edge-to-edge bằng API AndroidX hiện hành.',
+        'Đóng gói ứng dụng với native library alignment 16 KB cho thiết bị Android mới.',
+      ],
+      fixes: [
+        'Cập nhật Google Fonts tương thích Dart đi kèm Flutter 3.50 cho cả Web và Android.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.15',
+      date: '09/12/2026',
+      build: 'Build 15',
+      summary: 'Gỡ trang CV công khai',
+      features: [],
+      fixes: [
+        'Gỡ trang /cv khỏi website công khai.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.14',
+      date: '09/12/2026',
+      build: 'Build 14',
+      summary: 'Trang hồ sơ nghề nghiệp mới',
+      features: [
+        'Thêm CV HTML responsive tại /cv; không hiển thị thông tin liên hệ riêng tư và yêu cầu công cụ tìm kiếm không lập chỉ mục.',
+      ],
+      fixes: [],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.13',
       date: '08/12/2026',

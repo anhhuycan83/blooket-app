@@ -13,6 +13,7 @@ on:
     # for tag pushes, so `git push --tags v*` still produces a Play release.
     paths:
       - 'lib/**'
+      - 'test/**'
       - 'assets/**'
       - 'pubspec.yaml'
       - 'pubspec.lock'
@@ -21,12 +22,13 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: 'Deploy target (firebase or playstore)'
+        description: 'Target: firebase, verify-appbundle (no Play upload), or playstore'
         required: true
         default: 'firebase'
         type: choice
         options:
           - firebase
+          - verify-appbundle
           - playstore
 
 permissions:
@@ -69,9 +71,14 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          flutter-version: '3.22.0'
+          flutter-version: '3.50.0'
           channel: 'stable'
           cache: true
+
+      - name: Run Flutter regression tests
+        run: |
+          flutter pub get
+          flutter test --no-pub
 
       # 5. Restore Signing Keystore & Google Credentials
       - name: Setup Keystore & Credentials
@@ -109,9 +116,9 @@ jobs:
             echo "WARNING: PLAYSTORE_SA_JSON secret is empty or not set!"
           fi
 
-      # 6. Run Fastlane Lane: Firebase App Distribution (On uat push or manual 'firebase')
+      # 6. Distribute APK on UAT pushes or an explicit Firebase dispatch.
       - name: Distribute APK to Firebase Testers (UAT Pre-release)
-        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'firebase'
+        if: (github.ref == 'refs/heads/uat' && github.event_name == 'push') || github.event.inputs.target == 'firebase'
         env:
           FIREBASE_APP_ID: ${{ secrets.FIREBASE_APP_ID || '1:173374365762:android:4273948b03430aabec0ddb' }}
           FIREBASE_TESTER_GROUP: ${{ secrets.FIREBASE_TESTER_GROUP || 'blooket-app-tester' }}
@@ -121,7 +128,25 @@ jobs:
           cd android
           bundle exec fastlane distribute_firebase
 
-      # 7. Run Fastlane Lane: Google Play Console (On main push, version tags v*, or manual 'playstore')
+      # Build an AAB on UAT for 16 KB validation, without uploading to Play.
+      - name: Build AAB for compatibility validation (no Play upload)
+        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'verify-appbundle'
+        run: |
+          flutter pub get
+          flutter build appbundle --release
+
+      - name: Verify 16 KB native-library alignment metadata
+        if: github.ref == 'refs/heads/uat' || github.event.inputs.target == 'verify-appbundle'
+        run: |
+          curl --fail --location --silent --show-error \
+            https://github.com/google/bundletool/releases/download/1.18.3/bundletool-all-1.18.3.jar \
+            --output "$RUNNER_TEMP/bundletool-all-1.18.3.jar"
+          java -jar "$RUNNER_TEMP/bundletool-all-1.18.3.jar" dump config \
+            --bundle=build/app/outputs/bundle/release/app-release.aab \
+            | tee "$RUNNER_TEMP/aab-config.json"
+          grep -q 'PAGE_ALIGNMENT_16K' "$RUNNER_TEMP/aab-config.json"
+
+      # 8. Run Fastlane Lane: Google Play Console (On main push, version tags v*, or manual 'playstore')
       - name: Promote AAB to Google Play Store (Production Release)
         if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event.inputs.target == 'playstore'
         env:
@@ -131,7 +156,7 @@ jobs:
           cd android
           bundle exec fastlane promote_playstore
 
-      # 8. Create Official GitHub Release with APK & AAB attached when tag pushed
+      # 9. Create Official GitHub Release with APK & AAB attached when tag pushed
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
@@ -145,7 +170,7 @@ jobs:
             build/app/outputs/flutter-apk/app-release.apk
             build/app/outputs/bundle/release/app-release.aab
 
-      # 9. Upload Artifacts for backup in GitHub Actions (retain 14 days)
+      # 10. Upload Artifacts for backup in GitHub Actions (retain 14 days)
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         if: always()
@@ -157,14 +182,14 @@ jobs:
 
       - name: Upload AAB Artifact
         uses: actions/upload-artifact@v4
-        if: github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event.inputs.target == 'playstore'
+        if: always() && (github.ref == 'refs/heads/uat' || github.ref == 'refs/heads/main' || startsWith(github.ref, 'refs/tags/v') || github.event.inputs.target == 'playstore' || github.event.inputs.target == 'verify-appbundle')
         with:
           name: app-release-aab
           path: build/app/outputs/bundle/release/app-release.aab
           retention-days: 14
           if-no-files-found: ignore
 
-      # 10. Notify by email if workflow fails (requires MAIL_USERNAME & MAIL_PASSWORD secrets)
+      # 11. Notify by email if workflow fails (requires MAIL_USERNAME & MAIL_PASSWORD secrets)
       - name: Send Email Notification on Failure
         if: failure() && env.MAIL_USERNAME != ''
         uses: dawidd6/action-send-mail@v3

@@ -4,6 +4,33 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🛠️ [v1.0.17] - 2026-12-09 (Build 17)
+### Tối ưu edge-to-edge Android:
+* Áp dụng cấu hình edge-to-edge sau khi Flutter Activity khởi tạo.
+* Cấu hình AppBar chỉ đặt độ sáng biểu tượng; không gửi màu status/navigation bar qua các API Window đã deprecated.
+
+---
+
+## 🛠️ [v1.0.16] - 2026-12-09 (Build 16)
+### Tương thích Android:
+* Cập nhật Flutter và Android build tools; bật edge-to-edge bằng `WindowCompat.enableEdgeToEdge`.
+* Cấu hình đóng gói Android App Bundle với native library alignment 16 KB.
+* Cập nhật Google Fonts tương thích Dart của Flutter 3.50 và đồng bộ SDK Web/Android.
+
+---
+
+## 🛠️ [v1.0.15] - 2026-12-09 (Build 15)
+### Gỡ bỏ:
+* Gỡ trang CV khỏi website công khai tại `/cv`.
+
+---
+
+## ✨ [v1.0.14] - 2026-12-09 (Build 14)
+### Tính năng mới:
+* Thêm CV dạng HTML/CSS responsive tại `/cv`, không công khai thông tin liên hệ riêng tư và yêu cầu công cụ tìm kiếm không lập chỉ mục.
+
+---
+
 ## 🛠️ [v1.0.13] - 2026-12-08 (Build 13)
 ### 🐛 Sửa lỗi & bảo trì:
 * Cập nhật AndroidX Fragment để khắc phục cảnh báo thư viện phiên bản cũ trên Google Play.
