@@ -4,6 +4,12 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## ✨ [v1.0.19] - 2026-12-09 (Build 19)
+### Giao diện:
+* Bổ sung biểu tượng địa cầu và tai nghe cho các môn học tương ứng.
+
+---
+
 ## 🛠️ [v1.0.18] - 2026-12-09 (Build 18)
 ### Tốc độ giọng đọc Android:
 * Quy đổi 1.00x thành tốc độ bình thường theo thang của `flutter_tts`; Web giữ nguyên 1.00x.

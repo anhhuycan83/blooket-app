@@ -51,6 +51,10 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
         return Icons.calculate_rounded;
       case 'science':
         return Icons.science_rounded;
+      case 'public':
+        return Icons.public_rounded;
+      case 'headphones':
+        return Icons.headphones_rounded;
       case 'school':
       default:
         return Icons.menu_book_rounded;
