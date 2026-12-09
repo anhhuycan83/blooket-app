@@ -23,17 +23,13 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace = "com.blooket.learn.frontend"
-    // flutter_tts requires Android SDK 36 (Android 15+)
+    // Keep aligned with current Android platform APIs and plugin requirements.
     compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlinOptions {
-        jvmTarget = '17'
     }
 
     defaultConfig {
@@ -75,9 +71,18 @@ android {
     }
 }
 
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
 dependencies {
+    // Modern AndroidX edge-to-edge entry point (WindowCompat.enableEdgeToEdge was added in 1.17.0).
+    implementation("androidx.core:core:1.17.0")
+
     constraints {
-        // Flutter 3.22 embeds Fragment 1.1.0, which Play flags as outdated.
+        // Keep the Flutter Android embedding's Fragment dependency above Google's Play recommendation.
         implementation("androidx.fragment:fragment:1.8.9") {
             because "Google Play recommends Fragment 1.2.1 or newer"
         }

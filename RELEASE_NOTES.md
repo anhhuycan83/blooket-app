@@ -4,6 +4,13 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🛠️ [v1.0.16] - 2026-12-09 (Build 16)
+### Tương thích Android:
+* Cập nhật Flutter và Android build tools; bật edge-to-edge bằng `WindowCompat.enableEdgeToEdge`.
+* Cấu hình đóng gói Android App Bundle với native library alignment 16 KB.
+
+---
+
 ## 🛠️ [v1.0.15] - 2026-12-09 (Build 15)
 ### Gỡ bỏ:
 * Gỡ trang CV khỏi website công khai tại `/cv`.

@@ -20,10 +20,21 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.15';
-  static const int currentBuild = 15;
+  static const String currentVersion = '1.0.16';
+  static const int currentBuild = 16;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.16',
+      date: '09/12/2026',
+      build: 'Build 16',
+      summary: 'Tương thích Android mới và hỗ trợ edge-to-edge',
+      features: [
+        'Cập nhật Flutter/Android build tools và bật edge-to-edge bằng API AndroidX hiện hành.',
+        'Đóng gói ứng dụng với native library alignment 16 KB cho thiết bị Android mới.',
+      ],
+      fixes: [],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.15',
       date: '09/12/2026',
