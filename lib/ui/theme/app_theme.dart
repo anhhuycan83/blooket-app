@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class AppColors {
@@ -58,6 +59,11 @@ class AppTheme {
         displayColor: AppColors.textMain,
       ),
       appBarTheme: const AppBarTheme(
+        // Keep only icon brightness; null bar colors avoid deprecated Window color APIs.
+        systemOverlayStyle: SystemUiOverlayStyle(
+          statusBarIconBrightness: Brightness.dark,
+          systemNavigationBarIconBrightness: Brightness.dark,
+        ),
         backgroundColor: Colors.white,
         elevation: 0,
         centerTitle: true,

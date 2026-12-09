@@ -4,6 +4,13 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🛠️ [v1.0.17] - 2026-12-09 (Build 17)
+### Tối ưu edge-to-edge Android:
+* Áp dụng cấu hình edge-to-edge sau khi Flutter Activity khởi tạo.
+* Cấu hình AppBar chỉ đặt độ sáng biểu tượng; không gửi màu status/navigation bar qua các API Window đã deprecated.
+
+---
+
 ## 🛠️ [v1.0.16] - 2026-12-09 (Build 16)
 ### Tương thích Android:
 * Cập nhật Flutter và Android build tools; bật edge-to-edge bằng `WindowCompat.enableEdgeToEdge`.
