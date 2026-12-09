@@ -5,13 +5,14 @@ publish_to: 'none'
 version: 1.0.16+16
 
 environment:
-  sdk: '>=3.4.0 <4.0.0'
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.50.0'
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_tts: ^4.2.5
-  google_fonts: ^6.3.0
+  google_fonts: ^6.3.3
   http: ^1.6.0
   shared_preferences: ^2.3.3
 

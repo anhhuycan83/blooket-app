@@ -33,7 +33,9 @@ class ReleaseNotesData {
         'Cập nhật Flutter/Android build tools và bật edge-to-edge bằng API AndroidX hiện hành.',
         'Đóng gói ứng dụng với native library alignment 16 KB cho thiết bị Android mới.',
       ],
-      fixes: [],
+      fixes: [
+        'Cập nhật Google Fonts tương thích Dart đi kèm Flutter 3.50 cho cả Web và Android.',
+      ],
     ),
     ReleaseNoteItem(
       version: 'v1.0.15',

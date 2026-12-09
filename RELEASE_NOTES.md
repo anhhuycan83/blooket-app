@@ -8,6 +8,7 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 ### Tương thích Android:
 * Cập nhật Flutter và Android build tools; bật edge-to-edge bằng `WindowCompat.enableEdgeToEdge`.
 * Cấu hình đóng gói Android App Bundle với native library alignment 16 KB.
+* Cập nhật Google Fonts tương thích Dart của Flutter 3.50 và đồng bộ SDK Web/Android.
 
 ---
 
