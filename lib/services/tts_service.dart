@@ -25,11 +25,26 @@ class TtsService {
   String _currentLang = '';
   bool _voiceSelected = false;
 
-  /// Speaking-rate scale used by Android TTS and the Web Speech API:
-  /// **1.0 = normal speed**, 0.5 = half speed, 2.0 = double speed.
+  /// App-facing playback multiplier: **1.0 = normal**, 0.5 = half speed,
+  /// and 2.0 = double speed. Native Android's flutter_tts API uses a
+  /// different scale (0.5 = normal), so convert only at the plugin boundary.
   static const double minRate = 0.5;
   static const double maxRate = 2.0;
   static const double defaultRate = 1.0;
+
+  static bool get _isNativeAndroid =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.android;
+
+  @visibleForTesting
+  static double toPluginRate(double appRate, {required bool isNativeAndroid}) =>
+      isNativeAndroid ? appRate / 2.0 : appRate;
+
+  /// Old app values were sent directly to flutter_tts. On Android, the plugin
+  /// doubled them before calling TextToSpeech, so migrate saved preferences
+  /// into the app-facing multiplier scale once (bounded by the current slider).
+  @visibleForTesting
+  static double migrateLegacyAndroidRate(double legacyRate) =>
+      _clampRate(legacyRate * 2.0);
 
   double _speechRate = defaultRate;
   double get speechRate => _speechRate;
@@ -66,8 +81,21 @@ class TtsService {
     if (_isInitialized) return;
     try {
       await _flutterTts.setPitch(1.0);
-      _speechRate = _clampRate(await StorageService().getSpeechRate());
-      await _flutterTts.setSpeechRate(_speechRate);
+      final storage = StorageService();
+      final savedRate = await storage.getSpeechRate();
+      final hasSavedRate = await storage.hasSavedSpeechRate();
+      final storedScaleVersion = await storage.getSpeechRateScaleVersion();
+      if (_isNativeAndroid &&
+          hasSavedRate &&
+          storedScaleVersion < StorageService.speechRateScaleVersion) {
+        _speechRate = migrateLegacyAndroidRate(savedRate);
+        await storage.setSpeechRate(_speechRate);
+      } else {
+        _speechRate = _clampRate(savedRate);
+      }
+      await _flutterTts.setSpeechRate(
+        toPluginRate(_speechRate, isNativeAndroid: _isNativeAndroid),
+      );
       await _applyLanguage(_fallbackLang);
       _isInitialized = true;
     } catch (e) {
@@ -88,7 +116,9 @@ class TtsService {
     _speechRate = next;
     try {
       await _flutterTts.stop();
-      await _flutterTts.setSpeechRate(next);
+      await _flutterTts.setSpeechRate(
+        toPluginRate(next, isNativeAndroid: _isNativeAndroid),
+      );
       await StorageService().setSpeechRate(next);
     } catch (e) {
       debugPrint('TTS setSpeechRate error: $e');
