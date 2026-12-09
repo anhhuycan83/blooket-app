@@ -4,6 +4,13 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## 🛠️ [v1.0.18] - 2026-12-09 (Build 18)
+### Tốc độ giọng đọc Android:
+* Quy đổi 1.00x thành tốc độ bình thường theo thang của `flutter_tts`; Web giữ nguyên 1.00x.
+* Chuyển thiết lập Android cũ đã lưu sang thang mới một lần; giá trị sau chuyển đổi được giới hạn ở 2.00x.
+
+---
+
 ## 🛠️ [v1.0.17] - 2026-12-09 (Build 17)
 ### Tối ưu edge-to-edge Android:
 * Áp dụng cấu hình edge-to-edge sau khi Flutter Activity khởi tạo.

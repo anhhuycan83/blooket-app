@@ -20,10 +20,22 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.17';
-  static const int currentBuild = 17;
+  static const String currentVersion = '1.0.18';
+  static const int currentBuild = 18;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.18',
+      date: '09/12/2026',
+      build: 'Build 18',
+      summary: 'Sửa tốc độ giọng đọc Android',
+      features: [
+        'Chuẩn hóa 1.00x là tốc độ bình thường trên Android và giữ nguyên cách hoạt động trên Web.',
+      ],
+      fixes: [
+        'Quy đổi thang tốc độ Android đúng với flutter_tts; chuyển tùy chỉnh cũ sang thang mới một lần và giới hạn ở 2.00x.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.17',
       date: '09/12/2026',
