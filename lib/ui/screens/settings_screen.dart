@@ -43,13 +43,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
               child: const Icon(Icons.school_rounded, color: AppColors.primary, size: 28),
             ),
             const SizedBox(width: 12),
-            const Text(
+            const Expanded(child: Text(
               'Về Ứng Dụng',
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
-            ),
+            )),
           ],
         ),
-        content: Column(
+        content: SingleChildScrollView(child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -65,7 +65,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
             const Center(
               child: Text(
-                'Nền tảng ôn tập kiến thức Flashcards & Flag Game',
+                'Nền tảng ôn tập với thẻ học và câu hỏi trắc nghiệm',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 13, color: AppColors.textMuted),
               ),
@@ -100,7 +100,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ),
             ),
           ],
-        ),
+        )),
         actions: [
           ElevatedButton(
             style: ElevatedButton.styleFrom(
@@ -122,9 +122,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
       children: [
         Icon(icon, size: 18, color: AppColors.primary),
         const SizedBox(width: 8),
-        Text(
-          '$label: ',
-          style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: AppColors.textMain),
+        Expanded(
+          child: Text(
+            '$label: ',
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: AppColors.textMain),
+          ),
         ),
         Expanded(
           child: Text(
@@ -154,10 +156,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
               children: [
                 Icon(Icons.speed_rounded, color: AppColors.primary),
                 SizedBox(width: 8),
-                Text('Tốc độ giọng đọc', style: TextStyle(fontWeight: FontWeight.bold)),
+                Expanded(child: Text('Tốc độ giọng đọc', style: TextStyle(fontWeight: FontWeight.bold))),
               ],
             ),
-            content: SizedBox(
+            content: SingleChildScrollView(
+              child: SizedBox(
               width: 400,
               child: Column(
                 mainAxisSize: MainAxisSize.min,
@@ -231,6 +234,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ],
               ),
+              ),
             ),
             actions: [
               TextButton(
@@ -259,9 +263,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xFFF3F8F2),
       appBar: AppBar(
-        title: const Text('Cài Đặt & Tuỳ Chọn'),
-        centerTitle: true,
+        backgroundColor: const Color(0xFFF3F8F2),
+        foregroundColor: const Color(0xFF173C32),
+        title: const Text('Cài đặt'),
+        centerTitle: false,
       ),
       body: Center(
         child: ConstrainedBox(
@@ -269,6 +276,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
           child: ListView(
             padding: const EdgeInsets.all(20),
             children: [
+              Container(
+                padding: const EdgeInsets.all(24),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFDDEFE2),
+                  borderRadius: BorderRadius.circular(24),
+                ),
+                child: const Row(
+                  children: [
+                    CircleAvatar(
+                      radius: 27,
+                      backgroundColor: Color(0xFF236B57),
+                      child: Icon(Icons.spa_outlined, color: Colors.white),
+                    ),
+                    SizedBox(width: 16),
+                    Expanded(child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Không gian học tập', style: TextStyle(color: Color(0xFF173C32), fontSize: 20, fontWeight: FontWeight.w800)),
+                        SizedBox(height: 4),
+                        Text('Điều chỉnh trải nghiệm theo cách của bạn.', style: TextStyle(color: Color(0xFF426C5B), height: 1.4)),
+                      ],
+                    )),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 24),
               // Section 1: Thông tin & Giới thiệu
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 4, vertical: 8),
@@ -350,7 +383,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
                             title: const Text('Chính Sách Riêng Tư', style: TextStyle(fontWeight: FontWeight.bold)),
                             content: const Text(
-                              'Ứng dụng Blooket Ôn Luyện cam kết không thu thập dữ liệu vị trí, danh bạ hay thông tin cá nhân nhạy cảm của người dùng. Tiến độ học tập được lưu trữ an toàn trên thiết bị và đồng bộ qua server riêng.',
+                              'Ứng dụng không yêu cầu quyền truy cập vị trí hoặc danh bạ. Các tùy chọn như tốc độ giọng đọc được lưu trên thiết bị.' ,
                             ),
                             actions: [
                               TextButton(
