@@ -20,10 +20,23 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.20';
-  static const int currentBuild = 20;
+  static const String currentVersion = '1.0.21';
+  static const int currentBuild = 21;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.21',
+      date: '10/12/2026',
+      build: 'Build 21',
+      summary: 'Học Vui và cải thiện giao diện',
+      features: [
+        'Ứng dụng có tên mới Học Vui và cập nhật chính sách quyền riêng tư.',
+        'Tinh gọn màn hình chính, bỏ tab Lớp 6, Lớp 7 và dòng thông tin phiên bản.',
+      ],
+      fixes: [
+        'Sửa nhãn phiên bản mới trong nhật ký phát hành trên màn hình hẹp.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.20',
       date: '10/12/2026',
@@ -284,8 +297,8 @@ class ReleaseNotesData {
           constraints: const BoxConstraints(maxWidth: 620, maxHeight: 680),
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+            child: ListView(
+              shrinkWrap: true,
               children: [
                 // Header
                 Row(
@@ -298,37 +311,32 @@ class ReleaseNotesData {
                       ),
                       child: const Icon(Icons.history_edu_rounded, color: AppColors.primary, size: 28),
                     ),
-                    const SizedBox(width: 14),
-                    const Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Nhật Ký Phát Hành',
-                            style: TextStyle(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w900,
-                              color: AppColors.textMain,
-                            ),
-                          ),
-                          Text(
-                            'Release Notes & Bug Fixes theo từng phiên bản',
-                            style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-                          ),
-                        ],
-                      ),
-                    ),
+                    const Spacer(),
                     IconButton(
                       icon: const Icon(Icons.close_rounded),
                       onPressed: () => Navigator.pop(context),
                     ),
                   ],
                 ),
+                const SizedBox(height: 8),
+                const Text(
+                  'Nhật Ký Phát Hành',
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w900,
+                    color: AppColors.textMain,
+                  ),
+                ),
+                const Text(
+                  'Release Notes & Bug Fixes theo từng phiên bản',
+                  style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+                ),
                 const Divider(height: 24),
 
                 // History List
-                Expanded(
-                  child: ListView.separated(
+                ListView.separated(
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
                     itemCount: history.length,
                     separatorBuilder: (_, __) => const SizedBox(height: 16),
                     itemBuilder: (context, index) {
@@ -349,7 +357,10 @@ class ReleaseNotesData {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             // Version Tag & Date
-                            Row(
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 8,
+                              crossAxisAlignment: WrapCrossAlignment.center,
                               children: [
                                 Container(
                                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
@@ -366,7 +377,6 @@ class ReleaseNotesData {
                                     ),
                                   ),
                                 ),
-                                const SizedBox(width: 8),
                                 Text(
                                   '(${item.build} • ${item.date})',
                                   style: const TextStyle(
@@ -375,7 +385,6 @@ class ReleaseNotesData {
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
-                                const Spacer(),
                                 if (isLatest)
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
@@ -469,7 +478,6 @@ class ReleaseNotesData {
                         ),
                       );
                     },
-                  ),
                 ),
                 const SizedBox(height: 12),
                 Align(

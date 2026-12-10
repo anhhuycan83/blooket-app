@@ -11,7 +11,7 @@ platform :android do
       app: ENV["FIREBASE_APP_ID"] || "1:173374365762:android:4273948b03430aabec0ddb",
       service_credentials_file: ENV["FIREBASE_SERVICE_ACCOUNT_PATH"] || "firebase-sa.json",
       groups: ENV["FIREBASE_TESTER_GROUP"] || "blooket-app-tester",
-      release_notes: "Blooket Learning App - New release from automated CI/CD pipeline",
+      release_notes: "Học Vui - Bản cập nhật từ hệ thống CI/CD",
       android_artifact_type: "APK",
       apk_path: "../build/app/outputs/flutter-apk/app-release.apk"
     )

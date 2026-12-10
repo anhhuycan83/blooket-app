@@ -23,7 +23,7 @@ class BlooketLearnApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Blooket Ôn Luyện',
+      title: 'Học Vui',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.lightTheme,
       home: const SubjectsScreen(),

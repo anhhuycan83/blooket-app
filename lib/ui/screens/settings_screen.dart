@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../services/data_service.dart';
 import '../../services/release_notes_data.dart';
 import '../../services/storage_service.dart';
@@ -25,6 +26,31 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final rate = await StorageService().getSpeechRate();
     if (!mounted) return;
     setState(() => _speechRate = rate);
+  }
+
+  Future<void> _openPrivacyPolicy() async {
+    const url = 'https://blooket.huypham.io.vn/privacy.html';
+    try {
+      if (await launchUrl(Uri.parse(url))) return;
+    } catch (_) {
+      // Show the same actionable message for platform errors and failure.
+    }
+    if (!mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Không thể mở chính sách riêng tư'),
+        content: const SelectableText(
+          'Không thể mở trình duyệt. Vui lòng truy cập địa chỉ sau:\n$url',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext),
+            child: const Text('Đóng'),
+          ),
+        ],
+      ),
+    );
   }
 
   void _showAboutDialog(BuildContext context) {
@@ -55,7 +81,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           children: [
             const Center(
               child: Text(
-                'Blooket Ôn Luyện',
+                'Học Vui',
                 style: TextStyle(
                   fontSize: 22,
                   fontWeight: FontWeight.w900,
@@ -376,24 +402,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                       subtitle: const Text('Bảo mật dữ liệu học tập của học sinh'),
                       trailing: const Icon(Icons.arrow_forward_ios_rounded, size: 16),
-                      onTap: () {
-                        showDialog(
-                          context: context,
-                          builder: (context) => AlertDialog(
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-                            title: const Text('Chính Sách Riêng Tư', style: TextStyle(fontWeight: FontWeight.bold)),
-                            content: const Text(
-                              'Ứng dụng không yêu cầu quyền truy cập vị trí hoặc danh bạ. Các tùy chọn như tốc độ giọng đọc được lưu trên thiết bị.' ,
-                            ),
-                            actions: [
-                              TextButton(
-                                onPressed: () => Navigator.pop(context),
-                                child: const Text('Đã hiểu'),
-                              ),
-                            ],
-                          ),
-                        );
-                      },
+                      onTap: _openPrivacyPolicy,
                     ),
                   ],
                 ),
