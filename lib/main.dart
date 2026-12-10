@@ -6,7 +6,12 @@ import 'ui/theme/app_theme.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await StorageService().migrateLegacyProgress();
+  try {
+    await StorageService().migrateLegacyProgress();
+  } catch (error) {
+    // Keep the app usable if device storage is unavailable; retry on next launch.
+    debugPrint('Could not remove legacy learning data: $error');
+  }
   // Initialize Text to Speech service (Android CI/CD v1.0.0)
   await TtsService().init();
   runApp(const BlooketLearnApp());
