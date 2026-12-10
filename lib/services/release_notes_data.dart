@@ -20,10 +20,23 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.19';
-  static const int currentBuild = 19;
+  static const String currentVersion = '1.0.20';
+  static const int currentBuild = 20;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.20',
+      date: '10/12/2026',
+      build: 'Build 20',
+      summary: 'Giao diện học tập Botanical Mint',
+      features: [
+        'Làm mới giao diện học tập trên Android và Web.',
+        'Bài trắc nghiệm hiển thị kết quả ngay sau khi hoàn thành.',
+      ],
+      fixes: [
+        'Gỡ tính năng tiến độ, cờ và thành tích; dữ liệu cũ trên thiết bị được xóa, cài đặt giọng đọc được giữ lại.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.19',
       date: '09/12/2026',

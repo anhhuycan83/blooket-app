@@ -1,6 +1,4 @@
-import 'dart:convert';
 import 'package:shared_preferences/shared_preferences.dart';
-import '../models/user_progress.dart';
 
 class StorageService {
   static final StorageService _instance = StorageService._internal();
@@ -10,6 +8,26 @@ class StorageService {
   static const String _progressKeyPrefix = 'blooket_progress_';
   static const String _totalFlagsKey = 'blooket_total_flags';
   static const String _streakKey = 'blooket_daily_streak';
+  static const String _progressMigrationKey = 'blooket_legacy_cleanup_v1';
+
+  /// Remove legacy progress once, without affecting TTS or other preferences.
+  Future<void> migrateLegacyProgress() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (prefs.getBool(_progressMigrationKey) == true) return;
+
+    final keys = prefs.getKeys().where((key) =>
+        key.startsWith(_progressKeyPrefix) ||
+        key == _totalFlagsKey ||
+        key == _streakKey).toList();
+    for (final key in keys) {
+      if (!await prefs.remove(key)) {
+        throw StateError('Failed to remove legacy preference: $key');
+      }
+    }
+    if (!await prefs.setBool(_progressMigrationKey, true)) {
+      throw StateError('Failed to save progress migration marker');
+    }
+  }
   static const String _speechRateKey = 'blooket_speech_rate';
   static const String _speechRateScaleVersionKey =
       'blooket_speech_rate_scale_version';
@@ -40,39 +58,4 @@ class StorageService {
     );
   }
 
-  Future<WeekProgress> getProgress(String lessonId) async {
-    final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString('$_progressKeyPrefix$lessonId');
-    if (raw != null) {
-      try {
-        final map = jsonDecode(raw) as Map<String, dynamic>;
-        return WeekProgress.fromJson(map);
-      } catch (_) {}
-    }
-    return WeekProgress(lessonId: lessonId);
-  }
-
-  Future<void> saveProgress(WeekProgress progress) async {
-    final prefs = await SharedPreferences.getInstance();
-    await prefs.setString(
-      '$_progressKeyPrefix${progress.lessonId}',
-      jsonEncode(progress.toJson()),
-    );
-  }
-
-  Future<int> getTotalFlags() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getInt(_totalFlagsKey) ?? 0;
-  }
-
-  Future<void> addFlags(int count) async {
-    final prefs = await SharedPreferences.getInstance();
-    final current = prefs.getInt(_totalFlagsKey) ?? 0;
-    await prefs.setInt(_totalFlagsKey, current + count);
-  }
-
-  Future<int> getStreak() async {
-    final prefs = await SharedPreferences.getInstance();
-    return prefs.getInt(_streakKey) ?? 1;
-  }
 }

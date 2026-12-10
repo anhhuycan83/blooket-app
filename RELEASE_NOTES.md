@@ -4,6 +4,14 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## ✨ [v1.0.20] - 2026-12-10 (Build 20)
+### Giao diện và học tập:
+* Làm mới giao diện Botanical Mint trên Android và Web.
+* Giữ kết quả trắc nghiệm tức thời, không lưu kết quả.
+* Gỡ tiến độ, cờ và thành tích; xóa dữ liệu cũ trên thiết bị, giữ cài đặt giọng đọc.
+
+---
+
 ## ✨ [v1.0.19] - 2026-12-09 (Build 19)
 ### Giao diện:
 * Bổ sung biểu tượng địa cầu và tai nghe cho các môn học tương ứng.
