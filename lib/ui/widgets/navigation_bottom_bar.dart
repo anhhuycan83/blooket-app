@@ -23,7 +23,7 @@ class NavigationBottomBar extends StatelessWidget {
         border: const Border(top: BorderSide(color: AppColors.border)),
         boxShadow: [
           BoxShadow(
-            color: AppColors.primaryDark.withOpacity(0.06),
+            color: AppColors.primaryDark.withValues(alpha: 0.06),
             offset: const Offset(0, -4),
             blurRadius: 16,
           ),
@@ -77,9 +77,9 @@ class NavigationBottomBar extends StatelessWidget {
       onPressed: onPressed,
       style: TextButton.styleFrom(
         foregroundColor: primary ? Colors.white : AppColors.primaryDark,
-        disabledForegroundColor: AppColors.textMuted.withOpacity(0.65),
+        disabledForegroundColor: AppColors.textMuted.withValues(alpha: 0.65),
         backgroundColor: primary ? AppColors.primary : Colors.white,
-        disabledBackgroundColor: AppColors.primaryLight.withOpacity(0.35),
+        disabledBackgroundColor: AppColors.primaryLight.withValues(alpha: 0.35),
         minimumSize: const Size(0, 48),
         padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
         shape: RoundedRectangleBorder(

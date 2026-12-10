@@ -181,7 +181,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                                       child: Row(children: [
                                         Container(
                                           width: 48, height: 48,
-                                          decoration: BoxDecoration(color: color.withOpacity(0.08), borderRadius: BorderRadius.circular(12)),
+                                          decoration: BoxDecoration(color: color.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(12)),
                                           child: Icon(_getIconData(subject.icon), color: color, size: 24),
                                         ),
                                         const SizedBox(width: 12),
