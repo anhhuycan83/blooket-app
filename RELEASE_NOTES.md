@@ -1,6 +1,15 @@
-# BLOOKET ÔN LUYỆN - NHẬT KÝ PHÁT HÀNH (RELEASE NOTES)
+# HỌC VUI - NHẬT KÝ PHÁT HÀNH (RELEASE NOTES)
 
 Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug fixes) cho từng phiên bản của ứng dụng Web, Android và iOS.
+
+---
+
+## ✨ [v1.0.21] - 2026-12-10 (Build 21)
+### Cập nhật:
+* Đổi tên ứng dụng thành Học Vui; giữ nguyên dữ liệu và cài đặt hiện có.
+* Bỏ các tab Lớp 6, Lớp 7 và dòng thông tin ở màn hình chính.
+* Sửa bố cục nhãn “Mới” trong nhật ký phát hành trên màn hình hẹp.
+* Cập nhật chính sách quyền riêng tư và cách truy cập từ ứng dụng.
 
 ---
 

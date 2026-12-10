@@ -57,8 +57,11 @@ class _WeeksScreenState extends State<WeeksScreen> {
             SingleChildScrollView(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: Row(children: List.generate(widget.grades.length, (index) {
-                final item = widget.grades[index];
+              child: Row(children: widget.grades.asMap().entries.where(
+                (entry) => entry.value.id != 'g6' && entry.value.id != 'g7',
+              ).map((entry) {
+                final index = entry.key;
+                final item = entry.value;
                 final selected = index == _selectedGradeIndex;
                 return Padding(
                   padding: const EdgeInsets.only(right: 8),
@@ -76,7 +79,7 @@ class _WeeksScreenState extends State<WeeksScreen> {
                     },
                   ),
                 );
-              })),
+              }).toList()),
             ),
             Expanded(
               child: ListView(

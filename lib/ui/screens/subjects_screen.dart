@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../models/curriculum.dart';
 import '../../services/data_service.dart';
-import '../../services/release_notes_data.dart';
 import '../widgets/grade_tab_bar.dart';
 import 'settings_screen.dart';
 import 'weeks_screen.dart';
@@ -35,8 +34,10 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
       final grades = await DataService().getCurriculumTree();
       if (!mounted) return;
       setState(() {
-        _grades = grades;
-        if (_selectedGradeIndex >= grades.length) _selectedGradeIndex = 0;
+        final selectedId = _grades.isEmpty ? null : _grades[_selectedGradeIndex].id;
+        _grades = grades.where((grade) => grade.id != 'g6' && grade.id != 'g7').toList();
+        final selectedIndex = _grades.indexWhere((grade) => grade.id == selectedId);
+        _selectedGradeIndex = selectedIndex < 0 ? 0 : selectedIndex;
         _isLoading = false;
       });
     } catch (_) {
@@ -92,7 +93,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
             child: Padding(padding: EdgeInsets.all(8), child: Icon(Icons.school_rounded, color: Colors.white, size: 20)),
           ),
           SizedBox(width: 8),
-          Flexible(child: Text('Blooket Ôn Luyện', overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: _ink))),
+          Flexible(child: Text('Học Vui', overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: _ink))),
         ]),
         bottom: const PreferredSize(preferredSize: Size.fromHeight(1), child: Divider(height: 1, color: _outline)),
       ),
@@ -206,17 +207,6 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                             }, childCount: grade.subjects.length),
                           ),
                         ),
-                      SliverToBoxAdapter(child: Padding(
-                        padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
-                        child: Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, spacing: 8, runSpacing: 4, children: [
-                          const Text('App v${ReleaseNotesData.currentVersion} (${ReleaseNotesData.currentBuild})', style: TextStyle(fontSize: 12, color: _muted)),
-                          Text('BE v${DataService().backendVersion}', style: const TextStyle(fontSize: 12, color: _muted)),
-                          InkWell(
-                            onTap: () => ReleaseNotesData.showReleaseNotesDialog(context),
-                            child: const Text('Nhật ký cập nhật', style: TextStyle(fontSize: 12, color: _forest, fontWeight: FontWeight.w700, decoration: TextDecoration.underline)),
-                          ),
-                        ]),
-                      )),
                     ],
                   ),
                 ),
