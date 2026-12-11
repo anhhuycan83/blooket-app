@@ -1,12 +1,17 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../../models/lesson.dart';
 import '../../services/tts_service.dart';
+import '../../services/storage_service.dart';
 
 class FlagCardsGameScreen extends StatefulWidget {
   final LessonData lesson;
+  @visibleForTesting
+  final Random? random;
 
-  const FlagCardsGameScreen({super.key, required this.lesson});
+  const FlagCardsGameScreen({super.key, required this.lesson, this.random});
 
   @override
   State<FlagCardsGameScreen> createState() => _FlagCardsGameScreenState();
@@ -29,11 +34,26 @@ class _FlagCardsGameScreenState extends State<FlagCardsGameScreen> {
   bool _isGameOver = false;
   List<String> _currentOptions = [];
   int _currentCorrectIndex = -1;
+  bool? _shuffleAnswers;
 
   @override
   void initState() {
     super.initState();
-    _setupCurrentQuestion();
+    _loadShuffleAnswers();
+  }
+
+  Future<void> _loadShuffleAnswers() async {
+    bool value;
+    try {
+      value = await StorageService().getShuffleAnswers();
+    } catch (_) {
+      value = true;
+    }
+    if (!mounted) return;
+    setState(() {
+      _shuffleAnswers = value;
+      _setupCurrentQuestion();
+    });
   }
 
   void _setupCurrentQuestion() {
@@ -41,8 +61,8 @@ class _FlagCardsGameScreenState extends State<FlagCardsGameScreen> {
     final question = widget.lesson.exercises[_currentQuestionIndex];
     // Shuffle indices instead of values, preserving the correct answer even
     // when two answer choices happen to contain the same text.
-    final indices = List<int>.generate(question.options.length, (i) => i)
-      ..shuffle();
+    final indices = List<int>.generate(question.options.length, (i) => i);
+    if (_shuffleAnswers == true) indices.shuffle(widget.random);
     _currentOptions = indices.map((i) => question.options[i]).toList();
     final correctIndex = question.correctIndex >= 0 &&
             question.correctIndex < question.options.length
@@ -94,6 +114,9 @@ class _FlagCardsGameScreenState extends State<FlagCardsGameScreen> {
         appBar: AppBar(backgroundColor: _background, title: const Text('Bài tập')),
         body: const Center(child: Text('Chưa có câu hỏi bài tập cho bài học này!')),
       );
+    }
+    if (_shuffleAnswers == null) {
+      return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
     return _isGameOver ? _buildResult() : _buildQuiz();
   }

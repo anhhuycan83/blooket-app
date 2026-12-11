@@ -3,9 +3,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:frontend/models/lesson.dart';
 import 'package:frontend/ui/screens/flag_cards_game_screen.dart';
 import 'package:frontend/ui/screens/theory_screen.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 // Representative server-shaped data, including Vietnamese and long answers.
-LessonData lesson({bool empty = false}) => LessonData.fromJson({
+LessonData lesson({bool empty = false, bool long = false}) => LessonData.fromJson({
       'id': 'g5_english_w1',
       'grade': 5,
       'subject': 'english',
@@ -14,7 +15,7 @@ LessonData lesson({bool empty = false}) => LessonData.fromJson({
       'theory': {
         'cards': empty ? [] : [
           {'id': 'c1', 'term': 'library', 'phonetic': '/ˈlaɪ.brər.i/',
-            'vietnamese': 'thư viện', 'definition': 'A place where books are kept.',
+            'vietnamese': 'thư viện', 'definition': long ? '${'Long definition. ' * 100}THE END' : 'A place where books are kept.',
             'example': 'I read books in the library.', 'category': 'School', 'imageHint': '📚'},
           {'id': 'c2', 'term': 'classroom', 'vietnamese': 'phòng học', 'category': 'School'},
         ],
@@ -37,10 +38,13 @@ Future<void> tapVisible(WidgetTester tester, Finder finder) async {
 }
 
 void main() {
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
   testWidgets('Quiz scores answers, shows explanation and restarts at 320px', (tester) async {
     await tester.binding.setSurfaceSize(const Size(320, 800));
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await tester.pumpWidget(MaterialApp(home: FlagCardsGameScreen(lesson: lesson())));
+    await tester.pumpAndSettle();
     expect(find.text('Câu 1/2'), findsOneWidget);
     await tapVisible(tester, find.text('The swimming pool'));
     await tester.ensureVisible(find.text('Giải thích: You borrow books from a library.'));
@@ -100,6 +104,63 @@ void main() {
     expect(tester.takeException(), isNull);
     await tapVisible(tester, find.text('Xem giải nghĩa'));
     expect(find.text('thư viện'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Flashcard fills space above the safe bottom and scrolls long text', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.pumpWidget(MaterialApp(
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(padding: const EdgeInsets.only(bottom: 40)),
+        child: child!,
+      ),
+      home: TheoryScreen(lesson: lesson(long: true)),
+    ));
+    await tester.pumpAndSettle();
+    final footer = tester.getRect(find.byTooltip('Thẻ tiếp'));
+    expect(footer.bottom, lessThanOrEqualTo(804));
+    expect(804 - footer.bottom, lessThanOrEqualTo(32));
+    expect(tester.getSize(find.byType(PageView)).height, greaterThan(500));
+    await tester.tap(find.text('Xem giải nghĩa'));
+    await tester.pumpAndSettle();
+    final page = find.byType(PageView);
+    final cardScroll = find.descendant(of: page, matching: find.byType(Scrollable)).last;
+    final before = tester.state<ScrollableState>(cardScroll).position.pixels;
+    await tester.drag(cardScroll, const Offset(0, -300));
+    await tester.pumpAndSettle();
+    expect(tester.state<ScrollableState>(cardScroll).position.pixels, greaterThan(before));
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Swiping changes the card and resets its flipped side', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(390, 844));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.pumpWidget(MaterialApp(home: TheoryScreen(lesson: lesson())));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Xem giải nghĩa'));
+    await tester.pumpAndSettle();
+    await tester.drag(find.byType(PageView), const Offset(-350, 0));
+    await tester.pumpAndSettle();
+    expect(find.text('THẺ 2 / 2'), findsOneWidget);
+    expect(find.text('Xem giải nghĩa'), findsOneWidget);
+    expect(find.text('classroom'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('Flashcard landscape and large text do not overflow', (tester) async {
+    await tester.binding.setSurfaceSize(const Size(640, 320));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.pumpWidget(MaterialApp(
+      builder: (context, child) => MediaQuery(
+        data: MediaQuery.of(context).copyWith(textScaler: const TextScaler.linear(2)),
+        child: child!,
+      ),
+      home: TheoryScreen(lesson: lesson()),
+    ));
+    await tester.pumpAndSettle();
+    expect(tester.takeException(), isNull);
+    await tapVisible(tester, find.text('Xem giải nghĩa'));
     expect(tester.takeException(), isNull);
   });
 

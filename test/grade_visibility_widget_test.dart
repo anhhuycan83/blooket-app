@@ -41,24 +41,23 @@ void main() {
     expect(find.byType(WeeksScreen), findsOneWidget);
     expect(find.text('Lớp 6'), findsNothing);
     expect(find.text('Lớp 7'), findsNothing);
+    expect(find.byType(ChoiceChip), findsNothing);
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('Danh sách tuần ánh xạ index gốc khi ẩn các khối xen giữa', (tester) async {
+  testWidgets('Danh sách tuần giữ môn đã chọn và không có thanh chuyển khối', (tester) async {
     final first = subject('Môn đầu', 'Tuần đầu');
     final second = subject('Môn TOEIC', 'Tuần TOEIC');
     final grades = [grade('g5', 'Lớp 5', first), grade('g6', 'Lớp 6', first),
       grade('g7', 'Lớp 7', first), grade('toeic', 'TOEIC', second)];
     await tester.pumpWidget(MaterialApp(home: WeeksScreen(grades: grades, currentGradeIndex: 3, subject: second)));
-    expect(find.text('Lớp 6'), findsNothing);
-    expect(find.text('Lớp 7'), findsNothing);
+    expect(find.text('Môn TOEIC • TOEIC'), findsOneWidget);
     expect(find.text('Tuần TOEIC'), findsOneWidget);
-    await tester.tap(find.text('Lớp 5'));
-    await tester.pumpAndSettle();
-    expect(find.text('Tuần đầu'), findsOneWidget);
-    await tester.tap(find.text('TOEIC'));
-    await tester.pumpAndSettle();
-    expect(find.text('Tuần TOEIC'), findsOneWidget);
+    expect(find.text('Tuần đầu'), findsNothing);
+    expect(find.byType(ChoiceChip), findsNothing);
+    expect(find.byTooltip('Quay lại'), findsOneWidget);
+    expect(find.byTooltip('Trang chủ'), findsOneWidget);
+    expect(find.byTooltip('Tiếp'), findsOneWidget);
     expect(grades.length, 4);
     expect(tester.takeException(), isNull);
   });

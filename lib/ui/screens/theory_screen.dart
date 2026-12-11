@@ -98,14 +98,15 @@ class _TheoryScreenState extends State<TheoryScreen>
       ),
       body: cards.isEmpty
           ? const Center(child: Text('Chưa có thẻ lý thuyết cho tuần này!'))
-          : Center(
+          : SafeArea(
+              child: Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 700),
                 child: LayoutBuilder(builder: (context, constraints) {
                   return SingleChildScrollView(
                     padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
-                    child: ConstrainedBox(
-                      constraints: BoxConstraints(minHeight: max(0.0, constraints.maxHeight - 36)),
+                    child: SizedBox(
+                      height: max(320.0, constraints.maxHeight - 36),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
@@ -116,8 +117,7 @@ class _TheoryScreenState extends State<TheoryScreen>
                             child: LinearProgressIndicator(value: (_index + 1) / cards.length, minHeight: 6, backgroundColor: const Color(0xFFDDECE1), color: _mint),
                           ),
                           const SizedBox(height: 20),
-                          SizedBox(
-                            height: (constraints.maxHeight * .55).clamp(300.0, 500.0),
+                          Expanded(
                             child: PageView.builder(
                               controller: _pages,
                               itemCount: cards.length,
@@ -158,6 +158,7 @@ class _TheoryScreenState extends State<TheoryScreen>
                     ),
                   );
                 }),
+              ),
               ),
             ),
     );

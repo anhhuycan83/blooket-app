@@ -18,14 +18,6 @@ class _WeeksScreenState extends State<WeeksScreen> {
   static const _ink = Color(0xFF181D17);
   static const _muted = Color(0xFF3F493F);
   static const _outline = Color(0xFFBECABC);
-  late int _selectedGradeIndex;
-
-  @override
-  void initState() {
-    super.initState();
-    _selectedGradeIndex = widget.currentGradeIndex;
-  }
-
   void _openWeek(GradeItem grade, SubjectItem subject, WeekItem week) {
     Navigator.push(context, MaterialPageRoute(builder: (_) => LessonHubScreen(
       grade: grade.gradeNumber, subject: subject, week: week.weekNumber,
@@ -34,11 +26,9 @@ class _WeeksScreenState extends State<WeeksScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final grade = widget.grades[_selectedGradeIndex];
-    final matches = grade.subjects.where((s) => s.id == widget.subject.id);
-    final SubjectItem? subject = _selectedGradeIndex == widget.currentGradeIndex
-        ? widget.subject : (matches.isEmpty ? null : matches.first);
-    final weeks = subject?.weeks ?? <WeekItem>[];
+    final grade = widget.grades[widget.currentGradeIndex];
+    final subject = widget.subject;
+    final weeks = subject.weeks;
     final highlighted = weeks.where((w) => w.isHighlighted);
     final next = weeks.isEmpty ? null : (highlighted.isNotEmpty ? highlighted.first : weeks.last);
 
@@ -47,40 +37,13 @@ class _WeeksScreenState extends State<WeeksScreen> {
       appBar: AppBar(
         backgroundColor: const Color(0xFFF6FBF2),
         foregroundColor: _ink,
-        title: Text('${subject?.name ?? widget.subject.name} • ${grade.name}',
+        title: Text('${subject.name} • ${grade.name}',
           style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700)),
       ),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: Column(children: [
-            SingleChildScrollView(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: Row(children: widget.grades.asMap().entries.where(
-                (entry) => entry.value.id != 'g6' && entry.value.id != 'g7',
-              ).map((entry) {
-                final index = entry.key;
-                final item = entry.value;
-                final selected = index == _selectedGradeIndex;
-                return Padding(
-                  padding: const EdgeInsets.only(right: 8),
-                  child: ChoiceChip(
-                    label: Text(item.name), selected: selected,
-                    selectedColor: const Color(0xFFC4EDC6),
-                    backgroundColor: const Color(0xFFF0F5EC),
-                    labelStyle: TextStyle(color: selected ? _green : _muted, fontWeight: FontWeight.w600),
-                    onSelected: (_) {
-                      if (!item.enabled) {
-                        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text('${item.name} đang được biên soạn nội dung!')));
-                        return;
-                      }
-                      setState(() => _selectedGradeIndex = index);
-                    },
-                  ),
-                );
-              }).toList()),
-            ),
             Expanded(
               child: ListView(
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
@@ -93,10 +56,10 @@ class _WeeksScreenState extends State<WeeksScreen> {
                         child: const Icon(Icons.menu_book_rounded, color: Color(0xFF3730A3))),
                       const SizedBox(width: 12),
                       Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(subject?.englishName.isNotEmpty == true ? subject!.englishName : (subject?.name ?? widget.subject.name),
+                        Text(subject.englishName.isNotEmpty ? subject.englishName : subject.name,
                           style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700, color: _ink)),
-                        if (subject?.description.isNotEmpty == true) ...[
-                          const SizedBox(height: 4), Text(subject!.description, style: const TextStyle(fontSize: 13, color: _muted)),
+                        if (subject.description.isNotEmpty) ...[
+                          const SizedBox(height: 4), Text(subject.description, style: const TextStyle(fontSize: 13, color: _muted)),
                         ],
                       ])),
                     ]),
@@ -117,7 +80,7 @@ class _WeeksScreenState extends State<WeeksScreen> {
                         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: _outline)),
                         child: InkWell(
                           borderRadius: BorderRadius.circular(12),
-                          onTap: () => _openWeek(grade, subject!, week),
+                          onTap: () => _openWeek(grade, subject, week),
                           child: Padding(
                             padding: const EdgeInsets.all(16),
                             child: Row(children: [
@@ -147,7 +110,7 @@ class _WeeksScreenState extends State<WeeksScreen> {
           child: Wrap(alignment: WrapAlignment.spaceEvenly, children: [
             IconButton(tooltip: 'Quay lại', onPressed: () => Navigator.pop(context), icon: const Icon(Icons.arrow_back)),
             IconButton(tooltip: 'Trang chủ', onPressed: () => Navigator.popUntil(context, (route) => route.isFirst), icon: const Icon(Icons.home_outlined)),
-            IconButton(tooltip: 'Tiếp', onPressed: next == null ? null : () => _openWeek(grade, subject!, next), icon: const Icon(Icons.arrow_forward)),
+            IconButton(tooltip: 'Tiếp', onPressed: next == null ? null : () => _openWeek(grade, subject, next), icon: const Icon(Icons.arrow_forward)),
           ]),
         ),
       ),

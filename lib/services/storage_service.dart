@@ -1,5 +1,11 @@
 import 'package:shared_preferences/shared_preferences.dart';
 
+/// Reports whether the persisted setting could be read after a failed save.
+class ShufflePreferenceSaveException implements Exception {
+  final bool? restoredValue;
+  const ShufflePreferenceSaveException(this.restoredValue);
+}
+
 class StorageService {
   static final StorageService _instance = StorageService._internal();
   factory StorageService() => _instance;
@@ -28,6 +34,41 @@ class StorageService {
       throw StateError('Failed to save progress migration marker');
     }
   }
+  static const String _shuffleAnswersKey = 'blooket_shuffle_answers';
+  bool _shuffleCacheUnreliable = false;
+
+  Future<bool> getShuffleAnswers() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (_shuffleCacheUnreliable) {
+      await prefs.reload();
+      _shuffleCacheUnreliable = false;
+    }
+    return prefs.getBool(_shuffleAnswersKey) ?? true;
+  }
+
+  Future<void> setShuffleAnswers(bool value) async {
+    final prefs = await SharedPreferences.getInstance();
+    try {
+      if (!await prefs.setBool(_shuffleAnswersKey, value)) {
+        throw StateError('Failed to save shuffle preference');
+      }
+      _shuffleCacheUnreliable = false;
+    } catch (_) {
+      // The plugin updates its cache before the platform reports success.
+      // Reload the actual persisted value rather than trusting that cache.
+      _shuffleCacheUnreliable = true;
+      bool? restored;
+      try {
+        await prefs.reload();
+        restored = prefs.getBool(_shuffleAnswersKey) ?? true;
+        _shuffleCacheUnreliable = false;
+      } catch (_) {
+        // A later read must retry the reload; the cache cannot be trusted.
+      }
+      throw ShufflePreferenceSaveException(restored);
+    }
+  }
+
   static const String _speechRateKey = 'blooket_speech_rate';
   static const String _speechRateScaleVersionKey =
       'blooket_speech_rate_scale_version';
