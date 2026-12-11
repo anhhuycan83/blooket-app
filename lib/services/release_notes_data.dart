@@ -20,10 +20,94 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.17';
-  static const int currentBuild = 17;
+  static const String currentVersion = '1.0.24';
+  static const int currentBuild = 24;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.24',
+      date: '11/12/2026',
+      build: 'Build 24',
+      summary: 'Bổ sung bài học và tinh gọn danh sách môn',
+      features: [
+        'Bổ sung bài học tuần 10, 11 và 14 cho Tiếng Anh, Toán và Science lớp 5, bao gồm dữ liệu học offline.',
+        'Giữ lại các bài ôn học kỳ 1 hiện có.',
+      ],
+      fixes: [
+        'Ẩn môn Tiếng Hàn trùng ở danh sách Lớp 5; vẫn truy cập qua tab Tiếng Hàn.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.23',
+      date: '11/12/2026',
+      build: 'Build 23',
+      summary: 'Cải thiện trải nghiệm ôn tập',
+      features: [
+        'Bật hoặc tắt xáo trộn đáp án và lưu lựa chọn trên thiết bị.',
+        'Mở rộng thẻ lý thuyết và đặt các nút điều hướng gần cuối màn hình.',
+      ],
+      fixes: [
+        'Bỏ thanh chuyển khối khỏi màn hình danh sách bài học.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.22',
+      date: '11/12/2026',
+      build: 'Build 22',
+      summary: 'Đồng bộ biểu tượng Học Vui',
+      features: [
+        'Biểu tượng Học Vui thống nhất trên Android, tab trình duyệt và ứng dụng Web được cài đặt.',
+      ],
+      fixes: [],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.21',
+      date: '10/12/2026',
+      build: 'Build 21',
+      summary: 'Học Vui và cải thiện giao diện',
+      features: [
+        'Ứng dụng có tên mới Học Vui và cập nhật chính sách quyền riêng tư.',
+        'Tinh gọn màn hình chính, bỏ tab Lớp 6, Lớp 7 và dòng thông tin phiên bản.',
+      ],
+      fixes: [
+        'Sửa nhãn phiên bản mới trong nhật ký phát hành trên màn hình hẹp.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.20',
+      date: '10/12/2026',
+      build: 'Build 20',
+      summary: 'Giao diện học tập Botanical Mint',
+      features: [
+        'Làm mới giao diện học tập trên Android và Web.',
+        'Bài trắc nghiệm hiển thị kết quả ngay sau khi hoàn thành.',
+      ],
+      fixes: [
+        'Gỡ tính năng tiến độ, cờ và thành tích; dữ liệu cũ trên thiết bị được xóa, cài đặt giọng đọc được giữ lại.',
+      ],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.19',
+      date: '09/12/2026',
+      build: 'Build 19',
+      summary: 'Bổ sung biểu tượng môn học',
+      features: [
+        'Thêm biểu tượng địa cầu và tai nghe cho các môn học tương ứng.',
+      ],
+      fixes: [],
+    ),
+    ReleaseNoteItem(
+      version: 'v1.0.18',
+      date: '09/12/2026',
+      build: 'Build 18',
+      summary: 'Sửa tốc độ giọng đọc Android',
+      features: [
+        'Chuẩn hóa 1.00x là tốc độ bình thường trên Android và giữ nguyên cách hoạt động trên Web.',
+      ],
+      fixes: [
+        'Quy đổi thang tốc độ Android đúng với flutter_tts; chuyển tùy chỉnh cũ sang thang mới một lần và giới hạn ở 2.00x.',
+      ],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.17',
       date: '09/12/2026',
@@ -249,8 +333,8 @@ class ReleaseNotesData {
           constraints: const BoxConstraints(maxWidth: 620, maxHeight: 680),
           child: Padding(
             padding: const EdgeInsets.all(24),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+            child: ListView(
+              shrinkWrap: true,
               children: [
                 // Header
                 Row(
@@ -263,37 +347,32 @@ class ReleaseNotesData {
                       ),
                       child: const Icon(Icons.history_edu_rounded, color: AppColors.primary, size: 28),
                     ),
-                    const SizedBox(width: 14),
-                    const Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Nhật Ký Phát Hành',
-                            style: TextStyle(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w900,
-                              color: AppColors.textMain,
-                            ),
-                          ),
-                          Text(
-                            'Release Notes & Bug Fixes theo từng phiên bản',
-                            style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-                          ),
-                        ],
-                      ),
-                    ),
+                    const Spacer(),
                     IconButton(
                       icon: const Icon(Icons.close_rounded),
                       onPressed: () => Navigator.pop(context),
                     ),
                   ],
                 ),
+                const SizedBox(height: 8),
+                const Text(
+                  'Nhật Ký Phát Hành',
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w900,
+                    color: AppColors.textMain,
+                  ),
+                ),
+                const Text(
+                  'Release Notes & Bug Fixes theo từng phiên bản',
+                  style: TextStyle(fontSize: 12, color: AppColors.textMuted),
+                ),
                 const Divider(height: 24),
 
                 // History List
-                Expanded(
-                  child: ListView.separated(
+                ListView.separated(
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
                     itemCount: history.length,
                     separatorBuilder: (_, __) => const SizedBox(height: 16),
                     itemBuilder: (context, index) {
@@ -314,7 +393,10 @@ class ReleaseNotesData {
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             // Version Tag & Date
-                            Row(
+                            Wrap(
+                              spacing: 8,
+                              runSpacing: 8,
+                              crossAxisAlignment: WrapCrossAlignment.center,
                               children: [
                                 Container(
                                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
@@ -331,7 +413,6 @@ class ReleaseNotesData {
                                     ),
                                   ),
                                 ),
-                                const SizedBox(width: 8),
                                 Text(
                                   '(${item.build} • ${item.date})',
                                   style: const TextStyle(
@@ -340,7 +421,6 @@ class ReleaseNotesData {
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
-                                const Spacer(),
                                 if (isLatest)
                                   Container(
                                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
@@ -434,7 +514,6 @@ class ReleaseNotesData {
                         ),
                       );
                     },
-                  ),
                 ),
                 const SizedBox(height: 12),
                 Align(

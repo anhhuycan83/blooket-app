@@ -1,0 +1,286 @@
+{
+  "id": "g5_math_w1001",
+  "grade": 5,
+  "subject": "math",
+  "subjectName": "Toán (Math)",
+  "week": 1001,
+  "title": "Unit 7: Percentages, Decimals and Fractions",
+  "subTitle": "Equivalent fractions, decimals and percentages · Lesson 7.2",
+  "theory": {
+    "totalCards": 9,
+    "cards": [
+      {
+        "id": "math_card_1",
+        "term": "percentage",
+        "phonetic": "",
+        "vietnamese": "tỉ lệ phần trăm",
+        "definition": "An amount expressed out of one hundred.",
+        "example": "25% means 25 out of 100.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_2",
+        "term": "percent",
+        "phonetic": "",
+        "vietnamese": "phần trăm",
+        "definition": "Per hundred; represented by %.",
+        "example": "50 percent is written 50%.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_3",
+        "term": "fraction",
+        "phonetic": "",
+        "vietnamese": "phân số",
+        "definition": "A number representing part of a whole.",
+        "example": "One quarter is 1/4.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_4",
+        "term": "decimal",
+        "phonetic": "",
+        "vietnamese": "số thập phân",
+        "definition": "A number written using a decimal point.",
+        "example": "0.5 is equivalent to one half.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_5",
+        "term": "equivalent",
+        "phonetic": "",
+        "vietnamese": "tương đương",
+        "definition": "Having the same value in different forms.",
+        "example": "1/4, 0.25 and 25% are equivalent.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_6",
+        "term": "hundredth",
+        "phonetic": "",
+        "vietnamese": "một phần trăm của một đơn vị",
+        "definition": "One of 100 equal parts.",
+        "example": "0.01 equals 1/100 or 1%.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_7",
+        "term": "tenth",
+        "phonetic": "",
+        "vietnamese": "một phần mười",
+        "definition": "One of ten equal parts.",
+        "example": "0.1 equals 1/10 or 10%.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_8",
+        "term": "half",
+        "phonetic": "",
+        "vietnamese": "một nửa",
+        "definition": "One of two equal parts.",
+        "example": "1/2 equals 0.5 or 50%.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "math_card_9",
+        "term": "quarter",
+        "phonetic": "",
+        "vietnamese": "một phần tư",
+        "definition": "One of four equal parts.",
+        "example": "1/4 equals 0.25 or 25%.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "math_ex_1",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "What does 36% mean?",
+      "options": [
+        "36 out of 100",
+        "36 out of 10",
+        "3 out of 6",
+        "100 out of 36"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phần trăm nghĩa là số phần trong 100 phần bằng nhau.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_2",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which decimal equals 7%?",
+      "options": [
+        "0.007",
+        "0.07",
+        "0.7",
+        "7.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "7% = 7/100 = 0.07.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_3",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which percentage equals 0.42?",
+      "options": [
+        "0.42%",
+        "420%",
+        "42%",
+        "4.2%"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.42 = 42/100 = 42%.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_4",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which fraction equals 25%?",
+      "options": [
+        "1/2",
+        "3/4",
+        "1/5",
+        "1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "25% = 25/100 = 1/4.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_5",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which decimal equals 3/4?",
+      "options": [
+        "0.75",
+        "0.34",
+        "0.3",
+        "0.25"
+      ],
+      "correctIndex": 0,
+      "explanation": "3/4 = 75/100 = 0.75.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_6",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which percentage equals 2/5?",
+      "options": [
+        "50%",
+        "40%",
+        "20%",
+        "25%"
+      ],
+      "correctIndex": 1,
+      "explanation": "2/5 = 40/100 = 40%.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_7",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "A grid has 100 equal squares; 63 are shaded. What percentage is shaded?",
+      "options": [
+        "37%",
+        "630%",
+        "63%",
+        "6.3%"
+      ],
+      "correctIndex": 2,
+      "explanation": "63 trong 100 ô bằng 63%.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_8",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which is greatest?",
+      "options": [
+        "75%",
+        "1/2",
+        "3/5",
+        "0.8"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.8 = 80%, lớn hơn 75%, 50% và 60%.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_9",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "What is 30% of 90?",
+      "options": [
+        "27",
+        "30",
+        "9",
+        "63"
+      ],
+      "correctIndex": 0,
+      "explanation": "30% × 90 = 0.3 × 90 = 27.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_10",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "A class has 20 students. If 25% wear glasses, how many wear glasses?",
+      "options": [
+        "15",
+        "5",
+        "4",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "25% = 1/4; 20 ÷ 4 = 5.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_11",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "Which set is ordered from smallest to largest?",
+      "options": [
+        "25%, 1/2, 0.2",
+        "0.2, 1/2, 25%",
+        "0.2, 25%, 1/2",
+        "1/2, 0.2, 25%"
+      ],
+      "correctIndex": 2,
+      "explanation": "0.2 = 20%, 25% = 25%, 1/2 = 50%.",
+      "points": 100
+    },
+    {
+      "id": "math_ex_12",
+      "lesson": "Unit 7: Percentages, Decimals and Fractions",
+      "type": "multiple_choice",
+      "question": "What is 0.01 as a percentage?",
+      "options": [
+        "10%",
+        "0.1%",
+        "100%",
+        "1%"
+      ],
+      "correctIndex": 3,
+      "explanation": "0.01 = 1/100 = 1%.",
+      "points": 100
+    }
+  ]
+}

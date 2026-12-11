@@ -1,0 +1,246 @@
+{
+  "id": "g5_science_w14",
+  "grade": 5,
+  "subject": "science",
+  "subjectName": "Khoa Học (Science)",
+  "week": 14,
+  "title": "Unit 3: States and properties of matter",
+  "subTitle": "Evaporation, condensation and the water cycle",
+  "theory": {
+    "totalCards": 8,
+    "cards": [
+      {
+        "id": "science_w14_card_1",
+        "term": "evaporation",
+        "phonetic": "",
+        "vietnamese": "sự bay hơi",
+        "definition": "The change of a liquid into a gas at its surface.",
+        "example": "Water evaporates from a puddle.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_2",
+        "term": "condensation",
+        "phonetic": "",
+        "vietnamese": "sự ngưng tụ",
+        "definition": "The change of a gas into a liquid.",
+        "example": "Water vapour condenses into droplets on a cold surface.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_3",
+        "term": "water vapour",
+        "phonetic": "",
+        "vietnamese": "hơi nước",
+        "definition": "Water in its gaseous state.",
+        "example": "Liquid water can change into water vapour.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_4",
+        "term": "precipitation",
+        "phonetic": "",
+        "vietnamese": "giáng thủy",
+        "definition": "Water falling from clouds, such as rain or snow.",
+        "example": "Rain and snow are forms of precipitation.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_5",
+        "term": "water cycle",
+        "phonetic": "",
+        "vietnamese": "vòng tuần hoàn nước",
+        "definition": "The movement of water between land, sea and air.",
+        "example": "Evaporation and condensation are part of the water cycle.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_6",
+        "term": "liquid",
+        "phonetic": "",
+        "vietnamese": "chất lỏng",
+        "definition": "A state of matter that can evaporate into a gas.",
+        "example": "Liquid water can evaporate.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_7",
+        "term": "gas",
+        "phonetic": "",
+        "vietnamese": "chất khí",
+        "definition": "A state of matter into which a liquid can evaporate.",
+        "example": "Water vapour is a gas.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w14_card_8",
+        "term": "reverse",
+        "phonetic": "",
+        "vietnamese": "đảo ngược",
+        "definition": "Moving in the opposite direction of a process.",
+        "example": "Condensation is the reverse of evaporation.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "science_w14_q1",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "What happens during evaporation?",
+      "options": [
+        "A liquid becomes a gas",
+        "A gas becomes a liquid",
+        "A liquid becomes a solid",
+        "A solid becomes a liquid"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bay hơi là sự chuyển từ thể lỏng sang thể khí.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q2",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "What happens during condensation?",
+      "options": [
+        "A liquid becomes a gas",
+        "A gas becomes a liquid",
+        "A gas becomes a solid",
+        "A solid becomes a gas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ngưng tụ là sự chuyển từ thể khí sang thể lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q3",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "What can form when water vapour cools on a cold surface?",
+      "options": [
+        "Ice dust only",
+        "More water vapour",
+        "Liquid water droplets",
+        "Smoke"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hơi nước nguội đi và ngưng tụ thành các giọt nước lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q4",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "Under otherwise similar conditions, when does water evaporate faster?",
+      "options": [
+        "When warmer",
+        "When colder",
+        "Only at night",
+        "Only when frozen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Trong điều kiện khác tương tự, nước ấm hơn bay hơi nhanh hơn.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q5",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "Why do wet clothes dry?",
+      "options": [
+        "Condensation",
+        "Freezing",
+        "Melting",
+        "Evaporation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nước trên quần áo bay hơi vào không khí.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q6",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "What is water vapour?",
+      "options": [
+        "Liquid water",
+        "Water in the gas state",
+        "A solid crystal",
+        "A type of soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hơi nước là nước ở thể khí.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q7",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "Which two processes are involved in the water cycle?",
+      "options": [
+        "Melting and burning",
+        "Freezing and burning",
+        "Evaporation and condensation",
+        "Mixing and dissolving"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bay hơi và ngưng tụ là hai quá trình tham gia vào vòng tuần hoàn nước.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q8",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "What is precipitation?",
+      "options": [
+        "Rain or snow falling from clouds",
+        "Water vapour rising",
+        "Only water in the sea",
+        "A liquid turning into gas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mưa và tuyết rơi từ mây là các dạng giáng thủy.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q9",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "Which is the reverse of evaporation?",
+      "options": [
+        "Melting",
+        "Condensation",
+        "Freezing",
+        "Precipitation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ngưng tụ là quá trình ngược với bay hơi.",
+      "points": 100
+    },
+    {
+      "id": "science_w14_q10",
+      "lesson": "Unit 3: States and properties of matter",
+      "type": "multiple_choice",
+      "question": "Which statement is true?",
+      "options": [
+        "Condensation changes gas directly into solid",
+        "Evaporation changes liquid into solid",
+        "Condensation adds heat to a gas",
+        "A puddle can lose water through evaporation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nước ở vũng có thể bay hơi và đi vào không khí.",
+      "points": 100
+    }
+  ]
+}

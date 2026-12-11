@@ -1,145 +1,85 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import '../../models/lesson.dart';
-import '../../services/storage_service.dart';
 import '../../services/tts_service.dart';
-import '../theme/app_theme.dart';
 import '../widgets/tts_button.dart';
+
+const _mint = Color(0xFF236B57);
+const _ink = Color(0xFF173C32);
+const _paper = Color(0xFFF3F8F2);
 
 class TheoryScreen extends StatefulWidget {
   final LessonData lesson;
-
   const TheoryScreen({super.key, required this.lesson});
 
   @override
   State<TheoryScreen> createState() => _TheoryScreenState();
 }
 
-class _TheoryScreenState extends State<TheoryScreen> with SingleTickerProviderStateMixin {
-  late PageController _pageController;
-  int _currentIndex = 0;
-  bool _isFlipped = false;
-  late AnimationController _flipAnimController;
-  late Animation<double> _flipAnimation;
-
-  // Option B: Self-test state
-  final Set<String> _masteredCardIds = {};
-  final Set<String> _reviewCardIds = {};
-  bool _isSelfTestMode = false;
+class _TheoryScreenState extends State<TheoryScreen>
+    with SingleTickerProviderStateMixin {
+  late final PageController _pages;
+  late final AnimationController _flip;
+  int _index = 0;
+  bool _flipped = false;
 
   @override
   void initState() {
     super.initState();
-    _pageController = PageController();
-    _flipAnimController = AnimationController(
-      vsync: this,
-      duration: const Duration(milliseconds: 350),
-    );
-    _flipAnimation = Tween<double>(begin: 0, end: 1).animate(
-      CurvedAnimation(parent: _flipAnimController, curve: Curves.easeInOut),
-    );
-
-    // Auto speak first card if available
+    _pages = PageController();
+    _flip = AnimationController(vsync: this, duration: const Duration(milliseconds: 350));
     if (widget.lesson.theoryCards.isNotEmpty) {
-      TtsService().speak(widget.lesson.theoryCards[0].term);
+      TtsService().speak(widget.lesson.theoryCards.first.term);
     }
   }
 
   @override
   void dispose() {
-    _pageController.dispose();
-    _flipAnimController.dispose();
+    _pages.dispose();
+    _flip.dispose();
     super.dispose();
   }
 
   void _flipCard() {
-    if (_isFlipped) {
-      _flipAnimController.reverse();
+    if (_flipped) {
+      _flip.reverse();
     } else {
-      _flipAnimController.forward();
+      _flip.forward();
     }
-    setState(() => _isFlipped = !_isFlipped);
+    setState(() => _flipped = !_flipped);
   }
 
-  void _onCardChanged(int index) {
+  void _changePage(int index) {
     setState(() {
-      _currentIndex = index;
-      _isFlipped = false;
-      _flipAnimController.reset();
+      _index = index;
+      _flipped = false;
+      _flip.reset();
     });
-    if (index < widget.lesson.theoryCards.length) {
-      TtsService().speak(widget.lesson.theoryCards[index].term);
-    }
+    TtsService().speak(widget.lesson.theoryCards[index].term);
   }
 
-  void _markCard({required bool mastered}) async {
-    final currentCard = widget.lesson.theoryCards[_currentIndex];
-    setState(() {
-      if (mastered) {
-        _masteredCardIds.add(currentCard.id);
-        _reviewCardIds.remove(currentCard.id);
-      } else {
-        _reviewCardIds.add(currentCard.id);
-        _masteredCardIds.remove(currentCard.id);
-      }
-    });
-
-    if (_currentIndex < widget.lesson.theoryCards.length - 1) {
-      _pageController.nextPage(
-        duration: const Duration(milliseconds: 300),
-        curve: Curves.easeInOut,
-      );
+  void _next() {
+    if (_index < widget.lesson.theoryCards.length - 1) {
+      _pages.nextPage(duration: const Duration(milliseconds: 300), curve: Curves.easeInOut);
     } else {
-      // Completed all theory cards
-      await _finishTheory();
+      _finish();
     }
   }
 
-  Future<void> _finishTheory() async {
-    final prog = await StorageService().getProgress(widget.lesson.id);
-    await StorageService().saveProgress(
-      prog.copyWith(theoryCompleted: true),
-    );
-
-    if (!mounted) return;
-    showDialog(
+  void _finish() {
+    showDialog<void>(
       context: context,
-      barrierDismissible: false,
-      builder: (context) => AlertDialog(
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-        title: const Row(
-          children: [
-            Text('🎉 ', style: TextStyle(fontSize: 24)),
-            Text('Hoàn Thành Lý Thuyết!', style: TextStyle(fontWeight: FontWeight.bold)),
-          ],
-        ),
-        content: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('Bạn đã ôn qua ${widget.lesson.theoryCards.length} thẻ kiến thức.'),
-            const SizedBox(height: 8),
-            Text('• Đã thuộc vững: ${_masteredCardIds.length} thẻ'),
-            Text('• Cần xem lại: ${_reviewCardIds.length} thẻ'),
-            const SizedBox(height: 12),
-            const Text(
-              'Bây giờ bạn đã sẵn sàng thử thách với Game Bài Tập để nhận cờ Blooket!',
-              style: TextStyle(fontWeight: FontWeight.bold, color: AppColors.primary),
-            ),
-          ],
-        ),
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Hoàn thành lượt ôn tập'),
+        content: const Text('Bạn có thể trở về bài học và tiếp tục luyện tập.'),
         actions: [
-          ElevatedButton(
-            style: ElevatedButton.styleFrom(
-              backgroundColor: AppColors.primary,
-              foregroundColor: Colors.white,
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-            ),
+          TextButton(onPressed: () => Navigator.pop(dialogContext), child: const Text('Ở lại')),
+          FilledButton(
             onPressed: () {
-              Navigator.pop(context); // Close dialog
-              Navigator.pop(context); // Back to Hub
+              Navigator.pop(dialogContext);
+              Navigator.pop(context);
             },
-            child: const Text('Về Menu Bài Học', style: TextStyle(fontWeight: FontWeight.bold)),
+            child: const Text('Về bài học'),
           ),
         ],
       ),
@@ -149,466 +89,123 @@ class _TheoryScreenState extends State<TheoryScreen> with SingleTickerProviderSt
   @override
   Widget build(BuildContext context) {
     final cards = widget.lesson.theoryCards;
-    if (cards.isEmpty) {
-      return Scaffold(
-        appBar: AppBar(title: const Text('Lý Thuyết')),
-        body: const Center(child: Text('Chưa có thẻ lý thuyết cho tuần này!')),
-      );
-    }
-
     return Scaffold(
+      backgroundColor: _paper,
       appBar: AppBar(
-        title: Text('Lý Thuyết Tuần ${widget.lesson.week}'),
-        actions: [
-          // Mode switch button
-          Padding(
-            padding: const EdgeInsets.only(right: 16),
-            child: FilterChip(
-              avatar: Icon(
-                _isSelfTestMode ? Icons.check_circle_outline : Icons.flip_to_back_rounded,
-                size: 16,
-                color: _isSelfTestMode ? AppColors.accentDark : AppColors.primary,
-              ),
-              label: Text(
-                _isSelfTestMode ? 'Chế độ Tự Kiểm Tra' : 'Chế độ Lật Thẻ',
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.bold,
-                  color: _isSelfTestMode ? AppColors.accentDark : AppColors.primary,
-                ),
-              ),
-              selected: _isSelfTestMode,
-              onSelected: (val) {
-                setState(() => _isSelfTestMode = val);
-              },
-            ),
-          ),
-        ],
+        backgroundColor: _paper,
+        foregroundColor: _ink,
+        title: Text('Lý thuyết · Tuần ${widget.lesson.week}'),
       ),
-      body: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 680),
-          child: Column(
-            children: [
-              const SizedBox(height: 12),
-              // Progress indicator & Counter
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 24),
-                child: Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    Text(
-                      'Thẻ ${_currentIndex + 1} / ${cards.length}',
-                      style: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                        color: AppColors.textMain,
-                      ),
-                    ),
-                    Text(
-                      'Thuộc: ${_masteredCardIds.length} | Ôn lại: ${_reviewCardIds.length}',
-                      style: const TextStyle(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w600,
-                        color: AppColors.textMuted,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(height: 8),
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 24),
-                child: LinearProgressIndicator(
-                  value: (_currentIndex + 1) / cards.length,
-                  backgroundColor: AppColors.border,
-                  valueColor: const AlwaysStoppedAnimation<Color>(AppColors.primary),
-                  minHeight: 8,
-                  borderRadius: BorderRadius.circular(4),
-                ),
-              ),
-              const SizedBox(height: 20),
-
-              // Flashcard View Area
-              Expanded(
-                child: PageView.builder(
-                  controller: _pageController,
-                  onPageChanged: _onCardChanged,
-                  itemCount: cards.length,
-                  itemBuilder: (context, index) {
-                    final card = cards[index];
-
-                    return Center(
-                      child: GestureDetector(
-                        onTap: _flipCard,
-                        child: AnimatedBuilder(
-                          animation: _flipAnimation,
-                          builder: (context, child) {
-                            final angle = _flipAnimation.value * pi;
-                            final isUnder = angle > (pi / 2);
-
-                            return Transform(
-                              transform: Matrix4.identity()
-                                ..setEntry(3, 2, 0.001)
-                                ..rotateY(angle),
-                              alignment: Alignment.center,
-                              child: isUnder
-                                  ? Transform(
-                                      transform: Matrix4.identity()..rotateY(pi),
+      body: cards.isEmpty
+          ? const Center(child: Text('Chưa có thẻ lý thuyết cho tuần này!'))
+          : SafeArea(
+              child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 700),
+                child: LayoutBuilder(builder: (context, constraints) {
+                  return SingleChildScrollView(
+                    padding: const EdgeInsets.fromLTRB(20, 12, 20, 24),
+                    child: SizedBox(
+                      height: max(320.0, constraints.maxHeight - 36),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
+                          Text('THẺ ${_index + 1} / ${cards.length}', style: const TextStyle(color: _mint, fontWeight: FontWeight.w800, letterSpacing: 1.1)),
+                          const SizedBox(height: 12),
+                          ClipRRect(
+                            borderRadius: BorderRadius.circular(8),
+                            child: LinearProgressIndicator(value: (_index + 1) / cards.length, minHeight: 6, backgroundColor: const Color(0xFFDDECE1), color: _mint),
+                          ),
+                          const SizedBox(height: 20),
+                          Expanded(
+                            child: PageView.builder(
+                              controller: _pages,
+                              itemCount: cards.length,
+                              onPageChanged: _changePage,
+                              itemBuilder: (context, index) => GestureDetector(
+                                onTap: _flipCard,
+                                child: AnimatedBuilder(
+                                  animation: _flip,
+                                  builder: (context, child) {
+                                    final angle = Curves.easeInOut.transform(_flip.value) * pi;
+                                    final back = angle > pi / 2;
+                                    return Transform(
                                       alignment: Alignment.center,
-                                      child: _buildCardBack(card),
-                                    )
-                                  : _buildCardFront(card),
-                            );
-                          },
-                        ),
-                      ),
-                    );
-                  },
-                ),
-              ),
-
-              const SizedBox(height: 16),
-              // Hint text
-              const Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Icon(Icons.touch_app_rounded, size: 16, color: AppColors.textMuted),
-                  SizedBox(width: 6),
-                  Text(
-                    'Chạm vào thẻ để lật mặt trước / sau',
-                    style: TextStyle(fontSize: 13, color: AppColors.textMuted),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 16),
-
-              // Action Buttons
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
-                child: _isSelfTestMode
-                    ? Row(
-                        children: [
-                          Expanded(
-                            child: ElevatedButton.icon(
-                              onPressed: () => _markCard(mastered: false),
-                              style: ElevatedButton.styleFrom(
-                                backgroundColor: const Color(0xFFFEE2E2),
-                                foregroundColor: AppColors.blooketRed,
-                                elevation: 0,
-                                padding: const EdgeInsets.symmetric(vertical: 16),
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(16),
-                                  side: const BorderSide(color: AppColors.blooketRed, width: 2),
+                                      transform: Matrix4.identity()..setEntry(3, 2, .001)..rotateY(angle),
+                                      child: back
+                                          ? Transform(alignment: Alignment.center, transform: Matrix4.identity()..rotateY(pi), child: _card(cards[index], true))
+                                          : _card(cards[index], false),
+                                    );
+                                  },
                                 ),
                               ),
-                              icon: const Icon(Icons.refresh_rounded),
-                              label: const Text(
-                                'Cần Ôn Lại',
-                                style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-                              ),
                             ),
                           ),
-                          const SizedBox(width: 16),
-                          Expanded(
-                            child: ElevatedButton.icon(
-                              onPressed: () => _markCard(mastered: true),
-                              style: ElevatedButton.styleFrom(
-                                backgroundColor: const Color(0xFFDCFCE7),
-                                foregroundColor: AppColors.blooketGreen,
-                                elevation: 0,
-                                padding: const EdgeInsets.symmetric(vertical: 16),
-                                shape: RoundedRectangleBorder(
-                                  borderRadius: BorderRadius.circular(16),
-                                  side: const BorderSide(color: AppColors.blooketGreen, width: 2),
-                                ),
+                          const SizedBox(height: 16),
+                          const Text('Chạm vào thẻ để lật', textAlign: TextAlign.center, style: TextStyle(color: _mint)),
+                          const SizedBox(height: 16),
+                          Row(children: [
+                              IconButton(
+                                tooltip: 'Thẻ trước',
+                                onPressed: _index == 0 ? null : () => _pages.previousPage(duration: const Duration(milliseconds: 300), curve: Curves.easeInOut),
+                                icon: const Icon(Icons.arrow_back_rounded),
                               ),
-                              icon: const Icon(Icons.check_circle_rounded),
-                              label: const Text(
-                                'Đã Thuộc Vững',
-                                style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
-                              ),
-                            ),
-                          ),
-                        ],
-                      )
-                    : Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          IconButton(
-                            iconSize: 32,
-                            icon: const Icon(Icons.arrow_back_ios_rounded),
-                            onPressed: _currentIndex > 0
-                                ? () => _pageController.previousPage(
-                                      duration: const Duration(milliseconds: 300),
-                                      curve: Curves.easeInOut,
-                                    )
-                                : null,
-                          ),
-                          ElevatedButton.icon(
-                            onPressed: _flipCard,
-                            style: ElevatedButton.styleFrom(
-                              backgroundColor: AppColors.primary,
-                              foregroundColor: Colors.white,
-                              padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 14),
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(16),
-                              ),
-                            ),
-                            icon: const Icon(Icons.flip_rounded),
-                            label: Text(
-                              _isFlipped ? 'Xem Mặt Trước' : 'Lật Xem Giải Nghĩa',
-                              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
-                            ),
-                          ),
-                          IconButton(
-                            iconSize: 32,
-                            icon: const Icon(Icons.arrow_forward_ios_rounded),
-                            onPressed: _currentIndex < cards.length - 1
-                                ? () => _pageController.nextPage(
-                                      duration: const Duration(milliseconds: 300),
-                                      curve: Curves.easeInOut,
-                                    )
-                                : () => _finishTheory(),
-                          ),
+                              Expanded(child: FilledButton.icon(onPressed: _flipCard, icon: const Icon(Icons.flip), label: Text(_flipped ? 'Xem mặt trước' : 'Xem giải nghĩa'))),
+                              IconButton(tooltip: _index == cards.length - 1 ? 'Hoàn thành' : 'Thẻ tiếp', onPressed: _next, icon: const Icon(Icons.arrow_forward_rounded)),
+                            ]),
                         ],
                       ),
-              ),
-              const SizedBox(height: 12),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-
-  // Mặt trước của Thẻ Flashcard (Front)
-  Widget _buildCardFront(TheoryCard card) {
-    return Container(
-      width: double.infinity,
-      margin: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
-      padding: const EdgeInsets.all(28),
-      decoration: BoxDecoration(
-        color: Colors.white,
-        borderRadius: BorderRadius.circular(28),
-        border: Border.all(color: AppColors.primary.withOpacity(0.35), width: 3),
-        boxShadow: [
-          BoxShadow(
-            color: AppColors.primary.withOpacity(0.12),
-            offset: const Offset(0, 12),
-            blurRadius: 24,
-          ),
-        ],
-      ),
-      child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          // Category badge
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
-            decoration: BoxDecoration(
-              color: AppColors.primaryLight,
-              borderRadius: BorderRadius.circular(20),
-            ),
-            child: Text(
-              card.category,
-              style: const TextStyle(
-                color: AppColors.primary,
-                fontWeight: FontWeight.bold,
-                fontSize: 13,
-              ),
-            ),
-          ),
-          const Spacer(),
-
-          // Image hint emoji or illustration
-          Text(
-            card.imageHint,
-            style: const TextStyle(fontSize: 68),
-          ),
-          const SizedBox(height: 16),
-
-          // English Term
-          Text(
-            card.term,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              fontSize: 32,
-              fontWeight: FontWeight.w900,
-              color: AppColors.textMain,
-            ),
-          ),
-          const SizedBox(height: 8),
-
-          // Phonetic & TTS Speaker
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(
-                card.phonetic,
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontStyle: FontStyle.italic,
-                  color: AppColors.textMuted,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-              const SizedBox(width: 8),
-              TtsButton(text: card.term, size: 28),
-            ],
-          ),
-          const Spacer(),
-
-          // Bottom label
-          Container(
-            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-            decoration: BoxDecoration(
-              color: const Color(0xFFF8FAFC),
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: AppColors.border),
-            ),
-            child: const Text(
-              'Mặt trước • Chạm để lật xem nghĩa 🔄',
-              style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-            ),
-          ),
-        ],
-      ),
-    );
-  }
-
-  // Mặt sau của Thẻ Flashcard (Back)
-  Widget _buildCardBack(TheoryCard card) {
-    return Container(
-      width: double.infinity,
-      margin: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
-      padding: const EdgeInsets.all(28),
-      decoration: BoxDecoration(
-        color: const Color(0xFFFAFAFE),
-        borderRadius: BorderRadius.circular(28),
-        border: Border.all(color: AppColors.secondary.withOpacity(0.5), width: 3),
-        boxShadow: [
-          BoxShadow(
-            color: AppColors.secondary.withOpacity(0.12),
-            offset: const Offset(0, 12),
-            blurRadius: 24,
-          ),
-        ],
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          // Header of back
-          Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Text(
-                card.term,
-                style: const TextStyle(
-                  fontSize: 22,
-                  fontWeight: FontWeight.bold,
-                  color: AppColors.primary,
-                ),
-              ),
-              TtsButton(text: card.term, size: 24),
-            ],
-          ),
-          const Divider(height: 24, thickness: 1.5),
-
-          // Vietnamese Meaning
-          const Text(
-            'Nghĩa Tiếng Việt:',
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.bold,
-              color: AppColors.textMuted,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            card.vietnamese,
-            style: const TextStyle(
-              fontSize: 18,
-              fontWeight: FontWeight.bold,
-              color: AppColors.textMain,
-            ),
-          ),
-          const SizedBox(height: 16),
-
-          // English Definition
-          const Text(
-            'Định nghĩa (Definition):',
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.bold,
-              color: AppColors.textMuted,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Text(
-            card.definition,
-            style: const TextStyle(
-              fontSize: 15,
-              color: AppColors.textMain,
-            ),
-          ),
-          const SizedBox(height: 16),
-
-          // Example in Context
-          const Text(
-            'Ví dụ mẫu (Example):',
-            style: TextStyle(
-              fontSize: 13,
-              fontWeight: FontWeight.bold,
-              color: AppColors.textMuted,
-            ),
-          ),
-          const SizedBox(height: 4),
-          Container(
-            width: double.infinity,
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: AppColors.border),
-            ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Expanded(
-                  child: Text(
-                    '“${card.example}”',
-                    style: const TextStyle(
-                      fontSize: 14,
-                      fontStyle: FontStyle.italic,
-                      color: AppColors.primaryDark,
-                      fontWeight: FontWeight.w600,
                     ),
-                  ),
-                ),
-                TtsButton(text: card.example, size: 20),
-              ],
+                  );
+                }),
+              ),
+              ),
             ),
-          ),
-          const Spacer(),
+    );
+  }
 
-          // Bottom label
-          Center(
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(12),
-                border: Border.all(color: AppColors.border),
-              ),
-              child: const Text(
-                'Mặt sau • Chạm để lật lại 🔄',
-                style: TextStyle(fontSize: 12, color: AppColors.textMuted),
-              ),
-            ),
-          ),
-        ],
+  Widget _card(TheoryCard card, bool back) {
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
+      padding: const EdgeInsets.all(24),
+      decoration: BoxDecoration(
+        color: back ? const Color(0xFFE9F5EC) : Colors.white,
+        borderRadius: BorderRadius.circular(28),
+        border: Border.all(color: const Color(0xFFD4E8D9)),
+        boxShadow: const [BoxShadow(color: Color(0x14236B57), blurRadius: 24, offset: Offset(0, 10))],
+      ),
+      child: SingleChildScrollView(
+        child: back
+            ? Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Row(children: [Expanded(child: Text(card.term, style: const TextStyle(fontSize: 23, fontWeight: FontWeight.w800, color: _ink))), TtsButton(text: card.term, size: 24)]),
+                const Divider(height: 28),
+                _detail('NGHĨA TIẾNG VIỆT', card.vietnamese),
+                _detail('ĐỊNH NGHĨA', card.definition),
+                const Text('VÍ DỤ', style: TextStyle(color: _mint, fontWeight: FontWeight.w800, fontSize: 12, letterSpacing: .7)),
+                const SizedBox(height: 8),
+                Row(children: [Expanded(child: Text(card.example, style: const TextStyle(color: _ink, fontSize: 16))), TtsButton(text: card.example, size: 22)]),
+              ])
+            : Column(children: [
+                Chip(label: Text(card.category), backgroundColor: const Color(0xFFE5F3E9), side: BorderSide.none),
+                const SizedBox(height: 28),
+                Text(card.imageHint, style: const TextStyle(fontSize: 58)),
+                const SizedBox(height: 16),
+                Text(card.term, textAlign: TextAlign.center, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w900, color: _ink)),
+                const SizedBox(height: 8),
+                Wrap(alignment: WrapAlignment.center, crossAxisAlignment: WrapCrossAlignment.center, children: [Text(card.phonetic, textAlign: TextAlign.center, style: const TextStyle(color: _mint, fontStyle: FontStyle.italic)), TtsButton(text: card.term, size: 28)]),
+                const SizedBox(height: 24),
+                const Text('MẶT TRƯỚC  ·  CHẠM ĐỂ LẬT', style: TextStyle(color: _mint, fontWeight: FontWeight.w700, fontSize: 11, letterSpacing: .8)),
+              ]),
       ),
     );
   }
+
+  Widget _detail(String label, String value) => Padding(
+        padding: const EdgeInsets.only(bottom: 20),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Text(label, style: const TextStyle(color: _mint, fontWeight: FontWeight.w800, fontSize: 12, letterSpacing: .7)),
+          const SizedBox(height: 8),
+          Text(value, style: const TextStyle(color: _ink, fontSize: 16, height: 1.4)),
+        ]),
+      );
 }

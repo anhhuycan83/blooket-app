@@ -1,5 +1,5 @@
 {
-  "backendVersion": "1.2.0",
+  "backendVersion": "1.2.1",
   "grades": [
     {
       "id": "g5",
@@ -14,8 +14,8 @@
           "icon": "school",
           "color": "#4F46E5",
           "accentColor": "#EEF2FF",
-          "description": "General English Units 1–4.5 & Review Final Test 1",
-          "totalWeeks": 10,
+          "description": "General English Units 1–5 & Review Final Test 1",
+          "totalWeeks": 13,
           "weeks": [
             {
               "weekNumber": 1,
@@ -77,8 +77,26 @@
               "isHighlighted": true
             },
             {
-              "weekNumber": 10,
+              "weekNumber": 1001,
               "title": "W10",
+              "subTitle": "Tuần 10",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 11,
+              "title": "W11",
+              "subTitle": "Tuần 11",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 14,
+              "title": "W14",
+              "subTitle": "Tuần 14",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 10,
+              "title": "Ôn Tập HK1",
               "subTitle": "Ôn thi Cuối Kì 1",
               "badge": "👑 Đề thi FT1",
               "emoji": "👑",
@@ -97,7 +115,7 @@
           "color": "#059669",
           "accentColor": "#ECFDF5",
           "description": "Cambridge Primary Mathematics Stage 5 & Final Test 1",
-          "totalWeeks": 10,
+          "totalWeeks": 13,
           "weeks": [
             {
               "weekNumber": 1,
@@ -159,8 +177,26 @@
               "isHighlighted": true
             },
             {
-              "weekNumber": 10,
+              "weekNumber": 1001,
               "title": "W10",
+              "subTitle": "Tuần 10",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 11,
+              "title": "W11",
+              "subTitle": "Tuần 11",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 14,
+              "title": "W14",
+              "subTitle": "Tuần 14",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 10,
+              "title": "Ôn Tập HK1",
               "subTitle": "Ôn thi Cuối Kì 1",
               "badge": "👑 Đề thi FT1",
               "emoji": "👑",
@@ -179,7 +215,7 @@
           "color": "#D97706",
           "accentColor": "#FFFBEB",
           "description": "Cambridge Science: Plants, Sound, Matter & Final Test 1",
-          "totalWeeks": 10,
+          "totalWeeks": 13,
           "weeks": [
             {
               "weekNumber": 1,
@@ -241,8 +277,26 @@
               "isHighlighted": true
             },
             {
-              "weekNumber": 10,
+              "weekNumber": 1001,
               "title": "W10",
+              "subTitle": "Tuần 10",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 11,
+              "title": "W11",
+              "subTitle": "Tuần 11",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 14,
+              "title": "W14",
+              "subTitle": "Tuần 14",
+              "badge": "Chưa học"
+            },
+            {
+              "weekNumber": 10,
+              "title": "Ôn Tập HK1",
               "subTitle": "Ôn thi Cuối Kì 1",
               "badge": "👑 Đề thi FT1",
               "emoji": "👑",

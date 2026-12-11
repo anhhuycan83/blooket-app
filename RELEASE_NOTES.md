@@ -1,6 +1,58 @@
-# BLOOKET ÔN LUYỆN - NHẬT KÝ PHÁT HÀNH (RELEASE NOTES)
+# HỌC VUI - NHẬT KÝ PHÁT HÀNH (RELEASE NOTES)
 
 Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug fixes) cho từng phiên bản của ứng dụng Web, Android và iOS.
+
+---
+
+## ✨ [v1.0.24] - 2026-12-11 (Build 24)
+### Bài học và danh sách môn:
+* Bổ sung bài học tuần 10, 11 và 14 cho Tiếng Anh, Toán và Science lớp 5, bao gồm dữ liệu học offline; giữ lại các bài ôn học kỳ 1 hiện có.
+* Ẩn môn Tiếng Hàn trùng trong danh sách Lớp 5; vẫn truy cập qua tab Tiếng Hàn.
+
+---
+
+## ✨ [v1.0.23] - 2026-12-11 (Build 23)
+### Trải nghiệm ôn tập:
+* Cho phép bật hoặc tắt xáo trộn đáp án; lựa chọn được lưu trên thiết bị.
+* Mở rộng thẻ lý thuyết, đưa nút điều hướng xuống gần cuối màn hình.
+* Bỏ thanh chuyển khối khỏi màn hình danh sách bài học.
+* Cập nhật chính sách quyền riêng tư về tùy chọn xáo trộn được lưu cục bộ.
+
+---
+
+## ✨ [v1.0.22] - 2026-12-11 (Build 22)
+### Biểu tượng:
+* Đồng bộ biểu tượng Học Vui trên launcher Android, tab trình duyệt và ứng dụng Web được cài đặt.
+
+---
+
+## ✨ [v1.0.21] - 2026-12-10 (Build 21)
+### Cập nhật:
+* Đổi tên ứng dụng thành Học Vui; giữ nguyên dữ liệu và cài đặt hiện có.
+* Bỏ các tab Lớp 6, Lớp 7 và dòng thông tin ở màn hình chính.
+* Sửa bố cục nhãn “Mới” trong nhật ký phát hành trên màn hình hẹp.
+* Cập nhật chính sách quyền riêng tư và cách truy cập từ ứng dụng.
+
+---
+
+## ✨ [v1.0.20] - 2026-12-10 (Build 20)
+### Giao diện và học tập:
+* Làm mới giao diện Botanical Mint trên Android và Web.
+* Giữ kết quả trắc nghiệm tức thời, không lưu kết quả.
+* Gỡ tiến độ, cờ và thành tích; xóa dữ liệu cũ trên thiết bị, giữ cài đặt giọng đọc.
+
+---
+
+## ✨ [v1.0.19] - 2026-12-09 (Build 19)
+### Giao diện:
+* Bổ sung biểu tượng địa cầu và tai nghe cho các môn học tương ứng.
+
+---
+
+## 🛠️ [v1.0.18] - 2026-12-09 (Build 18)
+### Tốc độ giọng đọc Android:
+* Quy đổi 1.00x thành tốc độ bình thường theo thang của `flutter_tts`; Web giữ nguyên 1.00x.
+* Chuyển thiết lập Android cũ đã lưu sang thang mới một lần; giá trị sau chuyển đổi được giới hạn ở 2.00x.
 
 ---
 

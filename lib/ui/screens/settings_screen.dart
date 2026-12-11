@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../../services/data_service.dart';
 import '../../services/release_notes_data.dart';
 import '../../services/storage_service.dart';
@@ -14,17 +15,76 @@ class SettingsScreen extends StatefulWidget {
 
 class _SettingsScreenState extends State<SettingsScreen> {
   double _speechRate = TtsService.defaultRate;
+  bool? _shuffleAnswers;
+
+  Future<void> _loadShuffleAnswers() async {
+    try {
+      final value = await StorageService().getShuffleAnswers();
+      if (mounted) setState(() => _shuffleAnswers = value);
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _shuffleAnswers = true);
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Không thể đọc cài đặt xáo trộn đáp án.')),
+      );
+    }
+  }
+
+  Future<void> _setShuffleAnswers(bool value) async {
+    setState(() => _shuffleAnswers = null);
+    try {
+      await StorageService().setShuffleAnswers(value);
+      if (mounted) setState(() => _shuffleAnswers = value);
+    } catch (error) {
+      if (!mounted) return;
+      final restored = error is ShufflePreferenceSaveException
+          ? error.restoredValue
+          : !value;
+      setState(() => _shuffleAnswers = restored);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(restored == null
+            ? 'Không thể lưu hoặc đọc lại cài đặt. Hãy mở lại Cài đặt để thử lại.'
+            : 'Không thể lưu cài đặt xáo trộn đáp án.')),
+      );
+    }
+  }
 
   @override
   void initState() {
     super.initState();
     _loadSpeechRate();
+    _loadShuffleAnswers();
   }
 
   Future<void> _loadSpeechRate() async {
     final rate = await StorageService().getSpeechRate();
     if (!mounted) return;
     setState(() => _speechRate = rate);
+  }
+
+  Future<void> _openPrivacyPolicy() async {
+    const url = 'https://blooket.huypham.io.vn/privacy.html';
+    try {
+      if (await launchUrl(Uri.parse(url))) return;
+    } catch (_) {
+      // Show the same actionable message for platform errors and failure.
+    }
+    if (!mounted) return;
+    await showDialog<void>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: const Text('Không thể mở chính sách riêng tư'),
+        content: const SelectableText(
+          'Không thể mở trình duyệt. Vui lòng truy cập địa chỉ sau:\n$url',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext),
+            child: const Text('Đóng'),
+          ),
+        ],
+      ),
+    );
   }
 
   void _showAboutDialog(BuildContext context) {
@@ -43,19 +103,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
               child: const Icon(Icons.school_rounded, color: AppColors.primary, size: 28),
             ),
             const SizedBox(width: 12),
-            const Text(
+            const Expanded(child: Text(
               'Về Ứng Dụng',
               style: TextStyle(fontWeight: FontWeight.bold, fontSize: 20),
-            ),
+            )),
           ],
         ),
-        content: Column(
+        content: SingleChildScrollView(child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const Center(
               child: Text(
-                'Blooket Ôn Luyện',
+                'Học Vui',
                 style: TextStyle(
                   fontSize: 22,
                   fontWeight: FontWeight.w900,
@@ -65,7 +125,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
             const Center(
               child: Text(
-                'Nền tảng ôn tập kiến thức Flashcards & Flag Game',
+                'Nền tảng ôn tập với thẻ học và câu hỏi trắc nghiệm',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 13, color: AppColors.textMuted),
               ),
@@ -100,7 +160,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               ),
             ),
           ],
-        ),
+        )),
         actions: [
           ElevatedButton(
             style: ElevatedButton.styleFrom(
@@ -122,9 +182,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
       children: [
         Icon(icon, size: 18, color: AppColors.primary),
         const SizedBox(width: 8),
-        Text(
-          '$label: ',
-          style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: AppColors.textMain),
+        Expanded(
+          child: Text(
+            '$label: ',
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14, color: AppColors.textMain),
+          ),
         ),
         Expanded(
           child: Text(
@@ -154,10 +216,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
               children: [
                 Icon(Icons.speed_rounded, color: AppColors.primary),
                 SizedBox(width: 8),
-                Text('Tốc độ giọng đọc', style: TextStyle(fontWeight: FontWeight.bold)),
+                Expanded(child: Text('Tốc độ giọng đọc', style: TextStyle(fontWeight: FontWeight.bold))),
               ],
             ),
-            content: SizedBox(
+            content: SingleChildScrollView(
+              child: SizedBox(
               width: 400,
               child: Column(
                 mainAxisSize: MainAxisSize.min,
@@ -231,6 +294,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ],
               ),
+              ),
             ),
             actions: [
               TextButton(
@@ -259,9 +323,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: const Color(0xFFF3F8F2),
       appBar: AppBar(
-        title: const Text('Cài Đặt & Tuỳ Chọn'),
-        centerTitle: true,
+        backgroundColor: const Color(0xFFF3F8F2),
+        foregroundColor: const Color(0xFF173C32),
+        title: const Text('Cài đặt'),
+        centerTitle: false,
       ),
       body: Center(
         child: ConstrainedBox(
@@ -269,6 +336,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
           child: ListView(
             padding: const EdgeInsets.all(20),
             children: [
+              Container(
+                padding: const EdgeInsets.all(24),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFDDEFE2),
+                  borderRadius: BorderRadius.circular(24),
+                ),
+                child: const Row(
+                  children: [
+                    CircleAvatar(
+                      radius: 27,
+                      backgroundColor: Color(0xFF236B57),
+                      child: Icon(Icons.spa_outlined, color: Colors.white),
+                    ),
+                    SizedBox(width: 16),
+                    Expanded(child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text('Không gian học tập', style: TextStyle(color: Color(0xFF173C32), fontSize: 20, fontWeight: FontWeight.w800)),
+                        SizedBox(height: 4),
+                        Text('Điều chỉnh trải nghiệm theo cách của bạn.', style: TextStyle(color: Color(0xFF426C5B), height: 1.4)),
+                      ],
+                    )),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 24),
               // Section 1: Thông tin & Giới thiệu
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 4, vertical: 8),
@@ -343,24 +436,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                       subtitle: const Text('Bảo mật dữ liệu học tập của học sinh'),
                       trailing: const Icon(Icons.arrow_forward_ios_rounded, size: 16),
-                      onTap: () {
-                        showDialog(
-                          context: context,
-                          builder: (context) => AlertDialog(
-                            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
-                            title: const Text('Chính Sách Riêng Tư', style: TextStyle(fontWeight: FontWeight.bold)),
-                            content: const Text(
-                              'Ứng dụng Blooket Ôn Luyện cam kết không thu thập dữ liệu vị trí, danh bạ hay thông tin cá nhân nhạy cảm của người dùng. Tiến độ học tập được lưu trữ an toàn trên thiết bị và đồng bộ qua server riêng.',
-                            ),
-                            actions: [
-                              TextButton(
-                                onPressed: () => Navigator.pop(context),
-                                child: const Text('Đã hiểu'),
-                              ),
-                            ],
-                          ),
-                        );
-                      },
+                      onTap: _openPrivacyPolicy,
                     ),
                   ],
                 ),
@@ -426,7 +502,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                       ),
                       subtitle: const Text('Tự động đổi vị trí A, B, C, D mỗi lượt chơi'),
-                      trailing: const Icon(Icons.check_circle_rounded, color: AppColors.success, size: 20),
+                      trailing: Switch(
+                        key: const ValueKey('shuffle_answers_switch'),
+                        value: _shuffleAnswers ?? true,
+                        onChanged: _shuffleAnswers == null ? null : _setShuffleAnswers,
+                      ),
+                      onTap: _shuffleAnswers == null
+                          ? null
+                          : () => _setShuffleAnswers(!_shuffleAnswers!),
                     ),
                   ],
                 ),
