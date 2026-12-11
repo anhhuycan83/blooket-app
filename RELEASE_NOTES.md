@@ -4,6 +4,12 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## ✨ [v1.0.22] - 2026-12-11 (Build 22)
+### Biểu tượng:
+* Đồng bộ biểu tượng Học Vui trên launcher Android, tab trình duyệt và ứng dụng Web được cài đặt.
+
+---
+
 ## ✨ [v1.0.21] - 2026-12-10 (Build 21)
 ### Cập nhật:
 * Đổi tên ứng dụng thành Học Vui; giữ nguyên dữ liệu và cài đặt hiện có.
