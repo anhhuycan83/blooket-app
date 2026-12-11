@@ -1,0 +1,361 @@
+{
+  "id": "g5_science_w11",
+  "grade": 5,
+  "subject": "science",
+  "subjectName": "Khoa Học",
+  "week": 11,
+  "title": "Unit 3 Lesson 3.2: Properties of Water",
+  "subTitle": "Melting, freezing, boiling and temperature",
+  "theory": {
+    "totalCards": 12,
+    "cards": [
+      {
+        "id": "science_w11_th_1",
+        "term": "solid",
+        "phonetic": "",
+        "vietnamese": "chất rắn",
+        "definition": "A solid keeps its shape and volume; its particles vibrate around fixed positions.",
+        "example": "Ice is solid water.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_2",
+        "term": "liquid",
+        "phonetic": "",
+        "vietnamese": "chất lỏng",
+        "definition": "A liquid has a fixed volume but takes the shape of its container.",
+        "example": "Liquid water flows.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_3",
+        "term": "gas",
+        "phonetic": "",
+        "vietnamese": "chất khí",
+        "definition": "A gas has no fixed shape or volume and fills its container.",
+        "example": "Water vapour is a gas.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_4",
+        "term": "melt",
+        "phonetic": "",
+        "vietnamese": "nóng chảy",
+        "definition": "Melting is the change from solid to liquid.",
+        "example": "Ice melts into liquid water.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_5",
+        "term": "freeze",
+        "phonetic": "",
+        "vietnamese": "đóng băng",
+        "definition": "Freezing is the change from liquid to solid.",
+        "example": "Liquid water freezes into ice.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_6",
+        "term": "melting point",
+        "phonetic": "",
+        "vietnamese": "nhiệt độ nóng chảy",
+        "definition": "The temperature at which a solid melts.",
+        "example": "At normal atmospheric pressure pure ice melts at 0°C.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_7",
+        "term": "freezing point",
+        "phonetic": "",
+        "vietnamese": "nhiệt độ đông đặc",
+        "definition": "The temperature at which a liquid freezes.",
+        "example": "At normal atmospheric pressure pure water freezes at 0°C.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_8",
+        "term": "boiling point",
+        "phonetic": "",
+        "vietnamese": "nhiệt độ sôi",
+        "definition": "The temperature at which a liquid boils.",
+        "example": "Pure water boils at 100°C at standard atmospheric pressure.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_9",
+        "term": "boiling",
+        "phonetic": "",
+        "vietnamese": "sự sôi",
+        "definition": "Boiling is vaporisation throughout a liquid.",
+        "example": "Bubbles form throughout boiling water.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_10",
+        "term": "thermometer",
+        "phonetic": "",
+        "vietnamese": "nhiệt kế",
+        "definition": "A thermometer measures temperature.",
+        "example": "Read a thermometer to check the water temperature.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_11",
+        "term": "expand / contract",
+        "phonetic": "",
+        "vietnamese": "nở ra / co lại",
+        "definition": "Expand means take up more space; contract means take up less space.",
+        "example": "Water expands when it freezes.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      },
+      {
+        "id": "science_w11_th_12",
+        "term": "reversible change",
+        "phonetic": "",
+        "vietnamese": "biến đổi thuận nghịch",
+        "definition": "A reversible change can be undone.",
+        "example": "Water can freeze into ice and the ice can melt again.",
+        "category": "Unit 3 Lesson 3.2: Properties of Water",
+        "imageHint": "📘"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "science_w11_ex_1",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "When a solid turns into a liquid, it ____.",
+      "options": [
+        "melts",
+        "freezes",
+        "condenses",
+        "solidifies"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nóng chảy là chuyển từ rắn sang lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_2",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "Freezing changes a liquid into a ____.",
+      "options": [
+        "gas",
+        "solid",
+        "vapour",
+        "liquid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Đông đặc biến chất lỏng thành chất rắn.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_3",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "At normal atmospheric pressure, pure water freezes at ____.",
+      "options": [
+        "100°C",
+        "50°C",
+        "0°C",
+        "−100°C"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nước tinh khiết đông đặc ở 0°C tại áp suất khí quyển thông thường.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_4",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "What happens to chocolate when heated enough to melt?",
+      "options": [
+        "It freezes",
+        "It becomes a gas immediately",
+        "It becomes colder",
+        "It melts"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chocolate nóng chảy thành chất lỏng khi được làm nóng đủ.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_5",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "As ice melts, its particles gain energy and ____.",
+      "options": [
+        "move more freely",
+        "stop moving",
+        "vibrate less",
+        "disappear"
+      ],
+      "correctIndex": 0,
+      "explanation": "Các hạt nhận năng lượng và có thể di chuyển tự do hơn.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_6",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "At normal atmospheric pressure, ice melts at ____.",
+      "options": [
+        "100°C",
+        "0°C",
+        "50°C",
+        "−100°C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Băng tinh khiết nóng chảy ở 0°C trong điều kiện này.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_7",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "Melting and freezing are ____.",
+      "options": [
+        "the same process",
+        "both changes to gas",
+        "opposite reversible changes",
+        "chemical reactions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Một quá trình rắn sang lỏng, quá trình kia lỏng sang rắn.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_8",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "When water freezes it becomes ____.",
+      "options": [
+        "steam",
+        "salt",
+        "air",
+        "ice"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nước lỏng đông đặc thành băng.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_9",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "Which instrument measures temperature?",
+      "options": [
+        "thermometer",
+        "ruler",
+        "balance",
+        "clock"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nhiệt kế đo nhiệt độ.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_10",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "At standard atmospheric pressure, pure water boils at ____.",
+      "options": [
+        "0°C",
+        "100°C",
+        "10°C",
+        "200°C"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nước tinh khiết sôi ở 100°C tại áp suất khí quyển tiêu chuẩn.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_11",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "What happens when liquid water freezes?",
+      "options": [
+        "Its mass disappears",
+        "It boils",
+        "It expands",
+        "It becomes a gas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nước nở ra khi đóng băng.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_12",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "The melting point is the temperature at which ____.",
+      "options": [
+        "a liquid becomes a solid",
+        "a gas becomes a liquid",
+        "a liquid boils",
+        "a solid becomes a liquid"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nhiệt độ nóng chảy là nhiệt độ chất rắn chuyển thành chất lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_13",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "During boiling, bubbles of water vapour form ____.",
+      "options": [
+        "throughout the liquid",
+        "only in the ice",
+        "outside the container only",
+        "only after the water freezes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khi sôi, sự hóa hơi diễn ra trong toàn bộ chất lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_14",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "At high altitude, pure water can boil below 100°C because ____.",
+      "options": [
+        "water becomes ice",
+        "air pressure is lower",
+        "the thermometer has stopped",
+        "water is no longer a liquid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Áp suất khí quyển thấp hơn làm giảm nhiệt độ sôi.",
+      "points": 100
+    },
+    {
+      "id": "science_w11_ex_15",
+      "lesson": "Unit 3 Lesson 3.2: Properties of Water",
+      "type": "multiple_choice",
+      "question": "Which statement about particles during freezing is correct?",
+      "options": [
+        "They vanish",
+        "They always move faster",
+        "They lose energy and become fixed in place, vibrating",
+        "They turn into a different substance"
+      ],
+      "correctIndex": 2,
+      "explanation": "Khi nước đông đặc, các hạt mất năng lượng và dao động quanh vị trí cố định.",
+      "points": 100
+    }
+  ]
+}

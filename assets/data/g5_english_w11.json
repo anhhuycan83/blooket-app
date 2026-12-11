@@ -1,0 +1,381 @@
+{
+  "id": "g5_english_w11",
+  "grade": 5,
+  "subject": "english",
+  "subjectName": "Tiếng Anh",
+  "week": 11,
+  "title": "Unit 4: Food — Revision",
+  "subTitle": "Food, sequencing, quantifiers and the passive",
+  "theory": {
+    "totalCards": 14,
+    "cards": [
+      {
+        "id": "english_w11_th_1",
+        "term": "juicy",
+        "phonetic": "",
+        "vietnamese": "nhiều nước",
+        "definition": "Containing a lot of juice.",
+        "example": "Grapes can be juicy.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_2",
+        "term": "salty",
+        "phonetic": "",
+        "vietnamese": "mặn",
+        "definition": "Tasting of salt.",
+        "example": "The soup tastes salty.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_3",
+        "term": "rough",
+        "phonetic": "",
+        "vietnamese": "thô ráp",
+        "definition": "Not smooth to the touch.",
+        "example": "A coconut shell feels rough.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_4",
+        "term": "crispy",
+        "phonetic": "",
+        "vietnamese": "giòn",
+        "definition": "Firm and pleasantly crisp.",
+        "example": "The chicken skin is crispy.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_5",
+        "term": "crunchy",
+        "phonetic": "",
+        "vietnamese": "giòn rụm",
+        "definition": "Making a loud sound when bitten or broken.",
+        "example": "The biscuit is crunchy.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_6",
+        "term": "spiky",
+        "phonetic": "",
+        "vietnamese": "có gai",
+        "definition": "Having sharp points.",
+        "example": "A cactus is spiky.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_7",
+        "term": "sweet",
+        "phonetic": "",
+        "vietnamese": "ngọt",
+        "definition": "Tasting like sugar.",
+        "example": "Ripe strawberries can be sweet.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_8",
+        "term": "seeds and soil",
+        "phonetic": "",
+        "vietnamese": "hạt giống và đất",
+        "definition": "Seeds can grow in soil with suitable conditions.",
+        "example": "Prepare the soil before planting seeds.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_9",
+        "term": "before / after / then / when",
+        "phonetic": "",
+        "vietnamese": "trước / sau / sau đó / khi",
+        "definition": "Sequencing words show the order of events.",
+        "example": "First add cotton wool; then add seeds.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_10",
+        "term": "some / any",
+        "phonetic": "",
+        "vietnamese": "một ít, một vài / chút nào",
+        "definition": "Some is commonly used in affirmative statements; any is common in negatives and questions.",
+        "example": "We have some oranges. Do you have any tomatoes?",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_11",
+        "term": "a few / a little",
+        "phonetic": "",
+        "vietnamese": "một vài / một ít",
+        "definition": "A few is used with plural countable nouns; a little with uncountable nouns.",
+        "example": "A few apples and a little milk.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_12",
+        "term": "many / much",
+        "phonetic": "",
+        "vietnamese": "nhiều",
+        "definition": "Many is used with plural countable nouns; much with uncountable nouns.",
+        "example": "Many chairs; much milk.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_13",
+        "term": "plenty of / a lot of",
+        "phonetic": "",
+        "vietnamese": "nhiều, dồi dào",
+        "definition": "Both can be used with plural countable and uncountable nouns.",
+        "example": "Plenty of apples; a lot of water.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w11_th_14",
+        "term": "present simple passive",
+        "phonetic": "",
+        "vietnamese": "bị động hiện tại đơn",
+        "definition": "Use am/is/are + past participle to describe actions done to the subject.",
+        "example": "Cheese is made from milk.",
+        "category": "Unit 4: Food — Revision",
+        "imageHint": "📘"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "english_w11_ex_1",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Grapes containing lots of juice are ____.",
+      "options": [
+        "juicy",
+        "spiky",
+        "rough",
+        "salty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Juicy nghĩa là nhiều nước.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_2",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Soup with too much salt tastes ____.",
+      "options": [
+        "sweet",
+        "salty",
+        "juicy",
+        "spiky"
+      ],
+      "correctIndex": 1,
+      "explanation": "Salty nghĩa là mặn.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_3",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "A biscuit that makes a loud sound when broken is ____.",
+      "options": [
+        "rough",
+        "sweet",
+        "crunchy",
+        "juicy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Crunchy là giòn rụm.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_4",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "____ you plant the seeds, prepare the soil.",
+      "options": [
+        "Then",
+        "After",
+        "When",
+        "Before"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chuẩn bị đất trước khi gieo hạt.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_5",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "First put cotton wool in the cup. ____ add seeds.",
+      "options": [
+        "Then",
+        "Before",
+        "Any",
+        "Much"
+      ],
+      "correctIndex": 0,
+      "explanation": "Then chỉ bước tiếp theo.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_6",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "There isn’t ____ sugar in the jar.",
+      "options": [
+        "some",
+        "any",
+        "many",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Any thường dùng trong câu phủ định.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_7",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "We have ____ oranges.",
+      "options": [
+        "any",
+        "much",
+        "some",
+        "little"
+      ],
+      "correctIndex": 2,
+      "explanation": "Some thường dùng trong câu khẳng định.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_8",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Do you have ____ tomatoes?",
+      "options": [
+        "much of",
+        "little",
+        "much",
+        "any"
+      ],
+      "correctIndex": 3,
+      "explanation": "Any thường dùng trong câu hỏi thông thường.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_9",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "There are only a ____ apples left.",
+      "options": [
+        "few",
+        "little",
+        "much",
+        "any"
+      ],
+      "correctIndex": 0,
+      "explanation": "A few đi với danh từ đếm được số nhiều.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_10",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "We don’t have ____ milk.",
+      "options": [
+        "many",
+        "much",
+        "few",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "Milk không đếm được; dùng much trong câu phủ định.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_11",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "I have ____ water, so I am not thirsty.",
+      "options": [
+        "few",
+        "many",
+        "plenty of",
+        "a few"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plenty of dùng được với water và diễn tả lượng dồi dào.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_12",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "I put ____ salt in the soup, not too much.",
+      "options": [
+        "many",
+        "a few",
+        "few",
+        "a little"
+      ],
+      "correctIndex": 3,
+      "explanation": "A little đi với danh từ không đếm được salt.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_13",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Which sentence is correct?",
+      "options": [
+        "We have a lot of vegetables.",
+        "I have a few money.",
+        "I don’t have many time.",
+        "There is much cookies."
+      ],
+      "correctIndex": 0,
+      "explanation": "A lot of dùng được với vegetables số nhiều.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_14",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Cheese ____ from milk.",
+      "options": [
+        "are made",
+        "is made",
+        "make",
+        "is make"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cheese là chủ ngữ số ít: is + made.",
+      "points": 100
+    },
+    {
+      "id": "english_w11_ex_15",
+      "lesson": "Unit 4: Food — Revision",
+      "type": "multiple_choice",
+      "question": "Workers harvest the beans by hand. The beans ____.",
+      "options": [
+        "is harvested by hand",
+        "are harvest by hand",
+        "are harvested by hand",
+        "harvested by hand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Beans số nhiều: are + harvested.",
+      "points": 100
+    }
+  ]
+}
