@@ -1,0 +1,336 @@
+{
+  "id": "g5_english_w1001",
+  "grade": 5,
+  "subject": "english",
+  "subjectName": "Tiếng Anh (English)",
+  "week": 1001,
+  "title": "Unit 4: Food and the Chocolate Room",
+  "subTitle": "Food adjectives and character vocabulary · Lessons 4.4–4.5",
+  "theory": {
+    "totalCards": 14,
+    "cards": [
+      {
+        "id": "english_card_1",
+        "term": "juicy",
+        "phonetic": "",
+        "vietnamese": "nhiều nước",
+        "definition": "Containing a lot of juice.",
+        "example": "A ripe watermelon is juicy.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_2",
+        "term": "salty",
+        "phonetic": "",
+        "vietnamese": "mặn",
+        "definition": "Tasting of salt.",
+        "example": "These crisps are salty.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_3",
+        "term": "smooth",
+        "phonetic": "",
+        "vietnamese": "mịn",
+        "definition": "Even and not rough.",
+        "example": "The yogurt feels smooth.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_4",
+        "term": "spiky",
+        "phonetic": "",
+        "vietnamese": "có gai",
+        "definition": "Having sharp points.",
+        "example": "A durian has a spiky skin.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_5",
+        "term": "creamy",
+        "phonetic": "",
+        "vietnamese": "béo mịn",
+        "definition": "Smooth and rich like cream.",
+        "example": "The sauce tastes creamy.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_6",
+        "term": "chewy",
+        "phonetic": "",
+        "vietnamese": "dai",
+        "definition": "Needing to be chewed a lot.",
+        "example": "The sweet is chewy.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_7",
+        "term": "crispy",
+        "phonetic": "",
+        "vietnamese": "giòn",
+        "definition": "Firm and easily broken with a crunch.",
+        "example": "The toast is crispy.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_8",
+        "term": "bitter",
+        "phonetic": "",
+        "vietnamese": "đắng",
+        "definition": "Having a sharp taste like dark coffee.",
+        "example": "Some dark chocolate tastes bitter.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_9",
+        "term": "margarine",
+        "phonetic": "",
+        "vietnamese": "bơ thực vật",
+        "definition": "A soft spread often used on bread.",
+        "example": "She spreads margarine on bread.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_10",
+        "term": "cane",
+        "phonetic": "",
+        "vietnamese": "gậy",
+        "definition": "A long stick used for support or pointing.",
+        "example": "The man carries a cane.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_11",
+        "term": "generous",
+        "phonetic": "",
+        "vietnamese": "hào phóng",
+        "definition": "Willing to share with others.",
+        "example": "A generous child shares a snack.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_12",
+        "term": "greedy",
+        "phonetic": "",
+        "vietnamese": "tham lam",
+        "definition": "Wanting more than one needs.",
+        "example": "The greedy character wants all the sweets.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_13",
+        "term": "valley",
+        "phonetic": "",
+        "vietnamese": "thung lũng",
+        "definition": "Low land between hills or mountains.",
+        "example": "A river runs through the valley.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "english_card_14",
+        "term": "selfish",
+        "phonetic": "",
+        "vietnamese": "ích kỷ",
+        "definition": "Caring mainly about oneself rather than others.",
+        "example": "A selfish person refuses to share.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "english_ex_1",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Which adjective describes a fruit with lots of juice?",
+      "options": [
+        "Spiky",
+        "Juicy",
+        "Salty",
+        "Bitter"
+      ],
+      "correctIndex": 1,
+      "explanation": "Juicy nghĩa là nhiều nước.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_2",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Which word describes a surface that is not rough?",
+      "options": [
+        "Smooth",
+        "Spicy",
+        "Salty",
+        "Greedy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Smooth nghĩa là mịn, không gồ ghề.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_3",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "What does salty describe?",
+      "options": [
+        "A taste like salt",
+        "A sharp point",
+        "A sweet smell",
+        "A large size"
+      ],
+      "correctIndex": 0,
+      "explanation": "Salty là vị mặn.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_4",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "A durian has sharp points on its skin. Its skin is ...",
+      "options": [
+        "creamy",
+        "juicy",
+        "spiky",
+        "smooth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spiky nghĩa là có gai nhọn.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_5",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Choose the best verb: The soup ___ delicious.",
+      "options": [
+        "tastes",
+        "feels",
+        "looks at",
+        "listens"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tastes dùng để nói về vị.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_6",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Choose the best verb: I can smell the flower's sweet scent. The flower ___ sweet.",
+      "options": [
+        "smells",
+        "tastes",
+        "hears",
+        "eats"
+      ],
+      "correctIndex": 0,
+      "explanation": "Smells dùng để nói về mùi.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_7",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Which spread can you put on bread?",
+      "options": [
+        "Margarine",
+        "Valley",
+        "Cane",
+        "Factory"
+      ],
+      "correctIndex": 0,
+      "explanation": "Margarine là bơ thực vật dùng để phết bánh mì.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_8",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "What is a valley?",
+      "options": [
+        "Land between hills",
+        "A sweet drink",
+        "A chocolate pipe",
+        "A sharp point"
+      ],
+      "correctIndex": 0,
+      "explanation": "Valley là vùng đất thấp giữa các ngọn đồi.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_9",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "A person who willingly shares is ...",
+      "options": [
+        "generous",
+        "greedy",
+        "selfish",
+        "salty"
+      ],
+      "correctIndex": 0,
+      "explanation": "Generous nghĩa là hào phóng, sẵn sàng chia sẻ.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_10",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Which word means wanting more than you need?",
+      "options": [
+        "greedy",
+        "helpful",
+        "smooth",
+        "juicy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Greedy nghĩa là tham lam.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_11",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "A sweet that takes a long time to bite and chew is ...",
+      "options": [
+        "chewy",
+        "spiky",
+        "salty",
+        "enormous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chewy nghĩa là dai.",
+      "points": 100
+    },
+    {
+      "id": "english_ex_12",
+      "lesson": "Unit 4: Food and the Chocolate Room",
+      "type": "multiple_choice",
+      "question": "Which word means very big?",
+      "options": [
+        "enormous",
+        "tiny",
+        "bitter",
+        "creamy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Enormous nghĩa là rất lớn.",
+      "points": 100
+    }
+  ]
+}

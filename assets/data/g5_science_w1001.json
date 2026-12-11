@@ -1,0 +1,306 @@
+{
+  "id": "g5_science_w1001",
+  "grade": 5,
+  "subject": "science",
+  "subjectName": "Khoa Học (Science)",
+  "week": 1001,
+  "title": "Unit 3: Gases and States of Matter",
+  "subTitle": "Particles, air and pollution · Lesson 3.1",
+  "theory": {
+    "totalCards": 11,
+    "cards": [
+      {
+        "id": "science_card_1",
+        "term": "solid",
+        "phonetic": "",
+        "vietnamese": "chất rắn",
+        "definition": "A state of matter with a fixed shape and volume.",
+        "example": "A stone is a solid.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_2",
+        "term": "liquid",
+        "phonetic": "",
+        "vietnamese": "chất lỏng",
+        "definition": "A state of matter with a fixed volume that takes the shape of its container.",
+        "example": "Water takes the shape of a glass.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_3",
+        "term": "gas",
+        "phonetic": "",
+        "vietnamese": "chất khí",
+        "definition": "A state of matter that spreads to fill its container.",
+        "example": "Air contains gases.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_4",
+        "term": "particle",
+        "phonetic": "",
+        "vietnamese": "hạt vật chất",
+        "definition": "A tiny piece of matter.",
+        "example": "Particles in a gas move freely.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_5",
+        "term": "compress",
+        "phonetic": "",
+        "vietnamese": "nén",
+        "definition": "To reduce the volume of something by pressing it.",
+        "example": "Air in a syringe can be compressed.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_6",
+        "term": "fixed shape",
+        "phonetic": "",
+        "vietnamese": "hình dạng cố định",
+        "definition": "A shape that does not change just because the container changes.",
+        "example": "A rock has a fixed shape.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_7",
+        "term": "volume",
+        "phonetic": "",
+        "vietnamese": "thể tích",
+        "definition": "The amount of space something occupies.",
+        "example": "A solid has a fixed volume.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_8",
+        "term": "air",
+        "phonetic": "",
+        "vietnamese": "không khí",
+        "definition": "A mixture of gases surrounding us.",
+        "example": "Air contains nitrogen and oxygen.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_9",
+        "term": "nitrogen",
+        "phonetic": "",
+        "vietnamese": "khí nitơ",
+        "definition": "A gas that makes up about four fifths of air.",
+        "example": "Most of the air is nitrogen.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_10",
+        "term": "atmosphere",
+        "phonetic": "",
+        "vietnamese": "khí quyển",
+        "definition": "The layer of air surrounding Earth.",
+        "example": "The atmosphere surrounds Earth.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      },
+      {
+        "id": "science_card_11",
+        "term": "air pollution",
+        "phonetic": "",
+        "vietnamese": "ô nhiễm không khí",
+        "definition": "Harmful substances such as smoke and dust in the air.",
+        "example": "Vehicle exhaust can cause air pollution.",
+        "category": "Vocabulary",
+        "imageHint": ""
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "science_ex_1",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Which state has a fixed shape and a fixed volume?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Smoke"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chất rắn có hình dạng và thể tích cố định.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_2",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "What happens when water is poured into a different shaped cup?",
+      "options": [
+        "It disappears",
+        "It takes the shape of the cup",
+        "It keeps the shape of the old cup",
+        "It becomes a solid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chất lỏng nhận hình dạng của bình chứa.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_3",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Which particles are generally farthest apart?",
+      "options": [
+        "Liquid particles",
+        "Particles in a stone",
+        "Gas particles",
+        "Solid particles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Các hạt chất khí thường cách xa nhau hơn chất rắn và chất lỏng.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_4",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "What do gas particles do?",
+      "options": [
+        "Stay fixed in one position",
+        "Stop moving",
+        "Form a fixed shape",
+        "Move freely in all directions"
+      ],
+      "correctIndex": 3,
+      "explanation": "Các hạt khí chuyển động tự do theo mọi hướng.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_5",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Why can a gas be compressed easily?",
+      "options": [
+        "There is space between its particles",
+        "Its particles are fixed in place",
+        "It has a fixed shape",
+        "It is always cold"
+      ],
+      "correctIndex": 0,
+      "explanation": "Giữa các hạt khí có nhiều khoảng trống nên khí dễ bị nén.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_6",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Which is a mixture of gases?",
+      "options": [
+        "A wooden block",
+        "Air",
+        "A rock",
+        "A metal spoon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Không khí là hỗn hợp nhiều chất khí.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_7",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "About how much of air is nitrogen?",
+      "options": [
+        "One tenth",
+        "All of it",
+        "Four fifths",
+        "One fifth"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nitơ chiếm khoảng 4/5 không khí.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_8",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "What is the atmosphere?",
+      "options": [
+        "The liquid inside a cup",
+        "A solid rock",
+        "A kind of factory",
+        "The layer of air around Earth"
+      ],
+      "correctIndex": 3,
+      "explanation": "Khí quyển là lớp không khí bao quanh Trái Đất.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_9",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Which can cause air pollution?",
+      "options": [
+        "Smoke from vehicles",
+        "Fresh clean air",
+        "Sunlight alone",
+        "A closed book"
+      ],
+      "correctIndex": 0,
+      "explanation": "Khói và khí thải xe cộ có thể gây ô nhiễm không khí.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_10",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Which statement about a gas in a closed container is correct?",
+      "options": [
+        "Its particles cannot move",
+        "It spreads to fill the container",
+        "It has a fixed shape",
+        "It cannot be compressed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Khí lan ra chiếm không gian sẵn có trong bình kín.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_11",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "Compared with particles in a solid, liquid particles can usually ...",
+      "options": [
+        "stay in fixed positions",
+        "be much farther apart than gas particles",
+        "move more freely",
+        "never move"
+      ],
+      "correctIndex": 2,
+      "explanation": "Các hạt trong chất lỏng có thể chuyển động tự do hơn trong chất rắn.",
+      "points": 100
+    },
+    {
+      "id": "science_ex_12",
+      "lesson": "Unit 3: Gases and States of Matter",
+      "type": "multiple_choice",
+      "question": "What is a likely effect of polluted air?",
+      "options": [
+        "It always makes air cleaner",
+        "It turns all gas into solid",
+        "It removes the atmosphere",
+        "It can harm living things"
+      ],
+      "correctIndex": 3,
+      "explanation": "Không khí ô nhiễm có thể gây hại cho sinh vật.",
+      "points": 100
+    }
+  ]
+}

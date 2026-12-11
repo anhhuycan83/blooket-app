@@ -1,0 +1,871 @@
+{
+  "id": "g5_english_w14",
+  "grade": 5,
+  "subject": "english",
+  "subjectName": "Tiếng Anh (English)",
+  "week": 14,
+  "title": "Unit 5: Adventures",
+  "subTitle": "Story elements, imperatives and past simple",
+  "theory": {
+    "totalCards": 30,
+    "cards": [
+      {
+        "id": "english_w14_card_1",
+        "term": "title",
+        "phonetic": "",
+        "vietnamese": "tiêu đề",
+        "definition": "The name of a book or story.",
+        "example": "The title of the story is The Lost Lab.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_2",
+        "term": "character",
+        "phonetic": "",
+        "vietnamese": "nhân vật",
+        "definition": "A person or animal in a story.",
+        "example": "A detective can be a character.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_3",
+        "term": "setting",
+        "phonetic": "",
+        "vietnamese": "bối cảnh",
+        "definition": "The place or situation where a story happens.",
+        "example": "The setting is a campsite.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_4",
+        "term": "dilemma",
+        "phonetic": "",
+        "vietnamese": "tình thế khó xử",
+        "definition": "A difficult problem or choice to be solved.",
+        "example": "The character faces a dilemma.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_5",
+        "term": "detective",
+        "phonetic": "",
+        "vietnamese": "thám tử",
+        "definition": "A person who solves crimes.",
+        "example": "The detective solves a crime.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_6",
+        "term": "campsite",
+        "phonetic": "",
+        "vietnamese": "bãi cắm trại",
+        "definition": "A place where people camp.",
+        "example": "The family stayed at a campsite.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_7",
+        "term": "bush",
+        "phonetic": "",
+        "vietnamese": "bụi cây",
+        "definition": "A small plant with many branches and leaves.",
+        "example": "They hid behind a bush.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_8",
+        "term": "sniff",
+        "phonetic": "",
+        "vietnamese": "ngửi, đánh hơi",
+        "definition": "To smell by breathing in through the nose.",
+        "example": "The bear sniffed the air.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_9",
+        "term": "stare",
+        "phonetic": "",
+        "vietnamese": "nhìn chằm chằm",
+        "definition": "To look at something for a long time.",
+        "example": "Do not stare at the bear.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_10",
+        "term": "hide",
+        "phonetic": "",
+        "vietnamese": "ẩn nấp",
+        "definition": "To go where others cannot see you.",
+        "example": "They hid behind a bush.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_11",
+        "term": "pirate",
+        "phonetic": "",
+        "vietnamese": "cướp biển",
+        "definition": "A person who attacks and steals from ships.",
+        "example": "The pirate sailed across the sea.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_12",
+        "term": "brave",
+        "phonetic": "",
+        "vietnamese": "dũng cảm",
+        "definition": "Ready to face danger or difficulty.",
+        "example": "The brave firefighter saved the family.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_13",
+        "term": "intelligent",
+        "phonetic": "",
+        "vietnamese": "thông minh",
+        "definition": "Able to learn and understand things quickly.",
+        "example": "Mai is intelligent and solves problems quickly.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_14",
+        "term": "powerful",
+        "phonetic": "",
+        "vietnamese": "mạnh mẽ, đầy quyền lực",
+        "definition": "Having great strength or power.",
+        "example": "The superhero has a powerful shield.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_15",
+        "term": "honest",
+        "phonetic": "",
+        "vietnamese": "trung thực",
+        "definition": "Telling the truth and not trying to deceive people.",
+        "example": "An honest person tells the truth.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_16",
+        "term": "loyal",
+        "phonetic": "",
+        "vietnamese": "trung thành",
+        "definition": "Giving continued support to a friend or group.",
+        "example": "A loyal friend stays by your side.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_17",
+        "term": "athletic",
+        "phonetic": "",
+        "vietnamese": "giỏi thể thao",
+        "definition": "Good at physical activities and sports.",
+        "example": "The athletic child runs and jumps well.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_18",
+        "term": "create",
+        "phonetic": "",
+        "vietnamese": "tạo ra, sáng tạo",
+        "definition": "To make something new.",
+        "example": "Create a superhero for your story.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_19",
+        "term": "guidelines",
+        "phonetic": "",
+        "vietnamese": "đường nét phác thảo",
+        "definition": "Light lines that help you make a drawing.",
+        "example": "Draw light guidelines for the arms and legs.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_20",
+        "term": "press",
+        "phonetic": "",
+        "vietnamese": "ấn, đè xuống",
+        "definition": "To push down on something.",
+        "example": "Do not press too hard on the pencil.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_21",
+        "term": "rub out",
+        "phonetic": "",
+        "vietnamese": "tẩy, xóa",
+        "definition": "To remove a pencil mark with an eraser.",
+        "example": "Rub out the pencil guidelines.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_22",
+        "term": "add",
+        "phonetic": "",
+        "vietnamese": "thêm vào",
+        "definition": "To put something more with something else.",
+        "example": "Add colour to the superhero’s cape.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_23",
+        "term": "describe",
+        "phonetic": "",
+        "vietnamese": "miêu tả",
+        "definition": "To say what someone or something is like.",
+        "example": "Describe your superhero’s special powers.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_24",
+        "term": "black bear",
+        "phonetic": "",
+        "vietnamese": "gấu đen",
+        "definition": "A kind of bear that often lives in forests.",
+        "example": "The black bear sniffed the air.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "english_w14_card_25",
+        "term": "Imperatives: positive",
+        "phonetic": "",
+        "vietnamese": "Câu mệnh lệnh khẳng định",
+        "definition": "Dùng động từ nguyên mẫu để đưa ra chỉ dẫn; thường không nêu chủ ngữ.",
+        "example": "Draw a circle. Add some colour.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      },
+      {
+        "id": "english_w14_card_26",
+        "term": "Imperatives: negative",
+        "phonetic": "",
+        "vietnamese": "Câu mệnh lệnh phủ định",
+        "definition": "Dùng Don’t + động từ nguyên mẫu để yêu cầu ai đó không làm gì.",
+        "example": "Don’t press too hard on the pencil.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      },
+      {
+        "id": "english_w14_card_27",
+        "term": "Past simple: affirmative",
+        "phonetic": "",
+        "vietnamese": "Quá khứ đơn khẳng định",
+        "definition": "Diễn tả hành động đã kết thúc trong quá khứ; động từ có quy tắc thường thêm -ed, còn động từ bất quy tắc có dạng riêng.",
+        "example": "We stayed at a campsite. The bear stood up.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      },
+      {
+        "id": "english_w14_card_28",
+        "term": "Past simple: spelling",
+        "phonetic": "",
+        "vietnamese": "Cách viết động từ quá khứ",
+        "definition": "Một số động từ đổi y thành i rồi thêm -ed; một số động từ ngắn gấp đôi phụ âm cuối trước -ed.",
+        "example": "carry → carried; drop → dropped.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      },
+      {
+        "id": "english_w14_card_29",
+        "term": "Past simple: questions and negatives",
+        "phonetic": "",
+        "vietnamese": "Câu hỏi và phủ định quá khứ đơn",
+        "definition": "Với động từ thường, dùng did/didn’t + động từ nguyên mẫu trong câu hỏi hoặc câu phủ định thông thường.",
+        "example": "Did Alex go? Yes, he did. We didn’t sleep there.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      },
+      {
+        "id": "english_w14_card_30",
+        "term": "Past simple: be",
+        "phonetic": "",
+        "vietnamese": "Động từ be ở quá khứ",
+        "definition": "Dùng was với I/he/she/it và were với you/we/they; trong câu hỏi hoặc phủ định thông thường, đảo hoặc phủ định trực tiếp was/were.",
+        "example": "Were you at home? He wasn’t at school.",
+        "category": "Grammar",
+        "imageHint": "📝"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "english_w14_q1",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "What is the name of a story called?",
+      "options": [
+        "Setting",
+        "Title",
+        "Dilemma",
+        "Character"
+      ],
+      "correctIndex": 1,
+      "explanation": "Title là tên hoặc tiêu đề câu chuyện.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q2",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "What is the setting of a story?",
+      "options": [
+        "A person in it",
+        "Its name",
+        "The place or situation where it happens",
+        "A difficult choice"
+      ],
+      "correctIndex": 2,
+      "explanation": "Setting là bối cảnh của câu chuyện.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q3",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Which word means a difficult problem or choice?",
+      "options": [
+        "Dilemma",
+        "Campsite",
+        "Detective",
+        "Title"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dilemma là tình thế khó xử hoặc vấn đề cần giải quyết.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q4",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the correct negative instruction.",
+      "options": [
+        "Not press the button.",
+        "Don’t presses the button.",
+        "Didn’t press the button.",
+        "Don’t press the button."
+      ],
+      "correctIndex": 3,
+      "explanation": "Câu mệnh lệnh phủ định dùng Don’t + động từ nguyên mẫu.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q5",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the past simple of hide.",
+      "options": [
+        "hided",
+        "hid",
+        "hide",
+        "hidden"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hide là động từ bất quy tắc: hide → hid.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q6",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the past simple of sniff.",
+      "options": [
+        "sniffed",
+        "snuff",
+        "sniff",
+        "sniffing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sniff là động từ có quy tắc: sniff → sniffed.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q7",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the correct sentence.",
+      "options": [
+        "They didn’t saw a bear.",
+        "They didn’t seeing a bear.",
+        "They didn’t see a bear.",
+        "They didn’t sees a bear."
+      ],
+      "correctIndex": 2,
+      "explanation": "Sau didn’t dùng động từ nguyên mẫu: see.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q8",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Which question is correct?",
+      "options": [
+        "Did she played the guitar?",
+        "Did she play the guitar?",
+        "Did she plays the guitar?",
+        "Does she played the guitar?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Với động từ thường, câu hỏi quá khứ đơn thông thường dùng Did + chủ ngữ + động từ nguyên mẫu.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q9",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "A bear found a leftover hamburger in a rubbish bin and ate it. What did the bear eat?",
+      "options": [
+        "A fish from the lake",
+        "A bag of fruit",
+        "A piece of bread",
+        "A leftover hamburger from the rubbish bin"
+      ],
+      "correctIndex": 3,
+      "explanation": "Theo câu đã cho, gấu ăn chiếc hamburger thừa trong thùng rác.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q10",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Which question asks about a past state with be?",
+      "options": [
+        "Did you were cold?",
+        "Did you was cold?",
+        "Were you cold?",
+        "Was you cold?"
+      ],
+      "correctIndex": 2,
+      "explanation": "Với động từ be ở quá khứ, đảo were lên trước you.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q11",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Use an eraser to _____ the pencil guidelines after you finish drawing.",
+      "options": [
+        "press",
+        "rub out",
+        "describe",
+        "add"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rub out nghĩa là tẩy các nét bút chì.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q12",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "An _____ person tells the truth.",
+      "options": [
+        "honest",
+        "athletic",
+        "powerful",
+        "scared"
+      ],
+      "correctIndex": 0,
+      "explanation": "Honest nghĩa là trung thực.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q13",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "My friend always helps me and stays by my side. She is _____.",
+      "options": [
+        "loyal",
+        "noisy",
+        "hungry",
+        "late"
+      ],
+      "correctIndex": 0,
+      "explanation": "Loyal nghĩa là trung thành.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q14",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Don’t _____ too hard on the pencil or the tip will break.",
+      "options": [
+        "describe",
+        "press",
+        "create",
+        "rub out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Press nghĩa là ấn xuống.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q15",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "A firefighter saves a family from a fire despite the danger. The firefighter is _____.",
+      "options": [
+        "brave",
+        "asleep",
+        "bored",
+        "quiet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brave nghĩa là dũng cảm.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q16",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Light pencil _____ help you draw a superhero’s arms and legs.",
+      "options": [
+        "guidelines",
+        "pirates",
+        "campsites",
+        "bears"
+      ],
+      "correctIndex": 0,
+      "explanation": "Guidelines là những đường nét phác thảo.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q17",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Mai solves difficult maths problems quickly. She is _____.",
+      "options": [
+        "intelligent",
+        "scared",
+        "sleepy",
+        "lost"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intelligent nghĩa là thông minh.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q18",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Which instruction tells you to put more colour on a drawing?",
+      "options": [
+        "Add some colour.",
+        "Rub out the colour.",
+        "Hide the pencil.",
+        "Don’t draw."
+      ],
+      "correctIndex": 0,
+      "explanation": "Add some colour nghĩa là thêm màu.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q19",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "_____ quietly in the classroom when the teacher is speaking.",
+      "options": [
+        "Works",
+        "Worked",
+        "Work",
+        "Working"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu chỉ dẫn khẳng định có thể bắt đầu bằng động từ nguyên mẫu Work.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q20",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Don’t _____ the window open; it is starting to rain.",
+      "options": [
+        "leaves",
+        "leave",
+        "leaving",
+        "left"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau Don’t trong câu mệnh lệnh dùng động từ nguyên mẫu leave.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q21",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Yesterday Zainab _____ her homework because she was sick.",
+      "options": [
+        "didn’t do",
+        "didn’t did",
+        "wasn’t do",
+        "doesn’t did"
+      ],
+      "correctIndex": 0,
+      "explanation": "Phủ định quá khứ đơn với động từ thường: didn’t + do.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q22",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Why _____ your teacher absent from school last Monday?",
+      "options": [
+        "did",
+        "were",
+        "was",
+        "does"
+      ],
+      "correctIndex": 2,
+      "explanation": "Your teacher là số ít; câu hỏi với be dùng was.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q23",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "What did Sam _____ for lunch yesterday?",
+      "options": [
+        "chose",
+        "choose",
+        "choosing",
+        "chooses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau did, dùng động từ nguyên mẫu choose.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q24",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Last term, we _____ our English teacher a thank-you card.",
+      "options": [
+        "give",
+        "gived",
+        "giving",
+        "gave"
+      ],
+      "correctIndex": 3,
+      "explanation": "Give là động từ bất quy tắc: give → gave.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q25",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "_____ Alex go to the cinema last Saturday? – Yes, he did.",
+      "options": [
+        "Was",
+        "Does",
+        "Did",
+        "Were"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu hỏi quá khứ đơn thông thường với động từ go bắt đầu bằng Did.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q26",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Five years ago, Rory _____ too small to swim alone.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rory là ngôi thứ ba số ít nên dùng was.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q27",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "The black bear _____ up on its back legs and sniffed the air.",
+      "options": [
+        "stand",
+        "standed",
+        "stood",
+        "standing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Stand là động từ bất quy tắc: stand → stood.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q28",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Where _____ you and your family last Sunday afternoon?",
+      "options": [
+        "was",
+        "did",
+        "were",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "Câu hỏi về nơi chốn với be ở quá khứ dùng were với you and your family.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q29",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Last weekend, Will and Finn _____ a lot of fun in the garden.",
+      "options": [
+        "had",
+        "have",
+        "haved",
+        "having"
+      ],
+      "correctIndex": 0,
+      "explanation": "Have là động từ bất quy tắc: have → had.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q30",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Last weekend, Will and Finn _____ to build a tree house.",
+      "options": [
+        "try",
+        "tryed",
+        "tried",
+        "trying"
+      ],
+      "correctIndex": 2,
+      "explanation": "Try đổi y thành i và thêm -ed: tried.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q31",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Finn’s dad said a tree house _____ a good idea.",
+      "options": [
+        "weren’t",
+        "didn’t be",
+        "wasn’t",
+        "wasn’t be"
+      ],
+      "correctIndex": 2,
+      "explanation": "A tree house là chủ ngữ số ít; dạng phủ định của be ở quá khứ là wasn’t.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q32",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Will and Finn _____ a den under the tree last weekend.",
+      "options": [
+        "built",
+        "builded",
+        "build",
+        "building"
+      ],
+      "correctIndex": 0,
+      "explanation": "Build là động từ bất quy tắc: build → built.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q33",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Last weekend, Finn’s mum baked cakes and the boys _____ lunch in the den.",
+      "options": [
+        "eat",
+        "eated",
+        "eating",
+        "ate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Eat là động từ bất quy tắc: eat → ate.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q34",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the grammatically correct completion: Last weekend, Will and Finn _____ in the den at night.",
+      "options": [
+        "didn’t slept",
+        "didn’t sleep",
+        "weren’t sleep",
+        "don’t slept"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sau didn’t dùng động từ nguyên mẫu sleep.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q35",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Choose the past simple form: Yesterday, I _____ my bag on the floor.",
+      "options": [
+        "droped",
+        "dropped",
+        "drop",
+        "dropping"
+      ],
+      "correctIndex": 1,
+      "explanation": "Drop gấp đôi p trước khi thêm -ed: dropped.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q36",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "Which word describes someone who is good at running and jumping?",
+      "options": [
+        "athletic",
+        "honest",
+        "loyal",
+        "pirate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Athletic nghĩa là giỏi thể thao.",
+      "points": 100
+    },
+    {
+      "id": "english_w14_q37",
+      "lesson": "Unit 5: Adventures",
+      "type": "multiple_choice",
+      "question": "A person who steals from ships at sea is a _____.",
+      "options": [
+        "detective",
+        "pirate",
+        "character",
+        "campsite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pirate là cướp biển.",
+      "points": 100
+    }
+  ]
+}

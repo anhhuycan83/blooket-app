@@ -1,0 +1,341 @@
+{
+  "id": "g5_math_w11",
+  "grade": 5,
+  "subject": "math",
+  "subjectName": "Toán",
+  "week": 11,
+  "title": "Unit 7 Lesson 7.3: Mixed Numbers",
+  "subTitle": "Improper fractions and mixed numbers",
+  "theory": {
+    "totalCards": 10,
+    "cards": [
+      {
+        "id": "math_w11_th_1",
+        "term": "numerator",
+        "phonetic": "",
+        "vietnamese": "tử số",
+        "definition": "The numerator counts equal parts.",
+        "example": "In 7/4, 7 is the numerator.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_2",
+        "term": "denominator",
+        "phonetic": "",
+        "vietnamese": "mẫu số",
+        "definition": "The denominator tells how many equal parts make a whole.",
+        "example": "In 7/4, 4 is the denominator.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_3",
+        "term": "proper fraction",
+        "phonetic": "",
+        "vietnamese": "phân số bé hơn 1",
+        "definition": "The numerator is smaller than the positive denominator.",
+        "example": "3/4 is a proper fraction.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_4",
+        "term": "improper fraction",
+        "phonetic": "",
+        "vietnamese": "phân số không nhỏ hơn 1",
+        "definition": "The numerator is greater than or equal to the positive denominator.",
+        "example": "7/4 and 4/4 are improper fractions.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_5",
+        "term": "mixed number",
+        "phonetic": "",
+        "vietnamese": "hỗn số",
+        "definition": "A whole number combined with a proper fraction.",
+        "example": "7/4 = 1 3/4.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_6",
+        "term": "improper to mixed",
+        "phonetic": "",
+        "vietnamese": "đổi phân số sang hỗn số",
+        "definition": "Divide the numerator by the denominator; use quotient and remainder.",
+        "example": "7 ÷ 4 = 1 remainder 3, so 7/4 = 1 3/4.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_7",
+        "term": "mixed to improper",
+        "phonetic": "",
+        "vietnamese": "đổi hỗn số sang phân số",
+        "definition": "Multiply the whole number by the denominator and add the numerator; keep the denominator.",
+        "example": "2 1/3 = (2 × 3 + 1)/3 = 7/3.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_8",
+        "term": "simplify",
+        "phonetic": "",
+        "vietnamese": "rút gọn",
+        "definition": "Divide numerator and denominator by the same nonzero number.",
+        "example": "1 6/10 = 1 3/5.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_9",
+        "term": "exact division",
+        "phonetic": "",
+        "vietnamese": "chia hết",
+        "definition": "If the remainder is zero, the result is a whole number.",
+        "example": "30/6 = 5.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w11_th_10",
+        "term": "equivalent fractions",
+        "phonetic": "",
+        "vietnamese": "phân số bằng nhau",
+        "definition": "Equivalent fractions represent the same amount.",
+        "example": "3/6 = 1/2.",
+        "category": "Unit 7 Lesson 7.3: Mixed Numbers",
+        "imageHint": "📘"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "math_w11_ex_1",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "Which is an improper fraction?",
+      "options": [
+        "3/4",
+        "7/4",
+        "2/5",
+        "1/3"
+      ],
+      "correctIndex": 1,
+      "explanation": "7 lớn hơn 4 nên 7/4 là phân số không nhỏ hơn 1.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_2",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "7/4 as a mixed number is ____.",
+      "options": [
+        "1 1/4",
+        "2 3/4",
+        "1 3/4",
+        "3 1/4"
+      ],
+      "correctIndex": 2,
+      "explanation": "7 ÷ 4 = 1 dư 3.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_3",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "13/3 as a mixed number is ____.",
+      "options": [
+        "3 1/3",
+        "4 2/3",
+        "3 2/3",
+        "4 1/3"
+      ],
+      "correctIndex": 3,
+      "explanation": "13 ÷ 3 = 4 dư 1.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_4",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "14/4 simplified as a mixed number is ____.",
+      "options": [
+        "3 1/2",
+        "3 1/4",
+        "4 1/2",
+        "2 1/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "14/4 = 3 2/4 = 3 1/2.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_5",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "16/10 simplified as a mixed number is ____.",
+      "options": [
+        "1 2/5",
+        "1 3/5",
+        "1 4/5",
+        "2 3/5"
+      ],
+      "correctIndex": 1,
+      "explanation": "16/10 = 1 6/10 = 1 3/5.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_6",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "20/6 simplified as a mixed number is ____.",
+      "options": [
+        "3 1/6",
+        "2 1/3",
+        "3 1/3",
+        "4 1/3"
+      ],
+      "correctIndex": 2,
+      "explanation": "20/6 = 3 2/6 = 3 1/3.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_7",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "19/5 as a mixed number is ____.",
+      "options": [
+        "3 3/5",
+        "4 1/5",
+        "2 4/5",
+        "3 4/5"
+      ],
+      "correctIndex": 3,
+      "explanation": "19 ÷ 5 = 3 dư 4.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_8",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "2 1/3 as an improper fraction is ____.",
+      "options": [
+        "7/3",
+        "5/3",
+        "6/3",
+        "7/2"
+      ],
+      "correctIndex": 0,
+      "explanation": "2 × 3 + 1 = 7; giữ mẫu 3.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_9",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "5 4/7 as an improper fraction is ____.",
+      "options": [
+        "35/7",
+        "39/7",
+        "24/7",
+        "9/7"
+      ],
+      "correctIndex": 1,
+      "explanation": "5 × 7 + 4 = 39.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_10",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "22/3 as a mixed number is ____.",
+      "options": [
+        "6 1/3",
+        "7 2/3",
+        "7 1/3",
+        "8 1/3"
+      ],
+      "correctIndex": 2,
+      "explanation": "22 ÷ 3 = 7 dư 1.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_11",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "17/8 as a mixed number is ____.",
+      "options": [
+        "1 7/8",
+        "2 7/8",
+        "3 1/8",
+        "2 1/8"
+      ],
+      "correctIndex": 3,
+      "explanation": "17 ÷ 8 = 2 dư 1.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_12",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "30/6 equals ____.",
+      "options": [
+        "5",
+        "5 1/6",
+        "4 1/6",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "30 chia hết cho 6 bằng 5.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_13",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "A full table seats 6 children. Express the capacity needed for 27 children as an equivalent number of full-table capacities.",
+      "options": [
+        "4 1/3",
+        "4 1/2",
+        "5 1/2",
+        "3 1/2"
+      ],
+      "correctIndex": 1,
+      "explanation": "27/6 = 4 3/6 = 4 1/2 lần sức chứa của một bàn đầy; thực tế cần 5 bàn.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_14",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "A full basket holds 10 balls. Express 73 balls as an equivalent number of full-basket capacities.",
+      "options": [
+        "7 1/10",
+        "7 3/4",
+        "7 3/10",
+        "8 3/10"
+      ],
+      "correctIndex": 2,
+      "explanation": "73/10 = 7 3/10 lần sức chứa của một giỏ đầy; thực tế cần 8 giỏ.",
+      "points": 100
+    },
+    {
+      "id": "math_w11_ex_15",
+      "lesson": "Unit 7 Lesson 7.3: Mixed Numbers",
+      "type": "multiple_choice",
+      "question": "Nine pizza slices are each 1/4 of a pizza. How many pizzas?",
+      "options": [
+        "1 1/4",
+        "2 3/4",
+        "3 1/4",
+        "2 1/4"
+      ],
+      "correctIndex": 3,
+      "explanation": "9 phần tư = 9/4 = 2 1/4 chiếc.",
+      "points": 100
+    }
+  ]
+}

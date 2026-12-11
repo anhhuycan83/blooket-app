@@ -80,6 +80,10 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
   @override
   Widget build(BuildContext context) {
     final grade = _grades.isEmpty ? null : _grades[_selectedGradeIndex];
+    // Korean has its own dedicated tab; do not duplicate it under Grade 5.
+    final subjects = grade?.subjects.where(
+      (subject) => grade.id != 'g5' || subject.id != 'korean',
+    ).toList() ?? <SubjectItem>[];
     return Scaffold(
       backgroundColor: _mintSurface,
       appBar: AppBar(
@@ -143,10 +147,10 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                         padding: const EdgeInsets.fromLTRB(16, 24, 16, 12),
                         sliver: SliverToBoxAdapter(child: Row(children: [
                           const Expanded(child: Text('Danh sách môn học', style: TextStyle(color: _ink, fontSize: 22, fontWeight: FontWeight.w800))),
-                          Text('${grade?.subjects.length ?? 0} môn', style: const TextStyle(color: _muted, fontSize: 13)),
+                          Text('${subjects.length} môn', style: const TextStyle(color: _muted, fontSize: 13)),
                         ])),
                       ),
-                      if (grade == null || grade.subjects.isEmpty)
+                      if (grade == null || subjects.isEmpty)
                         SliverPadding(
                           padding: const EdgeInsets.symmetric(horizontal: 16),
                           sliver: SliverToBoxAdapter(child: Container(
@@ -160,7 +164,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                           padding: const EdgeInsets.symmetric(horizontal: 16),
                           sliver: SliverList(
                             delegate: SliverChildBuilderDelegate((context, index) {
-                              final subject = grade.subjects[index];
+                              final subject = subjects[index];
                               final color = _subjectColor(subject.icon);
                               return Padding(
                                 padding: const EdgeInsets.only(bottom: 12),
@@ -204,7 +208,7 @@ class _SubjectsScreenState extends State<SubjectsScreen> {
                                   ),
                                 ),
                               );
-                            }, childCount: grade.subjects.length),
+                            }, childCount: subjects.length),
                           ),
                         ),
                     ],

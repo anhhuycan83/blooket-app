@@ -1,0 +1,451 @@
+{
+  "id": "g5_math_w14",
+  "grade": 5,
+  "subject": "math",
+  "subjectName": "Toán (Math)",
+  "week": 14,
+  "title": "Unit 8: Probability",
+  "subTitle": "Likelihood, outcomes and simulations",
+  "theory": {
+    "totalCards": 9,
+    "cards": [
+      {
+        "id": "math_w14_card_1",
+        "term": "probability",
+        "phonetic": "",
+        "vietnamese": "xác suất",
+        "definition": "How likely an event is to happen.",
+        "example": "A fair coin has a probability of 1/2 of landing heads.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_2",
+        "term": "impossible",
+        "phonetic": "",
+        "vietnamese": "không thể xảy ra",
+        "definition": "An event with probability 0.",
+        "example": "Rolling a 7 on a standard six-sided die is impossible.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_3",
+        "term": "certain",
+        "phonetic": "",
+        "vietnamese": "chắc chắn",
+        "definition": "An event with probability 1.",
+        "example": "A standard six-sided die will land on a number from 1 to 6.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_4",
+        "term": "even chance",
+        "phonetic": "",
+        "vietnamese": "cơ hội ngang nhau, 50-50",
+        "definition": "An event with probability 1/2.",
+        "example": "A fair coin has an even chance of heads.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_5",
+        "term": "likely",
+        "phonetic": "",
+        "vietnamese": "có khả năng xảy ra cao",
+        "definition": "More likely to happen than not.",
+        "example": "Rolling less than 6 on a fair six-sided die is likely.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_6",
+        "term": "unlikely",
+        "phonetic": "",
+        "vietnamese": "ít có khả năng xảy ra",
+        "definition": "Less likely to happen than not.",
+        "example": "Rolling 6 on a fair six-sided die is unlikely.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_7",
+        "term": "equally likely",
+        "phonetic": "",
+        "vietnamese": "có khả năng xảy ra như nhau",
+        "definition": "Having the same chance of occurring.",
+        "example": "Heads and tails are equally likely on a fair coin.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_8",
+        "term": "outcome",
+        "phonetic": "",
+        "vietnamese": "kết quả có thể xảy ra",
+        "definition": "A possible result of an experiment.",
+        "example": "Rolling a 4 is an outcome.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      },
+      {
+        "id": "math_w14_card_9",
+        "term": "simulation",
+        "phonetic": "",
+        "vietnamese": "mô phỏng",
+        "definition": "A model used to investigate an event or process.",
+        "example": "A coin toss can simulate an event with two equally likely outcomes.",
+        "category": "Vocabulary",
+        "imageHint": "📘"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "math_w14_q1",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "What is the probability of an impossible event?",
+      "options": [
+        "0",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sự kiện không thể xảy ra có xác suất bằng 0.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q2",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "What is the probability of a certain event?",
+      "options": [
+        "0",
+        "1/4",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sự kiện chắc chắn có xác suất bằng 1.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q3",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "What does an even chance mean?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even chance nghĩa là xác suất 1/2 hay 50%.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q4",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A fair six-sided die is rolled. What is the probability of rolling an even number?",
+      "options": [
+        "1/6",
+        "3/6",
+        "2/6",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Có ba số chẵn 2, 4, 6 trong sáu kết quả đồng khả năng: 3/6.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q5",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "What is the probability of rolling a 4 on a fair six-sided die?",
+      "options": [
+        "1/6",
+        "1/4",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chỉ một trong sáu mặt là số 4 nên xác suất là 1/6.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q6",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 3 red and 5 green marbles. One marble is drawn at random. What is the probability it is red?",
+      "options": [
+        "3/5",
+        "5/8",
+        "1/3",
+        "3/8"
+      ],
+      "correctIndex": 3,
+      "explanation": "Có 3 viên đỏ trong tổng số 8 viên: 3/8.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q7",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 7 buttons, 3 of which are green. One button is drawn at random. What is the probability it is green?",
+      "options": [
+        "3/7",
+        "4/7",
+        "3/4",
+        "1/7"
+      ],
+      "correctIndex": 0,
+      "explanation": "Có 3 kết quả thuận lợi trên tổng 7 viên: 3/7.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q8",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A fair coin landed heads three times and tails twice. What is the probability of tails on the next independent toss?",
+      "options": [
+        "0",
+        "2/5",
+        "1/2",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mỗi lần tung độc lập; đồng xu công bằng có xác suất sấp 1/2.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q9",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag initially contains only 4 strawberry laces. How many apple laces must be added so that the probability of picking a strawberry lace at random is 1/2?",
+      "options": [
+        "2",
+        "4",
+        "8",
+        "0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Thêm 4 dây táo để có 4 dây dâu trên 8 dây tổng cộng.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q10",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "Which decimal equals 25%?",
+      "options": [
+        "0.025",
+        "0.5",
+        "2.5",
+        "0.25"
+      ],
+      "correctIndex": 3,
+      "explanation": "25% = 25/100 = 0.25 = 1/4.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q11",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "Arun has a non-empty bag containing only red apples. He takes one apple. How likely is it to be red?",
+      "options": [
+        "Certain",
+        "Impossible",
+        "Unlikely",
+        "Even chance"
+      ],
+      "correctIndex": 0,
+      "explanation": "Túi chỉ có táo đỏ nên chắc chắn lấy được táo đỏ.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q12",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "Arun has a non-empty bag containing only red apples. He takes one apple. How likely is it to be green?",
+      "options": [
+        "Likely",
+        "Certain",
+        "Impossible",
+        "Even chance"
+      ],
+      "correctIndex": 2,
+      "explanation": "Không có táo xanh nên không thể lấy được táo xanh.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q13",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 4 squares, 1 non-square rectangle, 1 triangle, 2 hexagons and 2 circles. One shape is picked at random. Is picking a triangle likely?",
+      "options": [
+        "Yes, because 1/10 is greater than 1/2",
+        "No, because 1/10 is less than 1/2",
+        "Yes, because there are 10 shapes",
+        "No, because there are no triangles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Có 1 tam giác trong 10 hình: 1/10 nhỏ hơn 1/2, nên unlikely.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q14",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 4 squares, 1 non-square rectangle, 1 triangle, 2 hexagons and 2 circles. One shape is picked at random. Is picking a pentagon impossible?",
+      "options": [
+        "Yes, there are no pentagons",
+        "No, there is one pentagon",
+        "No, there are two pentagons",
+        "No, all shapes are pentagons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Không có hình ngũ giác trong túi nên không thể lấy được ngũ giác.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q15",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 4 squares, 1 non-square rectangle, 1 triangle, 2 hexagons and 2 circles. One shape is picked at random. Is there an even chance of picking a square?",
+      "options": [
+        "Yes, 4/10 is 1/2",
+        "No, 4/10 is less than 1/2",
+        "Yes, all shapes are squares",
+        "No, there are no squares"
+      ],
+      "correctIndex": 1,
+      "explanation": "Có 4 hình vuông trong 10 hình; 4/10 không bằng 1/2.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q16",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 4 squares, 1 non-square rectangle, 1 triangle, 2 hexagons and 2 circles. One shape is picked at random. Which of these pairs of shapes are equally likely to be picked?",
+      "options": [
+        "Triangle and square",
+        "Circle and hexagon",
+        "Square and circle",
+        "Triangle and circle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Có 2 hình tròn và 2 hình lục giác; mỗi loại có xác suất 2/10.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q17",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A bag contains 4 squares, 1 non-square rectangle, 1 triangle, 2 hexagons and 2 circles. One shape is picked at random. Which is more likely: a square or a triangle?",
+      "options": [
+        "Square",
+        "Triangle",
+        "Both equally likely",
+        "Neither can be picked"
+      ],
+      "correctIndex": 0,
+      "explanation": "Có 4 hình vuông và 1 tam giác; 4/10 lớn hơn 1/10.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q18",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "On a probability scale from 0 to 1, which label belongs at 0?",
+      "options": [
+        "Certain",
+        "Likely",
+        "Impossible",
+        "Even chance"
+      ],
+      "correctIndex": 2,
+      "explanation": "Xác suất 0 là impossible: không thể xảy ra.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q19",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "On a probability scale from 0 to 1, which label belongs at 1/4?",
+      "options": [
+        "Unlikely",
+        "Certain",
+        "Even chance",
+        "Impossible"
+      ],
+      "correctIndex": 0,
+      "explanation": "1/4 nhỏ hơn 1/2 và lớn hơn 0 nên sự kiện là unlikely.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q20",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "On a probability scale from 0 to 1, which label belongs at 1/2?",
+      "options": [
+        "Impossible",
+        "Even chance",
+        "Likely",
+        "Certain"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/2 là even chance: khả năng xảy ra và không xảy ra bằng nhau.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q21",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "On a probability scale from 0 to 1, which label belongs at 3/4?",
+      "options": [
+        "Unlikely",
+        "Impossible",
+        "Likely",
+        "Certain"
+      ],
+      "correctIndex": 2,
+      "explanation": "3/4 lớn hơn 1/2 và nhỏ hơn 1 nên sự kiện là likely.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q22",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "On a probability scale from 0 to 1, which label belongs at 1?",
+      "options": [
+        "Even chance",
+        "Unlikely",
+        "Impossible",
+        "Certain"
+      ],
+      "correctIndex": 3,
+      "explanation": "Xác suất 1 là certain: chắc chắn xảy ra.",
+      "points": 100
+    },
+    {
+      "id": "math_w14_q23",
+      "lesson": "Unit 8: Probability",
+      "type": "multiple_choice",
+      "question": "A fair six-sided die is rolled. Each of the six outcomes is equally likely. What is the probability of rolling a 1?",
+      "options": [
+        "1/2",
+        "1/6",
+        "1/3",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sáu kết quả đồng khả năng nên mỗi kết quả có xác suất 1/6, không phải 1/2.",
+      "points": 100
+    }
+  ]
+}
