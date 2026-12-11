@@ -15,11 +15,45 @@ class SettingsScreen extends StatefulWidget {
 
 class _SettingsScreenState extends State<SettingsScreen> {
   double _speechRate = TtsService.defaultRate;
+  bool? _shuffleAnswers;
+
+  Future<void> _loadShuffleAnswers() async {
+    try {
+      final value = await StorageService().getShuffleAnswers();
+      if (mounted) setState(() => _shuffleAnswers = value);
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _shuffleAnswers = true);
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Không thể đọc cài đặt xáo trộn đáp án.')),
+      );
+    }
+  }
+
+  Future<void> _setShuffleAnswers(bool value) async {
+    setState(() => _shuffleAnswers = null);
+    try {
+      await StorageService().setShuffleAnswers(value);
+      if (mounted) setState(() => _shuffleAnswers = value);
+    } catch (error) {
+      if (!mounted) return;
+      final restored = error is ShufflePreferenceSaveException
+          ? error.restoredValue
+          : !value;
+      setState(() => _shuffleAnswers = restored);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(restored == null
+            ? 'Không thể lưu hoặc đọc lại cài đặt. Hãy mở lại Cài đặt để thử lại.'
+            : 'Không thể lưu cài đặt xáo trộn đáp án.')),
+      );
+    }
+  }
 
   @override
   void initState() {
     super.initState();
     _loadSpeechRate();
+    _loadShuffleAnswers();
   }
 
   Future<void> _loadSpeechRate() async {
@@ -468,7 +502,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
                       ),
                       subtitle: const Text('Tự động đổi vị trí A, B, C, D mỗi lượt chơi'),
-                      trailing: const Icon(Icons.check_circle_rounded, color: AppColors.success, size: 20),
+                      trailing: Switch(
+                        key: const ValueKey('shuffle_answers_switch'),
+                        value: _shuffleAnswers ?? true,
+                        onChanged: _shuffleAnswers == null ? null : _setShuffleAnswers,
+                      ),
+                      onTap: _shuffleAnswers == null
+                          ? null
+                          : () => _setShuffleAnswers(!_shuffleAnswers!),
                     ),
                   ],
                 ),
