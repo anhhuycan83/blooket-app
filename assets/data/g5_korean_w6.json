@@ -1,0 +1,361 @@
+{
+  "id": "g5_korean_w6",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 6,
+  "title": "Bài 6: 50+ Câu Giao Tiếp Hằng Ngày",
+  "subTitle": "Chào hỏi, câu hỏi thông dụng, điện thoại, mua sắm & đi lại",
+  "theory": {
+    "totalCards": 12,
+    "cards": [
+      {
+        "id": "th_kr_w6_1",
+        "term": "잘 지냈어요? (Jal ji-nae-sseo-yo?)",
+        "phonetic": "[chal chi-nét-xo-yô]",
+        "vietnamese": "Bạn có khỏe không? / Dạo này bạn thế nào?",
+        "definition": "Câu hỏi thăm sức khỏe thường dùng khi gặp lại người quen.",
+        "example": "A: 잘 지냈어요?  B: 네, 잘 지냈어요. (Bạn khỏe không? - Vâng, tôi vẫn khỏe.)",
+        "category": "1. Chào hỏi hằng ngày",
+        "imageHint": "😊"
+      },
+      {
+        "id": "th_kr_w6_2",
+        "term": "만나서 반갑습니다 (Man-na-seo ban-gap-seum-ni-da)",
+        "phonetic": "[man-na-xo pan-gáp-xưm-ni-ta]",
+        "vietnamese": "Rất vui được gặp bạn (trang trọng)",
+        "definition": "Dùng khi gặp ai đó lần đầu, thể hiện sự lịch sự.",
+        "example": "처음 뵙겠습니다. 만나서 반갑습니다. (Lần đầu gặp bạn. Rất vui được gặp.)",
+        "category": "1. Chào hỏi hằng ngày",
+        "imageHint": "🤝"
+      },
+      {
+        "id": "th_kr_w6_3",
+        "term": "잠깐만요 (Jam-kkan-man-yo)",
+        "phonetic": "[cham-kkan-man-yo]",
+        "vietnamese": "Chờ một chút nhé / Xin đợi lát",
+        "definition": "Dùng khi muốn người khác đợi trong thời gian ngắn.",
+        "example": "잠깐만요, 지금 갈게요. (Đợi chút nhé, tôi đến ngay.)",
+        "category": "1. Chào hỏi hằng ngày",
+        "imageHint": "✋"
+      },
+      {
+        "id": "th_kr_w6_4",
+        "term": "이름이 뭐예요? (I-reum-i mwo-ye-yo?)",
+        "phonetic": "[i-rưm-i muô-yê-yô]",
+        "vietnamese": "Tên bạn là gì?",
+        "definition": "Câu hỏi tên trong giao tiếp cơ bản.",
+        "example": "이름이 뭐예요? - 제 이름은 민호예요. (Tên bạn là gì? - Tên tôi là Minho.)",
+        "category": "2. Câu hỏi thông dụng",
+        "imageHint": "❓"
+      },
+      {
+        "id": "th_kr_w6_5",
+        "term": "지금 뭐해요? (Ji-geum mwo-hae-yo?)",
+        "phonetic": "[chi-gưm muô-hê-yô]",
+        "vietnamese": "Bây giờ bạn đang làm gì vậy?",
+        "definition": "Hỏi hoạt động hiện tại của người đối diện.",
+        "example": "지금 뭐해요? - 저는 공부해요. (Bây giờ bạn làm gì? - Tôi đang học.)",
+        "category": "2. Câu hỏi thông dụng",
+        "imageHint": "💬"
+      },
+      {
+        "id": "th_kr_w6_6",
+        "term": "다시 말씀해 주세요 (Da-si mal-sseum-hae ju-se-yo)",
+        "phonetic": "[ta-si mal-xưm-hê chu-xê-yô]",
+        "vietnamese": "Hãy nói lại một lần nữa ạ",
+        "definition": "Dùng khi chưa nghe rõ và muốn người khác nhắc lại.",
+        "example": "죄송합니다. 다시 말씀해 주세요. (Xin lỗi. Hãy nói lại một lần nữa.)",
+        "category": "2. Câu hỏi thông dụng",
+        "imageHint": "🔁"
+      },
+      {
+        "id": "th_kr_w6_7",
+        "term": "여보세요? (Yeo-bo-se-yo?)",
+        "phonetic": "[yo-bô-xê-yô]",
+        "vietnamese": "Alo? (khi nghe điện thoại)",
+        "definition": "Câu mở đầu tiêu chuẩn khi bắt máy điện thoại.",
+        "example": "여보세요? 누구세요? (Alo? Ai ở đầu dây vậy?)",
+        "category": "3. Điện thoại",
+        "imageHint": "📞"
+      },
+      {
+        "id": "th_kr_w6_8",
+        "term": "잠시만 기다리세요 (Jam-si-man gi-da-ri-se-yo)",
+        "phonetic": "[cham-si-man ki-ta-ri-xê-yô]",
+        "vietnamese": "Xin đợi một chút (điện thoại/lịch sự)",
+        "definition": "Dùng khi cần người nghe chờ trên điện thoại hoặc tại quầy.",
+        "example": "잠시만 기다리세요. 확인해 볼게요. (Xin đợi chút. Tôi sẽ kiểm tra.)",
+        "category": "3. Điện thoại",
+        "imageHint": "⏳"
+      },
+      {
+        "id": "th_kr_w6_9",
+        "term": "이거 얼마예요? (I-geo eol-ma-ye-yo?)",
+        "phonetic": "[i-cô ol-ma-yê-yô]",
+        "vietnamese": "Cái này bao nhiêu tiền?",
+        "definition": "Câu hỏi giá phổ biến nhất khi mua sắm.",
+        "example": "이거 얼마예요? - 만 원이에요. (Cái này bao nhiêu? - 10.000 won.)",
+        "category": "4. Mua sắm",
+        "imageHint": "🛍️"
+      },
+      {
+        "id": "th_kr_w6_10",
+        "term": "깎아 주세요 (Kkak-kka ju-se-yo)",
+        "phonetic": "[kkak-kka chu-xê-yô]",
+        "vietnamese": "Giảm giá cho tôi với",
+        "definition": "Cách nhờ người bán bớt giá một cách lịch sự.",
+        "example": "조금 비싸요. 깎아 주세요. (Hơi đắt. Giảm giá cho tôi với.)",
+        "category": "4. Mua sắm",
+        "imageHint": "💸"
+      },
+      {
+        "id": "th_kr_w6_11",
+        "term": "여기는 어디예요? (Yeo-gi-neun eo-di-ye-yo?)",
+        "phonetic": "[yo-gi-nưn o-ti-yê-yô]",
+        "vietnamese": "Đây là đâu vậy?",
+        "definition": "Hỏi vị trí hiện tại khi đi lại.",
+        "example": "여기는 어디예요? - 여기는 서울역이에요. (Đây là đâu? - Đây là ga Seoul.)",
+        "category": "5. Đi lại",
+        "imageHint": "📍"
+      },
+      {
+        "id": "th_kr_w6_12",
+        "term": "여기으로 가 주세요 (Yeo-gi-eu-ro ga-ju-se-yo)",
+        "phonetic": "[yo-gi-ư-rô ca-chu-xê-yô]",
+        "vietnamese": "Cho tôi đến địa chỉ này / Đi đến đây giúp tôi",
+        "definition": "Câu nói với tài xế taxi khi muốn đến một địa điểm.",
+        "example": "이 주소로 가 주세요. (Hãy đi đến địa chỉ này giúp tôi.)",
+        "category": "5. Đi lại",
+        "imageHint": "🚕"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w6_1",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Khi gặp lại bạn quen, bạn hỏi 'Bạn có khỏe không?' bằng tiếng Hàn như thế nào?",
+      "options": [
+        "잘 지냈어요?",
+        "얼마예요?",
+        "여보세요?",
+        "누구세요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "잘 지냈어요? (Jal ji-nae-sseo-yo?) dùng để hỏi thăm sức khỏe.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_2",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Câu nào dùng khi gặp người khác lần đầu một cách trang trọng?",
+      "options": [
+        "만나서 반갑습니다",
+        "잘 자요",
+        "깎아 주세요",
+        "잠깐만요"
+      ],
+      "correctIndex": 0,
+      "explanation": "만나서 반갑습니다 nghĩa là 'Rất vui được gặp bạn' (trang trọng).",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_3",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "'잠깐만요' có nghĩa là gì?",
+      "options": [
+        "Chờ một chút nhé",
+        "Ngủ ngon nhé",
+        "Bao nhiêu tiền?",
+        "Tôi yêu bạn"
+      ],
+      "correctIndex": 0,
+      "explanation": "잠깐만요 (Jam-kkan-man-yo) = Chờ một chút nhé.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_4",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Muốn hỏi tên người khác, bạn nói:",
+      "options": [
+        "이름이 뭐예요?",
+        "지금 뭐해요?",
+        "어디예요?",
+        "몇 시예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "이름이 뭐예요? = Tên bạn là gì?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_5",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "'지금 뭐해요?' dùng để hỏi điều gì?",
+      "options": [
+        "Bây giờ bạn đang làm gì?",
+        "Bạn bao nhiêu tuổi?",
+        "Bạn ở đâu?",
+        "Đây là cái gì?"
+      ],
+      "correctIndex": 0,
+      "explanation": "지금 뭐해요? hỏi về việc đang làm ở thời điểm hiện tại.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_6",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Khi chưa nghe rõ, bạn nên nói câu nào?",
+      "options": [
+        "다시 말씀해 주세요",
+        "여기으로 가 주세요",
+        "이걸로 주세요",
+        "잘 가요"
+      ],
+      "correctIndex": 0,
+      "explanation": "다시 말씀해 주세요 = Hãy nói lại một lần nữa ạ.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_7",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Khi bắt máy điện thoại, người Hàn thường nói gì đầu tiên?",
+      "options": [
+        "여보세요?",
+        "안녕히 주무세요",
+        "얼마예요?",
+        "반갑습니다"
+      ],
+      "correctIndex": 0,
+      "explanation": "여보세요? là câu 'Alo?' chuẩn khi nghe điện thoại.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_8",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "'잠시만 기다리세요' phù hợp nhất trong tình huống nào?",
+      "options": [
+        "Nhờ người nghe điện thoại đợi một chút",
+        "Chào tạm biệt buổi tối",
+        "Hỏi giá món hàng",
+        "Giới thiệu tên mình"
+      ],
+      "correctIndex": 0,
+      "explanation": "Câu này dùng để nhờ người khác đợi một chút một cách lịch sự.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_9",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Muốn hỏi giá khi mua sắm, bạn dùng câu nào?",
+      "options": [
+        "이거 얼마예요?",
+        "이름이 뭐예요?",
+        "누구세요?",
+        "언제예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "이거 얼마예요? = Cái này bao nhiêu tiền?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_10",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "'깎아 주세요' có nghĩa là gì?",
+      "options": [
+        "Giảm giá cho tôi với",
+        "Cho tôi hóa đơn",
+        "Tôi mua cái này",
+        "Cho tôi xem thêm"
+      ],
+      "correctIndex": 0,
+      "explanation": "깎아 주세요 dùng để nhờ người bán giảm giá.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_11",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Bạn bị lạc đường và muốn hỏi 'Đây là đâu?', bạn nói:",
+      "options": [
+        "여기는 어디예요?",
+        "집이 어디예요?",
+        "어디에서 왔어요?",
+        "어떻게 가요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "여기는 어디예요? = Đây là đâu vậy?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_12",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Khi lên taxi và muốn đưa địa chỉ, câu nào phù hợp?",
+      "options": [
+        "이 주소로 가 주세요",
+        "메시지를 남기시겠어요?",
+        "깎아 주세요",
+        "다시 말해 주세요"
+      ],
+      "correctIndex": 0,
+      "explanation": "...로 가 주세요 nghĩa là 'Hãy đi đến ... giúp tôi'.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_13",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Chọn nghĩa đúng của '도와주세요'.",
+      "options": [
+        "Hãy giúp tôi với",
+        "Tôi hiểu rồi",
+        "Không sao đâu",
+        "Rất ngon"
+      ],
+      "correctIndex": 0,
+      "explanation": "도와주세요 (Do-wa-ju-se-yo) = Hãy giúp tôi với.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_14",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "'천천히 말씀해 주세요' có nghĩa là gì?",
+      "options": [
+        "Hãy nói chậm một chút",
+        "Hãy nói to hơn",
+        "Hãy nói lại",
+        "Hãy đợi một chút"
+      ],
+      "correctIndex": 0,
+      "explanation": "천천히 = chậm rãi; câu này nhờ đối phương nói chậm hơn.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w6_15",
+      "lesson": "Giao tiếp hằng ngày",
+      "type": "multiple_choice",
+      "question": "Câu trả lời lịch sự khi ai đó cảm ơn bạn là gì?",
+      "options": [
+        "괜찮아요",
+        "안녕히 가세요",
+        "여보세요",
+        "얼마예요"
+      ],
+      "correctIndex": 0,
+      "explanation": "괜찮아요 (Gwaen-cha-na-yo) = Không sao đâu / Không có gì.",
+      "points": 100
+    }
+  ]
+}

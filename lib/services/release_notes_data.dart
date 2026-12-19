@@ -20,10 +20,22 @@ class ReleaseNoteItem {
 }
 
 class ReleaseNotesData {
-  static const String currentVersion = '1.0.24';
-  static const int currentBuild = 24;
+  static const String currentVersion = '1.0.25';
+  static const int currentBuild = 25;
 
   static const List<ReleaseNoteItem> history = [
+    ReleaseNoteItem(
+      version: 'v1.0.25',
+      date: '19/12/2026',
+      build: 'Build 25',
+      summary: 'Thêm bài học Tiếng Hàn mới',
+      features: [
+        'Thêm Bài 6: 50+ câu giao tiếp hằng ngày (chào hỏi, câu hỏi, điện thoại, mua sắm, đi lại).',
+        'Thêm Bài 7: Mua sắm, đi lại và cảm xúc thực tế.',
+        'Cập nhật dữ liệu offline cho Tiếng Hàn (Korea).',
+      ],
+      fixes: [],
+    ),
     ReleaseNoteItem(
       version: 'v1.0.24',
       date: '11/12/2026',
