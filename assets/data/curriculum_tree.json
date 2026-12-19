@@ -1,5 +1,5 @@
 {
-  "backendVersion": "1.2.1",
+  "backendVersion": "1.2.2",
   "grades": [
     {
       "id": "g5",
@@ -470,8 +470,8 @@
           "icon": "school",
           "color": "#DB2777",
           "accentColor": "#FDF2F8",
-          "description": "Tiếng Hàn Kanata: Chào hỏi, Giới thiệu, Số đếm, Khen ngợi & Đấu trường Blooket",
-          "totalWeeks": 5,
+          "description": "Tiếng Hàn Kanata: Giao tiếp cơ bản, số đếm, mua sắm, đi lại & đấu trường Blooket",
+          "totalWeeks": 7,
           "weeks": [
             {
               "weekNumber": 1,
@@ -527,6 +527,28 @@
               "bgColor": "#FFFBEB",
               "borderColor": "#D97706",
               "isHighlighted": true
+            },
+            {
+              "weekNumber": 6,
+              "title": "W6",
+              "subTitle": "50+ Câu Giao Tiếp Hằng Ngày",
+              "badge": "12 Thẻ • 15 Câu",
+              "emoji": "💬",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 7,
+              "title": "W7",
+              "subTitle": "Mua Sắm, Đi Lại & Cảm Xúc",
+              "badge": "12 Thẻ • 15 Câu",
+              "emoji": "🛍️",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
             }
           ]
         }
@@ -730,8 +752,8 @@
           "icon": "school",
           "color": "#DB2777",
           "accentColor": "#FDF2F8",
-          "description": "Tiếng Hàn Kanata: Chào hỏi, Giới thiệu, Số đếm, Khen ngợi & Đấu trường Blooket",
-          "totalWeeks": 5,
+          "description": "Tiếng Hàn Kanata: Giao tiếp cơ bản, số đếm, mua sắm, đi lại & đấu trường Blooket",
+          "totalWeeks": 7,
           "weeks": [
             {
               "weekNumber": 1,
@@ -787,11 +809,33 @@
               "bgColor": "#FFFBEB",
               "borderColor": "#D97706",
               "isHighlighted": true
+            },
+            {
+              "weekNumber": 6,
+              "title": "W6",
+              "subTitle": "50+ Câu Giao Tiếp Hằng Ngày",
+              "badge": "12 Thẻ • 15 Câu",
+              "emoji": "💬",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
+            },
+            {
+              "weekNumber": 7,
+              "title": "W7",
+              "subTitle": "Mua Sắm, Đi Lại & Cảm Xúc",
+              "badge": "12 Thẻ • 15 Câu",
+              "emoji": "🛍️",
+              "color": "#DB2777",
+              "bgColor": "#FDF2F8",
+              "borderColor": "#DB2777",
+              "isHighlighted": false
             }
           ]
         }
       ]
     }
   ],
-  "lastUpdated": "2026-11-27T08:00:00Z"
+  "lastUpdated": "2026-12-19T00:00:00Z"
 }

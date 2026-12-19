@@ -4,6 +4,14 @@ Tất cả các thay đổi, tính năng mới và các bản sửa lỗi (bug f
 
 ---
 
+## [v1.0.25] - 2026-12-19 (Build 25)
+### Tiếng Hàn (Korea):
+* Thêm Bài 6: 50+ câu giao tiếp hằng ngày (chào hỏi, câu hỏi thông dụng, điện thoại, mua sắm, đi lại).
+* Thêm Bài 7: Mua sắm, đi lại và cảm xúc thực tế.
+* Cập nhật dữ liệu offline và curriculum cho môn Tiếng Hàn.
+
+---
+
 ## ✨ [v1.0.24] - 2026-12-11 (Build 24)
 ### Bài học và danh sách môn:
 * Bổ sung bài học tuần 10, 11 và 14 cho Tiếng Anh, Toán và Science lớp 5, bao gồm dữ liệu học offline; giữ lại các bài ôn học kỳ 1 hiện có.

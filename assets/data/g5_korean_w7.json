@@ -1,0 +1,361 @@
+{
+  "id": "g5_korean_w7",
+  "grade": 5,
+  "subject": "korean",
+  "subjectName": "Tiếng Hàn (Korea)",
+  "week": 7,
+  "title": "Bài 7: Mua Sắm, Đi Lại & Cảm Xúc Thực Tế",
+  "subTitle": "Hỏi giá, mua hàng, gọi taxi/đường đi và biểu đạt cảm xúc",
+  "theory": {
+    "totalCards": 12,
+    "cards": [
+      {
+        "id": "th_kr_w7_1",
+        "term": "이거 다른 색이 있어요? (I-geo da-reun-saeg-i is-seo-yo?)",
+        "phonetic": "[i-cô ta-rưn-sek-i it-xo-yô]",
+        "vietnamese": "Cái này có màu khác không?",
+        "definition": "Dùng khi mua đồ và muốn xem thêm màu sắc khác.",
+        "example": "이거 다른 색이 있어요? - 네, 있어요. (Cái này có màu khác không? - Có.)",
+        "category": "1. Mua sắm",
+        "imageHint": "🎨"
+      },
+      {
+        "id": "th_kr_w7_2",
+        "term": "입어 봐도 돼요? (Ib-eo bwa-do dwae-yo?)",
+        "phonetic": "[i-bô pua-tô tuê-yô]",
+        "vietnamese": "Tôi mặc thử được không?",
+        "definition": "Câu hỏi lịch sự khi muốn thử quần áo tại cửa hàng.",
+        "example": "이 바지 입어 봐도 돼요? (Tôi mặc thử chiếc quần này được không?)",
+        "category": "1. Mua sắm",
+        "imageHint": "👕"
+      },
+      {
+        "id": "th_kr_w7_3",
+        "term": "이걸로 주세요 (I-geol-lo ju-se-yo)",
+        "phonetic": "[i-côl-rô chu-xê-yô]",
+        "vietnamese": "Tôi lấy cái này / Cho tôi cái này",
+        "definition": "Dùng để quyết định mua món đồ đã chọn.",
+        "example": "이걸로 주세요. 카드로 계산할게요. (Cho tôi cái này. Tôi tính bằng thẻ.)",
+        "category": "1. Mua sắm",
+        "imageHint": "🧾"
+      },
+      {
+        "id": "th_kr_w7_4",
+        "term": "표는 어디에서 살 수 있어요? (Pyo-neun eo-di-e-seo sal su is-seo-yo?)",
+        "phonetic": "[pyo-nưn o-ti-ê-xo sal su it-xưm-ni-kka]",
+        "vietnamese": "Tôi có thể mua vé ở đâu?",
+        "definition": "Hỏi nơi mua vé khi đi tàu/xe/bus.",
+        "example": "표는 어디에서 살 수 있어요? - 저기 매표소에서요. (Mua vé ở đâu? - Ở quầy vé kia.)",
+        "category": "2. Đi lại",
+        "imageHint": "🎫"
+      },
+      {
+        "id": "th_kr_w7_5",
+        "term": "지하철 정류장이 어디예요? (Ji-ha-cheol jeong-ryu-jang-i eo-di-ye-yo?)",
+        "phonetic": "[chi-ha-chol chong-riu-chang-i o-ti-yê-yô]",
+        "vietnamese": "Trạm tàu điện ngầm ở đâu vậy?",
+        "definition": "Hỏi đường đến ga tàu điện ngầm.",
+        "example": "지하철 정류장이 어디예요? - 저쪽으로 가세요. (Trạm tàu điện ngầm ở đâu? - Đi về phía kia.)",
+        "category": "2. Đi lại",
+        "imageHint": "🚇"
+      },
+      {
+        "id": "th_kr_w7_6",
+        "term": "어디에서 택시를 잡을 수 있어요? (Eo-di-e-seo taek-si-reul jab-eul su is-seo-yo?)",
+        "phonetic": "[o-ti-ê-xo tek-si-rưl cháp-ưl su it-xo-yô]",
+        "vietnamese": "Tôi có thể bắt taxi ở đâu?",
+        "definition": "Hỏi địa điểm bắt taxi.",
+        "example": "어디에서 택시를 잡을 수 있어요? - 호텔 앞에서요. (Bắt taxi ở đâu? - Trước khách sạn.)",
+        "category": "2. Đi lại",
+        "imageHint": "🚖"
+      },
+      {
+        "id": "th_kr_w7_7",
+        "term": "이거 맛있어요? (I-geo ma-si-sseo-yo?)",
+        "phonetic": "[i-cô ma-sit-xo-yô]",
+        "vietnamese": "Cái này có ngon không?",
+        "definition": "Hỏi cảm nhận về món ăn.",
+        "example": "이거 맛있어요? - 네, 아주 맛있어요! (Món này ngon không? - Vâng, rất ngon!)",
+        "category": "3. Cảm xúc & ăn uống",
+        "imageHint": "😋"
+      },
+      {
+        "id": "th_kr_w7_8",
+        "term": "아주 좋아해요 (A-ju jo-a-hae-yo)",
+        "phonetic": "[a-chu chô-a-hê-yô]",
+        "vietnamese": "Rất thích",
+        "definition": "Diễn tả mức độ thích rất nhiều.",
+        "example": "한국 음식을 아주 좋아해요. (Tôi rất thích đồ ăn Hàn Quốc.)",
+        "category": "3. Cảm xúc & ăn uống",
+        "imageHint": "😍"
+      },
+      {
+        "id": "th_kr_w7_9",
+        "term": "진짜? (Jin-jja?)",
+        "phonetic": "[chin-cha]",
+        "vietnamese": "Thật không? / Thật á?",
+        "definition": "Câu hỏi ngắn thể hiện sự ngạc nhiên, dùng thân mật.",
+        "example": "진짜? 너무 좋아요! (Thật á? Tuyệt quá!)",
+        "category": "3. Cảm xúc & ăn uống",
+        "imageHint": "😲"
+      },
+      {
+        "id": "th_kr_w7_10",
+        "term": "맞아요! (Ma-ja-yo!)",
+        "phonetic": "[ma-cha-yô]",
+        "vietnamese": "Đúng rồi!",
+        "definition": "Xác nhận điều ai đó nói là đúng.",
+        "example": "이거 한국 음식이에요. - 맞아요! (Đây là món Hàn. - Đúng rồi!)",
+        "category": "3. Cảm xúc & ăn uống",
+        "imageHint": "✅"
+      },
+      {
+        "id": "th_kr_w7_11",
+        "term": "안 돼요 (An dwae-yo)",
+        "phonetic": "[an tuê-yô]",
+        "vietnamese": "Không được đâu / Không được",
+        "definition": "Từ chối hoặc nói rằng điều gì đó không được phép.",
+        "example": "여기서 사진 찍으면 안 돼요. (Ở đây không được chụp ảnh.)",
+        "category": "3. Cảm xúc & ăn uống",
+        "imageHint": "🚫"
+      },
+      {
+        "id": "th_kr_w7_12",
+        "term": "메시지를 남기시겠어요? (Me-si-ji-reul nam-gi-si-ge-sseo-yo?)",
+        "phonetic": "[mê-si-chi-rưl nam-ki-si-gét-xo-yô]",
+        "vietnamese": "Bạn có muốn để lại lời nhắn không?",
+        "definition": "Câu lịch sự dùng khi gọi điện thoại nhưng người cần gặp không có ở đó.",
+        "example": "지금 없어요. 메시지를 남기시겠어요? (Bây giờ không có. Bạn muốn để lại lời nhắn không?)",
+        "category": "2. Đi lại",
+        "imageHint": "📝"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "ex_kr_w7_1",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Bạn muốn hỏi cửa hàng có màu khác không. Câu nào đúng?",
+      "options": [
+        "이거 다른 색이 있어요?",
+        "이거 얼마예요?",
+        "이걸로 주세요",
+        "어디예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "다른 색 = màu khác. Câu hỏi: Cái này có màu khác không?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_2",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "'입어 봐도 돼요?' dùng trong tình huống nào?",
+      "options": [
+        "Muốn mặc thử quần áo",
+        "Muốn hỏi giá",
+        "Muốn trả lại đồ",
+        "Muốn gọi taxi"
+      ],
+      "correctIndex": 0,
+      "explanation": "입어 보다 = mặc thử, 돼요? = được không?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_3",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi đã chọn xong món đồ và muốn mua, bạn nói:",
+      "options": [
+        "이걸로 주세요",
+        "깎아 주세요",
+        "다른 색이 있어요?",
+        "누구세요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "이걸로 주세요 = Cho tôi lấy cái này.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_4",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Câu '표는 어디에서 살 수 있어요?' có nghĩa là gì?",
+      "options": [
+        "Tôi có thể mua vé ở đâu?",
+        "Tôi có thể ngồi ở đâu?",
+        "Tàu đi lúc mấy giờ?",
+        "Vé bao nhiêu tiền?"
+      ],
+      "correctIndex": 0,
+      "explanation": "표 = vé, 어디에서 살 수 있어요? = có thể mua ở đâu?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_5",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Bạn muốn tìm trạm tàu điện ngầm. Bạn hỏi:",
+      "options": [
+        "지하철 정류장이 어디예요?",
+        "택시가 어디예요?",
+        "집이 어디예요?",
+        "화장실이 어디예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "지하철 정류장 = trạm tàu điện ngầm.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_6",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "'어디에서 택시를 잡을 수 있어요?' nghĩa là gì?",
+      "options": [
+        "Tôi có thể bắt taxi ở đâu?",
+        "Taxi này đi đâu?",
+        "Taxi bao nhiêu tiền?",
+        "Tôi muốn xuống taxi"
+      ],
+      "correctIndex": 0,
+      "explanation": "택시를 잡다 = bắt taxi.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_7",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Muốn hỏi món ăn có ngon không, bạn nói:",
+      "options": [
+        "이거 맛있어요?",
+        "이거 얼마예요?",
+        "이거 뭐예요?",
+        "이거 누구예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "맛있어요? = ngon không?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_8",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "'아주 좋아해요' diễn tả điều gì?",
+      "options": [
+        "Rất thích",
+        "Rất ghét",
+        "Rất buồn",
+        "Rất mệt"
+      ],
+      "correctIndex": 0,
+      "explanation": "좋아해요 = thích, 아주 = rất.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_9",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi ngạc nhiên và muốn hỏi 'Thật không?', bạn nói:",
+      "options": [
+        "진짜?",
+        "왜요?",
+        "언제요?",
+        "뭐예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "진짜? = Thật á? / Thật không?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_10",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "'맞아요!' dùng khi nào?",
+      "options": [
+        "Khi đồng ý điều đó là đúng",
+        "Khi muốn hỏi đường",
+        "Khi chào tạm biệt",
+        "Khi gọi món ăn"
+      ],
+      "correctIndex": 0,
+      "explanation": "맞아요 = Đúng rồi!",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_11",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Biển báo cấm chụp ảnh. Bạn có thể nghe câu nào?",
+      "options": [
+        "사진 찍으면 안 돼요",
+        "사진 찍어도 돼요",
+        "사진이 예뻐요",
+        "사진 주세요"
+      ],
+      "correctIndex": 0,
+      "explanation": "안 돼요 = không được. 찍으면 안 돼요 = chụp thì không được.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_12",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Khi gọi điện thoại nhưng người cần gặp không có, câu lịch sự là:",
+      "options": [
+        "메시지를 남기시겠어요?",
+        "여보세요?",
+        "지금 뭐해요?",
+        "어디예요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "메시지를 남기시겠어요? = Bạn có muốn để lại lời nhắn không?",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_13",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Chọn câu đúng để nói 'Cho tôi đến địa chỉ này' với tài xế.",
+      "options": [
+        "이 주소로 가 주세요",
+        "이거 얼마예요?",
+        "여기에서 내리세요",
+        "천천히 말씀해 주세요"
+      ],
+      "correctIndex": 0,
+      "explanation": "...로 가 주세요 = Hãy đi đến...",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_14",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "'입어 봐도 돼요?' - từ '돼요' mang nghĩa gì?",
+      "options": [
+        "Được / Được phép",
+        "Không",
+        "Nhanh",
+        "Chậm"
+      ],
+      "correctIndex": 0,
+      "explanation": "돼요 = được, được phép.",
+      "points": 100
+    },
+    {
+      "id": "ex_kr_w7_15",
+      "lesson": "Mua sắm, đi lại & cảm xúc",
+      "type": "multiple_choice",
+      "question": "Bạn rất thích đồ ăn Hàn Quốc. Câu tự nhiên nhất là:",
+      "options": [
+        "한국 음식을 아주 좋아해요",
+        "한국 음식이 안 돼요",
+        "한국 음식이 어디예요?",
+        "한국 음식을 깎아 주세요"
+      ],
+      "correctIndex": 0,
+      "explanation": "아주 좋아해요 = rất thích.",
+      "points": 100
+    }
+  ]
+}
